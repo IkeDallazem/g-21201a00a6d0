@@ -1,569 +1,569 @@
-name,slug,vehicleClass,vehicleType,manufacturer,drivetrain,era,seats,doors,storage,speed,acceleration,asphaltHandling,offRoadHandling,strength,asphaltRating,offRoadRating,standoutTag,specialist,realWorldInspiration,contentPack,url
-Andrew Node's Thrax,andrew-nodes-thrax,Super Cars,land,Truffade,AWD,2010's Modern,2,,,9.2,8.9,7.5,3.8,3,847,292,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/andrew-nodes-thrax
-Black Widow Emerus,black-widow-emerus,Super Cars,land,Progen,RWD,2010's Current,2,,,8.9,8.6,8.4,3.4,3.6,863,212,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/black-widow-emerus
-Honeycomb Emerus,honeycomb-emerus,Super Cars,land,Progen,RWD,2010's Current,2,,,8.9,8.6,8.4,3.4,3,862,213,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/honeycomb-emerus
-Seaspray Emurus,seaspray-emurus,Super Cars,land,Progen,RWD,2010's Current,2,2,,8.9,8.6,8.4,3.4,3.6,213,863,,Luxury,McLaren Senna,Standard Edition,https://tracker.gg/gta6/vehicles/seaspray-emurus
-Status RSX,status-rsx,Super Cars,land,Grotti,AWD,2020's Current,2,,,8.7,8.7,7,3.8,3,811,270,Stock Car,,,Standard Edition,https://tracker.gg/gta6/vehicles/status-rsx
-Thrax,thrax,Super Cars,land,Truffade,AWD,2010's Modern,2,,2,8.7,8.6,7.5,3.8,3,824,286,,Luxury,,Standard Edition,https://tracker.gg/gta6/vehicles/thrax
-Dante's Vitello,dantes-vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.6,8.9,8.6,3.8,3,873,297,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/dantes-vitello
-Dolce Vita RSX,dolce-vita-rsx,Super Cars,land,Grotti,AWD,2020's Current,2,,2,8.6,8.7,7,3.8,3,808,270,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/dolce-vita-rsx
-Royal Ruby Emerus,royal-ruby-emerus,Super Cars,land,Progen,RWD,2010's Current,2,2,2,8.6,8.4,8.4,3.4,3.7,852,213,,Luxury,McLaren Senna ,Standard Edition,https://tracker.gg/gta6/vehicles/royal-ruby-emerus
-Class Act Comet,class-act-comet,Sports Cars,land,Pfister,RWD,1980's Classic,2,,2,8.5,8.4,6.1,4,3,,,,Tuner,Porsche 911,Standard Edition,https://tracker.gg/gta6/vehicles/class-act-comet
-Dragon Gate Furia,dragon-gate-furia,Super Cars,land,Piccia,RWD,2020's Current,2,,2,8.5,8.6,7.3,3.6,3,810,239,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/dragon-gate-furia
-Purple Drank Emerus,purple-drank-emerus,Super Cars,land,Progen,RWD,2010's Current,2,2,,8.5,8.4,8.8,2.8,3,862,157,,Luxury,Mclaren Senna,Standard Edition,https://tracker.gg/gta6/vehicles/purple-drank-emerus
-Splattered Vitello,splattered-vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.4,8.6,8.2,3.8,3,844,296,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/splattered-vitello
-Devil's Rope Gauntlet,devils-rope-gauntlet,Muscle Cars,land,Bravado,RWD,2010's Modern,2,,2,8.3,8.3,6.4,2.9,3.5,761,169,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/devils-rope-gauntlet
-Emerus,emerus,Super Cars,land,Progen,RWD,2010's Current,2,2,,8.3,8.3,8.4,3.4,3,837,210,,Luxury,,Standard Edition,https://tracker.gg/gta6/vehicles/emerus
-Gold Rope Infernus,gold-rope-infernus,Super Cars,land,Pegassi,RWD,1990's Classic,2,,2,8.3,8,6.6,3.6,3,757,240,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/gold-rope-infernus
-Tsunami Zorrusso,tsunami-zorrusso,Super Cars,land,Granforma,AWD,2010's Current,2,,2,8.3,8.6,7.3,3.8,4,810,302,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/tsunami-zorrusso
-Lipgloss Vitello,lipgloss-vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.2,8.4,8.2,3.8,3,832,297,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/lipgloss-vitello
-Mojito Tempesta,mojito-tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.2,8.6,7.3,3.8,3.7,807,284,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/mojito-tempesta
-Vice Vinyl Coquette,vice-vinyl-coquette,Sports Cars,land,Invetero,RWD,2020's Current,2,,2,8.2,8.1,6.4,3.6,3,753,245,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/vice-vinyl-coquette
-Vitello,vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,2,2,8.2,8.4,8.2,3.8,3,832,297,,Luxury,Lamborghini Aventador,Standard Edition,https://tracker.gg/gta6/vehicles/vitello
-Raul's Tempesta,rauls-tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,,8.1,8.5,6.3,5.8,3,761,631,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/rauls-tempesta
-Burning Cypher,burning-cypher,Coupes,land,Ubermacht,RWD,2020's Current,2,,,8,8.3,5.2,2.4,3,707,124,Stock Car,,,Standard Edition,https://tracker.gg/gta6/vehicles/burning-cypher
-Big Cat Furia,big-cat-furia,Super Cars,land,Piccia,RWD,2010's Current,2,2,2,7.8,8.2,7.3,3.6,3,781,239,Leonida Man,Luxury,,Standard Edition,https://tracker.gg/gta6/vehicles/big-cat-furia
-Copperheads Gauntlet,copperheads-gauntlet,Muscle Cars,land,Bravado,RWD,2010's Modern,2,,2,7.8,7.8,5.7,4.2,3,703,324,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/copperheads-gauntlet
-Furia,furia,Super Cars,land,Piccia,RWD,2020's Current,2,,2,7.8,8.2,7.3,3.6,3,781,239,,Luxury,Ferrari 488 Pista,Standard Edition,https://tracker.gg/gta6/vehicles/furia
-Gauntlet Hellfire,gauntlet-hellfire,Muscle Cars,land,Bravado,RWD,2010's Modern,2,,2,7.8,7.8,5.7,3.6,3,705,240,,Muscle,2018 Dodge Challenger Demon,Standard Edition,https://tracker.gg/gta6/vehicles/gauntlet-hellfire
-Cheetah 1010,cheetah-1010,Super Cars,land,Grotti,RWD,1990's Classic,2,,,7.7,7.1,6.6,3.9,3,708,283,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/cheetah-1010
-Comet S2,comet-s2-cabrio,Sports Cars,land,Pfister,RWD,2020's Current,2,2,2,7.7,8,7.6,3.6,3,,,,Luxury,Porsche 911 Turbo S Cabriolet,Standard Edition,https://tracker.gg/gta6/vehicles/comet-s2-cabrio
-Gentrifier Comet,gentrifier-comet,Sports Cars,land,Pfister,RWD,2020's Current,2,,,7.7,8,7.5,3.6,3,776,238,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/gentrifier-comet
-Burnished Alvino,burnished-alvino,Bikes,land,Principe,RWD,2020's Current,2,,,7.6,8.3,7.9,2.3,4,804,118,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/burnished-alvino
-Gold Rush Tempesta,gold-rush-tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,7.6,7.8,6.9,3.8,3,748,284,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/gold-rush-tempesta
-Lagoon Schafter,lagoon-schafter,Sedans,land,Benefactor,RWD,2010's Modern,4,,4,7.6,7.5,4.5,3.9,3,639,278,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/lagoon-schafter
-Tempesta,tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,7.6,7.8,6.9,3.8,3,748,284,,Luxury,Lamborghini Huracán,Standard Edition,https://tracker.gg/gta6/vehicles/tempesta
-Venturas BLVD Elegy,venturas-blvd-elegy,Coupes,land,Annis,AWD,,2,2,4,7.6,8.6,6.8,4,3.7,773,298,Street Racer,Tuner,Nissan Skyline (R33),75977f71-387e-4103-b8d3-2b9b8430880e,https://tracker.gg/gta6/vehicles/venturas-blvd-elegy
-Itali RSX,itali-rsx,Super Cars,land,Grotti,AWD,2020's Current,2,,2,7.5,8.1,7,3.8,3,762,270,,Luxury,,Standard Edition,https://tracker.gg/gta6/vehicles/itali-rsx
-Zorrusso,zorrusso,Super Cars,land,Pegassi,AWD,2010's Current,2,2,2,7.5,7.8,7.1,3.8,3,749,301,,Luxury,Italdesign Zerouno,Standard Edition,https://tracker.gg/gta6/vehicles/zorrusso
-Bloodless Jugular,bloodless-jugular,Sedans,land,Ocelot,AWD,2010's Modern,4,,4,7.4,8.2,6.1,2.6,3,728,146,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/bloodless-jugular
-Emilio's Lectro,emilios-lectro,Bikes,land,Principe,RWD,2010's Modern,2,,,7.4,8.1,7.5,2.3,4,774,118,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/emilios-lectro
-Yago's Elegy,yagos-elegy,Coupes,land,Annis,AWD,1990's Classic,2,,,7.4,8.4,6.7,2.9,3.7,757,208,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/yagos-elegy
-Bourbon Windsor,buckingham-bourbon-windsor,Coupes,land,Buckingham,RWD,2010's Current,2,2,4,7.3,7.3,4,4.6,4.8,607,389,,Donks,Rolls Royce Phanton,Standard Edition,https://tracker.gg/gta6/vehicles/buckingham-bourbon-windsor
-DriveShaft Banshee,driveshaft-banshee,Sports Cars,land,Bravado,RWD,2000's Modern,2,,2,7.3,7.4,5.2,6.9,3.4,657,743,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-banshee
-Pixel Elegy,pixel-elegy,Coupes,land,Annis,AWD,1990's Classic,2,,2,7.3,8.5,7.2,2.3,3,776,150,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/pixel-elegy
-Bareback Cypher,bareback-cypher,Coupes,land,Ubermacht,RWD,2020's Current,2,,2,7.2,7.8,4.9,5.7,3,656,574,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/bareback-cypher
-Enforcer Coquette,enforcer-coquette,Sports Cars,land,Invetero,RWD,2020's Current,2,2,2,7.2,7.6,6.5,3.6,3,712,238,Law & Order,None,,Standard Edition,https://tracker.gg/gta6/vehicles/enforcer-coquette
-Nightlight Schafter,nightlight-schafter,Sedans,land,Benefactor,RWD,2010's Modern,4,,4,7.2,7.5,6.2,2.9,3,698,187,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/nightlight-schafter
-Penumbra (Paul Walker Tribute),penumbra-paul-walker-tribute,Coupes,land,Maibatsu,FWD,1990's Classic,2,2,2,7.2,7.6,5.8,1.9,3,684,90,,Tuner,Mitsuhashi Eclipse (Fast and Furious),Standard Edition,https://tracker.gg/gta6/vehicles/penumbra-paul-walker-tribute
-'96 Infernus,96-infernus,Super Cars,land,Pegassi,RWD,1990's Classic,2,2,2,7.1,7.3,6.6,3.6,3,704,241,,Luxury,Lamborghini Diablo,Standard Edition,https://tracker.gg/gta6/vehicles/96-infernus
-Drifter Elegy,drifter-elegy,Coupes,land,Annis,RWD,1990's Classic,1,2,2,7.1,7,2.4,2.2,3.7,532,114,Street Racer,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/drifter-elegy
-KD's SFB 1000,kds-sfb-1000,Bikes,land,Nagasaki,RWD,2020's Current,2,,,7.1,8.1,8.1,2.3,4,796,121,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/kds-sfb-1000
-Neon,neon,Sports Cars,land,,AWD,2020's Current,4,,2,7.1,7.5,5.9,3.9,3,683,357,,Luxury,,Standard Edition,https://tracker.gg/gta6/vehicles/neon
-Pop Art Cypher,pop-art-cypher,Coupes,land,Ubermacht,RWD,2020's Current,2,,2,7.1,7.8,5.2,3.9,3,669,272,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/pop-art-cypher
-SFB 1000,sfb-1000,Bikes,land,,RWD,2020's Current,2,,0,7.1,8.1,8.1,2.3,4,796,121,,,,Standard Edition,https://tracker.gg/gta6/vehicles/sfb-1000
-Twinstripe Vigero,twinstripe-vigero,Muscle Cars,land,Declasse,RWD,2010's Current,2,,2,7.1,7.1,5.6,3.4,3,656,219,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/twinstripe-vigero
-Coquette D10,coquette-d10,Sports Cars,land,Invetero,RWD,2020's Current,2,2,2,7,7.5,6.5,3.6,3,707,238,,Luxury,Chevrolet Corvette C8,Standard Edition,https://tracker.gg/gta6/vehicles/coquette-d10
-Revival Kit Car,revival-kit-car,Sports Cars,land,Reynolds,RWD,1960's Antique,2,,,7,7.4,5.5,3.8,3,663,286,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/revival-kit-car
-Smokescreen Carbon RS,smokescreen-carbon-rs,Bikes,land,Nagasaki,RWD,2010's Modern,2,,,7,8,7.6,2.3,4,768,120,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/smokescreen-carbon-rs
-V-STR,v-str,Sports Cars,land,,RWD,2010's Modern,4,,,7,7.2,4.5,4.5,3,616,373,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/v-str
-'64 Mamba GT,mamba-gt,Sports Cars,land,Declasse,RWD,1960's Antique,2,2,2,6.9,7.2,6.3,3.2,3,683,199,,Luxury,Shelby Daytona Coupe,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/mamba-gt
-Alvino V1,alvino-v1,Bikes,land,Principe,RWD,2020's Current,2,0,,6.9,7.9,7.9,2.3,4,771,120,,,Ducati Panigale V2 Sport Bike,Standard Edition,https://tracker.gg/gta6/vehicles/alvino-v1
-Chameleon Elegy,chameleon-elegy,Coupes,land,Annis,AWD,1990's Classic,2,,,6.9,7.8,4.8,3.9,3,652,295,Street Racer,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/chameleon-elegy
-Charred Toros,charred-toros,SUVS,land,Pegassi,AWD,2010's Current,4,,6,6.8,7.9,4.1,5.2,3,623,525,Donks,,,Standard Edition,https://tracker.gg/gta6/vehicles/charred-toros
-Rampant Stallion,rampant-stallion,Muscle Cars,land,Classique,RWD,1960's Antique,2,,,6.8,7.2,3.9,3.4,3,585,229,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/rampant-stallion
-Spiderweb Coquette,spiderweb-coquette,Muscle Cars,land,Invetero,RWD,1960's Antique,2,,,6.8,6.6,3.3,4.4,3,541,375,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/spiderweb-coquette
-Carbon RS,carbon-rs,Bikes,land,Nagasaki,RWD,2010's Modern,2,0,,6.7,7.7,7.6,2.3,4,750,120,,,"Ducati 1199, EBR 1190RS",Standard Edition,https://tracker.gg/gta6/vehicles/carbon-rs
-Darkling Dominator,darkling-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,2,6.7,7.3,4.9,3.9,3,626,280,Stock Car,,,Standard Edition,https://tracker.gg/gta6/vehicles/darkling-dominator
-Hung Carbon RS,hung-carbon-rs,Bikes,land,Nagasaki,RWD,2010's Modern,2,,,6.7,7.7,7.6,2.3,4,750,120,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/hung-carbon-rs
-Raiden,coil-raiden,Sedans,land,Coil,AWD,2010's Modern,5,4,4,6.7,7.7,4.7,4.5,3,636,445,,None,Tesla Model S,Standard Edition,https://tracker.gg/gta6/vehicles/coil-raiden
-Schutzen,benefactor-schutzen,Coupes,land,Benefactor,RWD,2010's Modern,4,,2,6.7,7.1,5.9,3.6,3,,,,Luxury,Vision Mercedes-Maybach 6 Cabriolet,Standard Edition,https://tracker.gg/gta6/vehicles/benefactor-schutzen
-'95 Cheetah,cheetah-95,Super Cars,land,Grotti,RWD,1990's Classic,2,2,2,6.6,5.9,6.5,4.4,3,633,350,,Luxury,Ferrari Testarossa,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/cheetah-95
-Caliente Picador,caliente-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,6,6.6,6.7,3.5,4.4,3,549,369,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/caliente-picador
-DWNPLY's Schutzen,dwnplys-schutzen,Coupes,land,Benefactor,RWD,2010's Modern,4,,2,6.6,7.1,5.8,4.2,3,656,329,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/dwnplys-schutzen
-Hornet Growler,hornet-growler,Sports Cars,land,Pfister,RWD,2020's Current,2,,2,6.6,7.6,7,3.8,3,719,279,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/hornet-growler
-Jugular,jugular,Sports Cars,land,Ocelot,AWD,2010's Modern,4,,4,6.6,7.3,5.8,3.9,3,662,306,,Luxury,Jaguar XE SV Project 8,Standard Edition,https://tracker.gg/gta6/vehicles/jugular
-Preziosa Cheetah,preziosa-cheetah,Super Cars,land,Grotti,RWD,1990's Classic,2,,,6.6,5.9,6.5,4.4,3,633,350,Ultra-Luxe,Luxury,,Standard Edition,https://tracker.gg/gta6/vehicles/preziosa-cheetah
-Vigero ZX Convertible,vigero-zx-convertible,Muscle Cars,land,Declasse,RWD,2010's Current,2,,2,6.6,6.8,5.4,3.9,3,628,272,,Muscle,Chevrolet Camaro Gen VI,Standard Edition,https://tracker.gg/gta6/vehicles/vigero-zx-convertible
-Cypher,cypher,Sports Cars,land,Ubermacht,RWD,2020's Current,2,,2,6.5,7.2,4.9,4.5,3,622,369,,Tuner,BMW M2,Standard Edition,https://tracker.gg/gta6/vehicles/cypher
-Firebug Dominator,firebug-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,2,6.5,7.2,5.2,4.1,3,632,305,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/firebug-dominator
-Freddie's Dubsta,freddies-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,6.5,7.6,3.9,5,3,603,494,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/freddies-dubsta
-Murica Dominator,murica-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,,6.5,7,5.5,2.8,3,635,219,Stock Car,,,Standard Edition,https://tracker.gg/gta6/vehicles/murica-dominator
-Oubliette Coquette,oubliette-coquette,Muscle Cars,land,Invetero,RWD,1960's Antique,2,,,6.5,6.3,3.3,4.4,3,525,368,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/oubliette-coquette
-Kinetic Dominator,kinetic-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,2,6.4,7,4.9,3.9,3,607,279,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/kinetic-dominator
-Lectro,lectro,Bikes,land,,RWD,2010's Modern,2,,,6.4,7.4,7.5,2.3,4,726,117,,,,Standard Edition,https://tracker.gg/gta6/vehicles/lectro
-Blue Drake Penumbra,blue-drake-penumbra,Coupes,land,Maibatsu,FWD,1990's Classic,2,,2,6.3,6.9,5.7,2.6,3,637,155,Stock Car,,,Standard Edition,https://tracker.gg/gta6/vehicles/blue-drake-penumbra
-Carbonizzare,carbonizzare,Sports Cars,land,Grotti,RWD,2010's Modern,2,2,2,6.3,7.1,6,3.6,3,657,236,,Luxury, Ferrari 458 Italia,Standard Edition,https://tracker.gg/gta6/vehicles/carbonizzare
-Crushed Velvet Double-T,crushed-velvet-double-t,Bikes,land,Dinka,RWD,2000's Modern,2,,0,6.3,7.9,7.4,2.3,4,744,120,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/crushed-velvet-double-t
-Dogfight FCR,dogfight-fcr,Bikes,land,Ubermacht,RWD,2010's Modern,1,,,6.3,7.7,6.5,2.3,4,701,119,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/dogfight-fcr
-Dominator GT,dominator-gt,Muscle Cars,land,Vapid,RWD,2020's Modern,2,2,2,6.3,6.8,5.7,3.9,3,631,283,,Muscle,Ford Mustang,Standard Edition,https://tracker.gg/gta6/vehicles/dominator-gt
-Double-T,double-t,Bikes,land,Dinka,RWD,2000's Modern,2,0,0,6.3,7.9,7.4,2.3,4,744,120,,,Honda CBR,Standard Edition,https://tracker.gg/gta6/vehicles/double-t
-DriveShaft Gauntlet,driveshaft-gauntlet,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,6.3,6.3,3.7,3.9,3,532,272,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-gauntlet
-Emancipator Stallion,emancipator-stallion,Muscle Cars,land,Classique,RWD,1960's Antique,2,,,6.3,6.4,3.8,4.5,5,541,364,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/emancipator-stallion
-Revenant Gauntlet,revenant-gauntlet,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,6.3,6.2,3.7,3.9,3,532,270,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/revenant-gauntlet
-Bloodbath Phoenix,bloodbath-phoenix,Muscle Cars,land,Imponte,RWD,1970's Restored,2,,2,6.2,6.7,3.9,4.8,3,,,,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/bloodbath-phoenix
-Buttermilk Comet Retro,buttermilk-comet-retro,Sports Cars,land,Pfister,RWD,1980's Classic,2,,2,6.2,6.4,6.1,4.6,3,625,379,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/buttermilk-comet-retro
-Fatstacks Dubsta,fatstacks-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,6.2,7.2,4,4.4,3,,,,Tuner,Mercedes G Wagon,Standard Edition,https://tracker.gg/gta6/vehicles/fatstacks-dubsta
-Paragon,paragon-r,Sports Cars,land,Enus,AWD,2010's Current,2,,2,6.2,7.2,5.8,3.9,3,650,316,,Luxury,2018 Bentley Continental GT,Standard Edition,https://tracker.gg/gta6/vehicles/paragon-r
-Queen Bee Paragon,queen-bee-paragon,Coupes,land,Ascot,AWD,2010's Current,2,,,6.2,7.2,5.9,3.9,3,654,316,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/queen-bee-paragon
-'88 Comet,pfister-88-comet,Sports Cars,land,Pfister,RWD,1980's Classic,2,2,2,6.1,6.4,6.5,4,3.7,279,640,,Tuner,Porsche 911,Standard Edition,https://tracker.gg/gta6/vehicles/pfister-88-comet
-Coquette,coquette,Sports Cars,land,Invetero,RWD,2010's Modern,2,2,2,6.1,6.8,5.5,3.9,3,621,272,,Luxury,2014 Corvette Stingray,Standard Edition,https://tracker.gg/gta6/vehicles/coquette
-DriveShaft Sovereign,driveshaft-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,6.1,6.4,5.8,3.3,4,615,202,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-sovereign
-Apocalypse Stallion,apocalypse-stallion,Muscle Cars,land,Classique,RWD,1960's Antique,2,,,6,6.4,3.2,6.9,3.7,512,702,Demolition Derby,,,Standard Edition,https://tracker.gg/gta6/vehicles/apocalypse-stallion
-Banshee,banshee,Sports Cars,land,Bravado,RWD,2000's Modern,2,2,2,6,6.3,5.8,3.8,3,611,279,,Luxury,Dodge Viper,Standard Edition,https://tracker.gg/gta6/vehicles/banshee
-Cherry Bomb Chino,cherry-bomb-chino,Muscle Cars,land,Dundreary,RWD,1960's Antique,2,,4,6,6.6,3.6,4.2,3,537,357,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/cherry-bomb-chino
-GILF Windsor,gilf-windsor,Coupes,land,Buckingham,RWD,2010's Current,4,,4,6,6.9,4.6,4.4,3,589,372,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/gilf-windsor
-Gold Scarab Windsor,gold-scarab-windsor,Coupes,land,Buckingham,RWD,2010's Current,4,,,6,6.9,4.6,4.3,3,588,369,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/gold-scarab-windsor
-Lustrous Toros,lustrous-toros,SUVS,land,Pegassi,AWD,2010's Current,4,,6,6,7.1,4.8,4.5,3,604,396,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/lustrous-toros
-Sal's Chino,sals-chino,Muscle Cars,land,Dundreary,RWD,1960's Antique,2,,,6,6.6,3.8,2.5,3,544,208,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/sals-chino
-Schafter V12,schafter-v12,Sports Cars,land,Benefactor,RWD,2000's Modern,4,4,4,6,6.6,4.5,4.5,3,571,376,,Tuner,Brabus E V12,Standard Edition,https://tracker.gg/gta6/vehicles/schafter-v12
-Seafoam Picador,seafoam-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,6,5.8,3.4,4.4,3,499,333,Low Riders,,,Standard Edition,https://tracker.gg/gta6/vehicles/seafoam-picador
-Toros,toros,SUVS,land,Pegassi,AWD,2010's Current,4,,4,6,7,4.7,4.5,3,599,391,,Luxury,Lamborghini Urus,Standard Edition,https://tracker.gg/gta6/vehicles/toros
-Windsor Drop,windsor,Coupes,land,Enus,RWD,2010's Current,2,,2,6,6.9,4.7,4.3,3,590,366,,Luxury,Rolls Royce Wraith,Standard Edition,https://tracker.gg/gta6/vehicles/windsor
-'64 Coquette,64-coquette,Muscle Cars,land,Invetero,RWD,1960's Antique,2,2,,5.9,5.7,3.3,4.4,3,354,488,,Muscle,'64 Corvette ,Standard Edition,https://tracker.gg/gta6/vehicles/64-coquette
-Anarchist Dominator,anarchist-dominator,Muscle Cars,land,Vapid,RWD,1960's Antique,4,,2,5.9,6.4,3.9,2.4,3,539,126,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/anarchist-dominator
-Blood Fever Sovereign,blood-fever-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,5.9,6.3,5.8,3.3,4,611,199,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/blood-fever-sovereign
-Booty FCR 1000,booty-fcr-1000,Bikes,land,Ubermacht,RWD,2010's Modern,1,,,5.9,7.4,6.5,2.3,4,681,119,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/booty-fcr-1000
-Diamond Jubilee,diamond-jubilee,SUVS,land,Buckingham,AWD,2020's Current,4,,,5.9,6.8,4.5,4.5,3,577,383,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/diamond-jubilee
-FCR 1000,fcr-1000,Bikes,land,,RWD,2010's Modern,1,,,5.9,7.4,6.5,2.3,4,681,119,,,,Standard Edition,https://tracker.gg/gta6/vehicles/fcr-1000
-Raul's Coquette Classic,rauls-coquette-classic,Muscle Cars,land,Invetero,RWD,1960's Antique,2,,,5.9,5.8,3.3,4.4,3,492,362,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/rauls-coquette-classic
-Smuggler Caracara,smuggler-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,6,5.9,7.3,3,7.6,4.2,537,814,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/smuggler-caracara
-Turbo Ruiner,turbo-ruiner,Coupes,land,Imponte,RWD,1980's Classic,2,,2,5.9,6.4,3.8,4.4,3,534,376,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/turbo-ruiner
-Battler Picador,battler-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,5.8,5.5,4,4.4,3.7,506,329,Stock Car,,,Standard Edition,https://tracker.gg/gta6/vehicles/battler-picador
-PMP 700,pmp-700,Sedans,land,Schyster,RWD,2010's Current,4,4,4,5.8,6.4,4.3,4.5,3,551,353,,Donks,Second-generation Chrysler 300 (LD),Standard Edition,https://tracker.gg/gta6/vehicles/pmp-700
-Soaring Phoenix,soaring-phoenix,Muscle Cars,land,Imponte,RWD,1970's Classic,2,,2,5.8,6.3,3.4,3.8,3,513,275,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/soaring-phoenix
-Dominator ASP,dominator-asp,Muscle Cars,land,Vapid,RWD,2000's Modern,2,2,,5.7,6.2,4.6,4.4,3,552,337,,Muscle,Ford Mustang SVT Cobra R,Standard Edition,https://tracker.gg/gta6/vehicles/dominator-asp
-Esskey,esskey,Bikes,land,,RWD,2010's Current,2,,,5.7,6.8,6.5,3.1,4,649,188,,,,Standard Edition,https://tracker.gg/gta6/vehicles/esskey
-Malibu Zombie Bobber,malibu-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.7,6.4,5.5,3.3,4,598,214,Throwback,,,Standard Edition,https://tracker.gg/gta6/vehicles/malibu-zombie-bobber
-Martha's Vamos,marthas-vamos,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,2,5.7,5.8,3.3,4.4,3,487,318,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/marthas-vamos
-Vectre,vectre,Sports Cars,land,Emperor,RWD,2020's Current,2,,2,5.7,6.5,5,4.5,3,577,345,,Tuner,Lexus RC F,Standard Edition,https://tracker.gg/gta6/vehicles/vectre
-Verdant Buccaneer,verdant-buccaneer,Muscle Cars,land,Albany,RWD,1960's Antique,2,,,5.7,6.3,3.2,4.5,3,501,360,Low Riders,,,Standard Edition,https://tracker.gg/gta6/vehicles/verdant-buccaneer
-Ahol Blista,ahol-blista,Coupes,land,Dinka,FWD,1980's Classic,2,,,5.6,6,3.9,4.2,3,516,310,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/ahol-blista
-Dominator,vapid-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,,5.6,6,4.4,3.9,3,,,,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-dominator
-Searing Zombie Bobber,searing-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.6,6.3,5.5,3.3,4,590,213,Chopper,,,Standard Edition,https://tracker.gg/gta6/vehicles/searing-zombie-bobber
-Thicc Esskey,thicc-esskey,Bikes,land,Principe,RWD,2010's Current,2,,,5.6,6.8,5.7,7.1,4,614,745,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/thicc-esskey
-'19 Buffalo,bravado-buffalo-19,Sedans,land,Bravado,RWD,2010's Current,4,,4,5.5,6.4,4.7,4.4,3,,,,Tuner,2015 Dodge Charger,Standard Edition,https://tracker.gg/gta6/vehicles/bravado-buffalo-19
-'50 Hermes,albany-hermes-50,Muscle Cars,land,Albany,RWD,1950's Antique,2,,,5.5,6.1,3.8,4.5,3,,,,,Mercury Eight (1949),Standard Edition,https://tracker.gg/gta6/vehicles/albany-hermes-50
-'68 Stallion,68-stallion,Muscle Cars,land,,RWD,1960's Antique,2,,,5.5,5.7,3.7,4.5,3,492,323,,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/68-stallion
-'90 Elegy,elegy-retro,Sports Cars,land,Annis,AWD,1990's Classic,2,,2,5.5,6.4,4.8,3.9,3,565,286,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/elegy-retro
-Bullion Gauntlet,bullion-gauntlet,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,5.5,5.3,3.6,4.5,3,474,334,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/bullion-gauntlet
-Cuban Hermes,cuban-hermes,Muscle Cars,land,Albany,RWD,1950's Antique,2,,,5.5,6.1,3.8,4.5,3,515,347,Throwback,,,Standard Edition,https://tracker.gg/gta6/vehicles/cuban-hermes
-Emerald Zombie Bobber,emerald-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.5,6.6,5.5,3.3,4,599,211,Chopper,,,Standard Edition,https://tracker.gg/gta6/vehicles/emerald-zombie-bobber
-Growler,growler,Sports Cars,land,Pfister,RWD,2020's Current,2,1,2,5.5,6.3,6.8,3.9,3,635,280,,Luxury,Porsche 718 Cayman,Standard Edition,https://tracker.gg/gta6/vehicles/growler
-Intruder,intruder,Sedans,land,Karin,RWD,2000's Modern,4,4,6,5.5,5.8,3.8,4.5,3,503,353,,Tuner,Infiniti Q45/I30,Standard Edition,https://tracker.gg/gta6/vehicles/intruder
-'69 Gauntlet Custom,bravado-gauntlet-custom-69,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,5.4,5,3.6,3.4,3,,,,Muscle,First generation Dodge Challenger,Standard Edition,https://tracker.gg/gta6/vehicles/bravado-gauntlet-custom-69
-Black Moth Kamacho,black-moth-kamacho,SUVS,land,Canis,AWD,2010's Modern,4,,6,5.4,6.9,3,8.3,3.7,514,814,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/black-moth-kamacho
-Bubblegum Growler,bubblegum-growler,Sports Cars,land,Pfister,RWD,2020's Current,2,,2,5.4,6.1,6.5,3.8,3,616,274,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/bubblegum-growler
-Cheshire Rebel,cheshire-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,5.4,5.9,4.3,5.4,5,522,428,Demolition Derby,,,Standard Edition,https://tracker.gg/gta6/vehicles/cheshire-rebel
-DIY Chavos,diy-chavos,Sedans,land,Dinka,FWD,2010's Current,4,,4,5.4,5.8,3.9,4.2,3,,,Leonida Man,Donks,,Standard Edition,https://tracker.gg/gta6/vehicles/diy-chavos
-Jubilee,jubilee,SUVS,land,Enus,AWD,2020's Current,4,,4,5.4,6.1,4.4,5.1,3,538,440,,Luxury,Rolls-Royce Cullinan,,https://tracker.gg/gta6/vehicles/jubilee
-Oxygen Zombie Bobber,oxygen-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.4,6.3,5.5,3.3,4,585,207,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/oxygen-zombie-bobber
-Vanessa's Growler,vanessas-growler,Sports Cars,land,Pfister,RWD,2020's Current,2,,2,5.4,6.1,6.5,3.8,3,616,274,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/vanessas-growler
-8F Drafter,8f-drafter,Sports Cars,land,,AWD,2010's Modern,2,,,5.3,6.6,5,4.5,3,576,370,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/8f-drafter
-Astron,astron,SUVS,land,Pfister,AWD,2020's Current,4,4,6,5.3,6.5,5.1,4.5,3,576,352,,Luxury,Porsche Macan,Standard Edition,https://tracker.gg/gta6/vehicles/astron
-Baller ST-D,baller-st-d,SUVS,land,Gallivanter,AWD,2020's Current,4,4,6,5.3,6.4,4.2,5,3,540,441,,Luxury,Range Rover Sport,Standard Edition,https://tracker.gg/gta6/vehicles/baller-st-d
-Big Shot Baller-STD,big-shot-baller-std,SUVS,land,Gallivanter,AWD,2020's Current,4,,6,5.3,6.4,4.2,5,3,540,439,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/big-shot-baller-std
-FR36,fr36,Coupes,land,Fathom,RWD,2000's Modern,2,,,5.3,5.8,4.2,4.5,3,,,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/fr36
-Party Girl Penumbra,party-girl-penumbra,Coupes,land,Maibatsu,FWD,2000's Modern,2,,2,5.3,5.7,4.2,4.3,3,512,331,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/party-girl-penumbra
-Penumbra,penumbra,Coupes,land,Maibatsu,FWD,2000's Modern,2,2,2,5.3,5.7,4.2,4.3,3,512,331,,Tuner,Mitsubishi Eclipse,Standard Edition,https://tracker.gg/gta6/vehicles/penumbra
-Pink Licorice Astron,pink-licorice-astron,SUVS,land,Pfister,AWD,2020's Current,4,,6,5.3,6.5,5.1,4.5,3,577,353,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/pink-licorice-astron
-Sandblasted Cliffhanger,sandblasted-cliffhanger,Bikes,land,Western,RWD,1970's Antique,2,,,5.3,6.2,5.4,7.7,4,574,744,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/sandblasted-cliffhanger
-'07 Buffalo,buffalo,Sports Cars,land,Bravado,RWD,2000's Modern,4,4,,5.2,5.4,4.3,4.5,3,497,330,,Tuner,Dodge Charger,Standard Edition,https://tracker.gg/gta6/vehicles/buffalo
-Chavos XS,dinka-chavos-xs,Sedans,land,Dinka,FWD,2010's Current,4,,4,5.2,5.7,3.9,4.2,3,,,,,Honda Accord (10th Gen),Standard Edition,https://tracker.gg/gta6/vehicles/dinka-chavos-xs
-Pacific Manchez,pacific-manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,,,5.2,7.5,5.2,2.5,4,616,134,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/pacific-manchez
-Sludge Wraith Injection,sludge-wraith-injection,Off Road Vehicles,land,BF,RWD,1970's Antique,2,,,5.2,6.2,3.7,7.9,3,508,765,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/sludge-wraith-injection
-'65 Dominator,dominator,Muscle Cars,land,Vapid,RWD,1960's Classic,2,2,2,5.1,5.6,3.7,4.5,3,481,343,,Muscle,Ford Mustang,Standard Edition,https://tracker.gg/gta6/vehicles/dominator
-'72 Deviant,deviant,Muscle Cars,land,Schyster,RWD,1970's Antique,2,2,,5.1,5.2,3.7,4.5,3,468,323,,,1972 AMC Javelin,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/deviant
-'72 Picador,72-picador,Muscle Cars,land,,RWD,1970's Antique,2,,,5.1,4.8,3.4,4.4,3,440,313,,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/72-picador
-'97 PENUMBRA FF,maibatsu-97-penumbra-ff,Coupes,land,Maibatsu,FWD,1990's Classic,2,2,2,5.1,5.5,4.4,4.3,3,504,314,,Tuner,Mitsubishi Eclipse Gen 1,Standard Edition,https://tracker.gg/gta6/vehicles/maibatsu-97-penumbra-ff
-Alpha Bison,alpha-bison,Pickups,land,Bravado,AWD,1990's Classic,4,,,5.1,6.8,2.7,7.2,3.7,494,771,Law & Order,,,Standard Edition,https://tracker.gg/gta6/vehicles/alpha-bison
-Axanthic Transgressor,axanthic-transgressor,Muscle Cars,land,Sirius,,1960's Antique,2,,,5.1,5.8,3.3,4.5,3,472,336,Rippped & Shredded,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/axanthic-transgressor
-Baller,gallivanter-baller,SUVS,land,Gallivanter,AWD,2010's Modern,4,,,5.1,6.2,4.4,5,3,,,,Tuner,Range Rover Evoque/Range Rover Sport,Standard Edition,https://tracker.gg/gta6/vehicles/gallivanter-baller
-Born Free Deviant,born-free-deviant,Muscle Cars,land,Schyster,RWD,1970's Antique,2,,,5.1,5.3,3.8,4.5,3,476,330,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/born-free-deviant
-DriveShaft Devanity,driveshaft-devanity,Muscle Cars,land,Albany,RWD,1950's Antique,4,,,5.1,5.3,3.2,4.6,3,450,331,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-devanity
-Pink Sunset Baller,pink-sunset-baller,SUVS,land,Gallivanter,AWD,2010's Modern,4,,,5.1,6.2,4.6,4.5,3,541,353,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/pink-sunset-baller
-Princess Jubilee,princess-jubilee,SUVS,land,Buckingham,AWD,2020's Current,4,,6,5.1,6,4.1,6.7,3,512,663,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/princess-jubilee
-Trippin' Picador,trippin-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,5.1,4.8,3.4,4.4,3,440,313,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/trippin-picador
-'67 Dominator Buggy,dominator-buggy,Off Road Vehicles,land,Vapid,RWD,1960's Antique,2,2,,5,6.1,3.5,6.7,3,493,672,Mudder,Off Road,,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/dominator-buggy
-'72 Tulip,tulip,Muscle Cars,land,Declasse,RWD,1970's Antique,4,4,,5,4.8,3.3,3.9,3,434,260,,Muscle,1972 Chevelle Malibu,Standard Edition,https://tracker.gg/gta6/vehicles/tulip
-'73 Injection,73-injection,Off Road Vehicles,land,,RWD,1970's Antique,2,,,5,6,3.9,7.3,3,505,676,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/73-injection
-'98 Feroci,98-feroci,Sedans,land,Karin,RWD,1990's Classic,4,,,5,5.4,4,4.5,3,487,336,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/98-feroci
-Blazin' Phoenix,blazin-phoenix,Muscle Cars,land,Imponte,RWD,1970's Classic,2,,2,5,5.5,3.4,3.8,3,464,259,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/blazin-phoenix
-Citrus Ganado,citrus-ganado,Muscle Cars,land,Vapid,RWD,1970's Antique,2,,4,5,5.7,3.6,3.9,3,483,263,Rippped & Shredded,,,Standard Edition,https://tracker.gg/gta6/vehicles/citrus-ganado
-Gunrunner Kamacho,gunrunner-kamacho,SUVS,land,Canis,AWD,2010's Modern,4,,6,5,6.2,3.3,7.2,5.4,489,727,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/gunrunner-kamacho
-Pharaoh Sanchez,pharaoh-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,5,7.3,5.2,2.4,4,603,129,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/pharaoh-sanchez
-Royal Sanchez,royal-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,5,7.3,5.2,2.4,4,603,129,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/royal-sanchez
-Sugoi,sugoi,Sports Cars,land,Dinka,FWD,2020's Modern,4,,4,5,5.8,4.3,4.3,3,511,317,,Tuner,Honda Civic Type R FK8,Standard Edition,https://tracker.gg/gta6/vehicles/sugoi
-Truth & Justice Caracara,truth-justice-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,6,5,6.1,2.9,8.4,6.3,467,777,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/truth-justice-caracara
-'72 Cliffhanger,72-cliffhanger,Bikes,land,,RWD,1970's Antique,2,,,4.9,5.8,5.4,7.7,4,554,726,,Dirt Bike,,Standard Edition,https://tracker.gg/gta6/vehicles/72-cliffhanger
-Blue Silk Walton,blue-silk-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,6,4.9,5.2,3.6,5.1,3,455,378,Donks,,,Standard Edition,https://tracker.gg/gta6/vehicles/blue-silk-walton
-Getaway Grouse,getaway-grouse,Sedans,land,Willard,FWD,1990's Classic,4,,4,4.9,5.3,3.7,4.5,3.8,463,312,Demolition Derby,,,Standard Edition,https://tracker.gg/gta6/vehicles/getaway-grouse
-Jackals Caracara,jackals-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,6,4.9,5.9,3.3,6.7,3,473,656,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/jackals-caracara
-Jason's Ganado,jason-s-ganado,Muscle Cars,land,Vapid,RWD,1970's Antique,2,2,4,4.9,5.5,3.6,4.5,3,469,341,,Muscle,1970 Ford Ranchero,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/jason-s-ganado
-Magma Cliffhanger,magma-cliffhanger,Bikes,land,Western,RWD,1970's Antique,2,,,4.9,5.9,5.4,7.7,4,556,728,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/magma-cliffhanger
-Monarch Avarus,monarch-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,0,2,4.9,5.4,4.8,3.1,4,511,169,,Chopper,,Standard Edition,https://tracker.gg/gta6/vehicles/monarch-avarus
-Moses' Sultan,moses-sultan,Sports Cars,land,Emperor,AWD,2000's Modern,4,,,4.9,6.1,4.6,4.5,3,533,352,Street Racer,,,Standard Edition,https://tracker.gg/gta6/vehicles/moses-sultan
-Obsidian Sovereign,obsidian-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,4.9,5.8,5.8,3.1,4,571,186,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/obsidian-sovereign
-Peacock Sovereign,peacock-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,4.9,5.9,5.8,3.1,4,573,186,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/peacock-sovereign
-Sovereign,sovereign,Bikes,land,Western,RWD,2000's Modern,1,0,0,4.9,5.8,5.8,3.1,4,568,183,,Chopper,Harley Davidson Road King,Standard Edition,https://tracker.gg/gta6/vehicles/sovereign
-Sovereign 107,western-sovereign-107,Bikes,land,Western,RWD,2010's Modern,2,,0,4.9,5.8,5.8,3.1,4,,,,Chopper,Harley Davidson Road King,Standard Edition,https://tracker.gg/gta6/vehicles/western-sovereign-107
-Sultan,sultan,Sports Cars,land,Emperor,AWD,2000's Modern,4,4,5,4.9,6.1,4.4,4.5,3,528,352,,Tuner,Lexus IS 200,Standard Edition,https://tracker.gg/gta6/vehicles/sultan
-Trash Rebel,trash-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,4.9,5.3,4.3,5.3,4.7,489,389,Demolition Derby,,,Standard Edition,https://tracker.gg/gta6/vehicles/trash-rebel
-Wyman's Dominator Buggy,wymans-dominator-buggy,Off Road Vehicles,land,Vapid,RWD,1960's Antique,2,,,4.9,6,3.3,7.3,3,480,732,Mudder,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/wymans-dominator-buggy
-Apoc,apoc,Coupes,land,Ubermacht,RWD,2000's Modern,2,2,2,4.8,5.4,4.3,4.1,3,488,292,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/apoc
-Beast Chino,beast-chino,Muscle Cars,land,Dundreary,RWD,1960's Antique,2,,,4.8,5.3,3.3,4.5,4.9,447,321,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/beast-chino
-Dirt Rocket Zombie Bobber,dirt-rocket-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,4.8,6,4.8,7.1,4,534,702,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/dirt-rocket-zombie-bobber
-Ghosts Exposed Parkland,ghosts-exposed-parkland,Sedans,land,Declasse,RWD,1970's Restored,4,4,4,4.8,5.1,4.6,2.9,3,,,Leonida Man,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/ghosts-exposed-parkland
-Glitterbomb APOC,glitterbomb-apoc,Coupes,land,Ubermacht,RWD,2000's Modern,2,,2,4.8,5.4,4.3,4.1,3,488,292,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/glitterbomb-apoc
-Lowline,lowline,Sedans,land,Vapid,AWD,2010's Modern,4,4,4,4.8,5.6,4.5,4.4,3,508,318,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/lowline
-Schafter S,benefactor-schafter-s,Sedans,land,Benefactor,RWD,2010's Modern,4,,4,4.8,5.7,4.4,4.5,3,,,,Tuner,Mercedes-Benz C Class (W205),Standard Edition,https://tracker.gg/gta6/vehicles/benefactor-schafter-s
-Tailgater S,tailgater,Sedans,land,Obey,AWD,2010's Modern,4,,4,4.8,5.9,4.4,4.5,3,516,344,,Tuner,Audi A6,Standard Edition,https://tracker.gg/gta6/vehicles/tailgater
-Teniente Manana,teniente-manana,Muscle Cars,land,Albany,RWD,1970's Classic,4,,2,4.8,5.2,4,2.6,3,475,182,Low Riders,,,Standard Edition,https://tracker.gg/gta6/vehicles/teniente-manana
-Transient,transient,Sedans,land,Willard,,2010's Current,4,,,4.8,5.2,3.9,4.3,3,,,,Donks,,Standard Edition,https://tracker.gg/gta6/vehicles/transient
-'70 Ganado,ganado,Muscle Cars,land,Vapid,RWD,1970's Classic,2,2,4,4.7,5.3,3.6,4.5,3,458,330,,Muscle,1970 Ford Ranchero,Standard Edition,https://tracker.gg/gta6/vehicles/ganado
-'85 Sentinel,sentinel-classic,Sports Cars,land,Ubermacht,RWD,1980's Classic,2,,,4.7,4.9,4.2,3.7,3,460,256,,Tuner,BMW E30 M3,Standard Edition,https://tracker.gg/gta6/vehicles/sentinel-classic
-'90 Lasso,willard-lasso-90,Coupes,land,Willard,FWD,1990's Classic,2,,2,4.7,4.9,3.7,4.2,3,,,,Donks,Buick Reatta Convertible,Standard Edition,https://tracker.gg/gta6/vehicles/willard-lasso-90
-'93 Arcturus,93-arcturus,Coupes,land,,RWD,1990's Classic,2,,2,4.7,5,3.6,4.4,3,443,316,,Donks,,Standard Edition,https://tracker.gg/gta6/vehicles/93-arcturus
-AudaCity Sanchez,audacity-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,4.7,6.9,5.2,7.7,4,581,774,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/audacity-sanchez
-Booty Bang Cavalcade,booty-bang-cavalcade,SUVS,land,Albany,AWD,2020's Current,4,,6,4.7,5.8,4.2,4.3,3,503,332,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/booty-bang-cavalcade
-Cavalcade XL,albany-cavalcade-xl,SUVS,land,Albany,AWD,2020's Current,4,,6,4.7,5.8,4.2,5,3,,,,Luxury,2023 Cadillac Escalade-V,Standard Edition,https://tracker.gg/gta6/vehicles/albany-cavalcade-xl
-Dubsta,dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,4.7,5.5,3.9,5,3,479,398,,Tuner,Mercedes-Benz G-Class,Standard Edition,https://tracker.gg/gta6/vehicles/dubsta
-Gilded Dubsta,gilded-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,4.7,5.5,3.9,5,3,479,398,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/gilded-dubsta
-Narcos Cavalcade,narcos-cavalcade,SUVS,land,Albany,AWD,2020's Current,4,,,4.7,5.8,4.2,4.3,3,503,332,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/narcos-cavalcade
-Rebla GTS,rebla-gts,SUVS,land,,AWD,2010's Current,4,4,6,4.7,5.8,4.5,5,3,510,404,,Tuner,BMW X5,Standard Edition,https://tracker.gg/gta6/vehicles/rebla-gts
-Red Queen Dubsta,red-queen-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,4.7,5.5,3.9,5,3,480,399,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/red-queen-dubsta
-SMUSH! Ganado,smush-ganado,Muscle Cars,land,Vapid,RWD,1970's Antique,2,2,4,4.7,5.3,3.6,4.5,3,458,330,,,,Standard Edition,https://tracker.gg/gta6/vehicles/smush-ganado
-Springtime Sungrazer,springtime-sungrazer,Sedans,land,Sirius,RWD,1960's Antique,4,,2,4.7,5.2,3.3,4.5,3,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/springtime-sungrazer
-Tropical Manchez,tropical-manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,0,0,4.7,6.8,5.2,7.7,4,577,771,,Dirt Bike,,Standard Edition,https://tracker.gg/gta6/vehicles/tropical-manchez
-'20 Impaler,impaler-lx,Muscle Cars,land,Declasse,FWD,2020's Modern,4,,4,4.6,5.3,3.9,4.3,3,467,312,,Donks,Sixth generation Chevrolet Impala,Standard Edition,https://tracker.gg/gta6/vehicles/impaler-lx
-Animus,animus,Sports Cars,land,,AWD,2020's Current,4,,,4.6,5.6,4.4,4.4,3,499,333,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/animus
-Bret's Rebel,brets-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,4.6,5.7,3.2,7.3,4.5,455,713,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/brets-rebel
-Busted Cheater Rebel,busted-cheater-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,4.6,5.7,3.4,6.5,4.7,460,639,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/busted-cheater-rebel
-Gravekeeper Walton,gravekeeper-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,,4.6,4.4,4.2,5,5.5,444,328,Demolition Derby,,,Standard Edition,https://tracker.gg/gta6/vehicles/gravekeeper-walton
-Hellraiser Avarus,hellraiser-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,,,4.6,5.5,4.8,3.1,4,509,175,Chopper,,,Standard Edition,https://tracker.gg/gta6/vehicles/hellraiser-avarus
-Pink Gin Tulip,pink-gin-tulip,Muscle Cars,land,Declasse,RWD,1970's Classic,2,2,4,4.6,5.4,2.6,4.8,3,419,332,,,,Standard Edition,https://tracker.gg/gta6/vehicles/pink-gin-tulip
-Thirsty Grouse,thirsty-grouse,Sedans,land,Willard,FWD,1990's Classic,4,,4,4.6,4.6,3.7,3.9,3.8,428,257,Demolition Derby,,,Standard Edition,https://tracker.gg/gta6/vehicles/thirsty-grouse
-'82 Ruiner,ruiner,Muscle Cars,land,Imponte,RWD,1980's Classic,2,,2,4.5,4.6,3.7,4.1,3,432,280,,Muscle,Chevrolet Camaro,Standard Edition,https://tracker.gg/gta6/vehicles/ruiner
-'95 Impaler SZ,impaler-sz,Muscle Cars,land,Declasse,RWD,1990's Classic,4,,,4.5,4.8,3.8,4.2,3,441,285,,Muscle,1994-1996 Chevrolet Impala SS,,https://tracker.gg/gta6/vehicles/impaler-sz
-'98 Stanier,vapid-stanier-98,Sedans,land,Vapid,RWD,1990's Classic,4,,,4.5,4.6,4,4.2,3,,,,None,Ford Crown Victoria,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-stanier-98
-Blista Compact,blista-compact,Coupes,land,Dinka,FWD,1980's Classic,2,2,,4.5,4.7,3.8,4.2,3,291,437,,Tuner,Honda CRX 1st Gen,Standard Edition,https://tracker.gg/gta6/vehicles/blista-compact
-Contender,contender,SUVS,land,Vapid,AWD,2010's Modern,4,4,6,4.5,5.5,3.4,6.7,3,456,631,,Off Road,Ford Raptor,Standard Edition,https://tracker.gg/gta6/vehicles/contender
-Cotton Candy Devanity,cotton-candy-devanity,Muscle Cars,land,Albany,RWD,1950's Antique,4,,,4.5,4.6,3.2,4.2,3,413,293,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/cotton-candy-devanity
-Cultist Nightblade,cultist-nightblade,Bikes,land,Western,RWD,2010's Modern,2,,,4.5,6,6.1,2.2,4,579,108,Chopper,,,Standard Edition,https://tracker.gg/gta6/vehicles/cultist-nightblade
-Peppermint Stanier,peppermint-stanier,Sedans,land,Vapid,RWD,2000's Modern,4,,4,4.5,4.7,4.2,4.3,3,450,294,Donks,,,Standard Edition,https://tracker.gg/gta6/vehicles/peppermint-stanier
-She's All That Blista,shes-all-that-blista,Coupes,land,Dinka,FWD,1980's Classic,2,,,4.5,4.7,3.8,4.2,3,437,291,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/shes-all-that-blista
-Sojourn,sojourn,Vans,land,Bravado,FWD,2010's Modern,4,4,4,4.5,4.8,3.9,4.1,3,444,279,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/sojourn
-Stanier G2,vapid-stanier-g2,Sedans,land,Vapid,RWD,2000's Modern,4,,,4.5,4.7,4.2,4.3,3,,,,Muscle,Ford Crown Victoria,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-stanier-g2
-Vivanite,vivanite,SUVS,land,,AWD,2020's Current,4,,,4.5,4.2,4,3.7,3,425,209,,,,Standard Edition,https://tracker.gg/gta6/vehicles/vivanite
-'59 Devanity,59-devanity,Sedans,land,,RWD,1950's Antique,4,,,4.4,4.5,3.2,4.2,3,407,287,,,,Standard Edition,https://tracker.gg/gta6/vehicles/59-devanity
-'74 Vamos,vamos,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,4.4,3.9,3.3,3.7,3,385,233,,Muscle,Chevrolet Nova,Standard Edition,https://tracker.gg/gta6/vehicles/vamos
-Asterope GZ,asterope-gz,Sedans,land,Karin,FWD,2000's Modern,4,4,4,4.4,4.5,3.4,4.2,3,412,291,,Donks,Toyota Camry (XV30),Standard Edition,https://tracker.gg/gta6/vehicles/asterope-gz
-Landstalker XL,landstalker-xl,SUVS,land,Dundreary,AWD,2020's Current,4,4,6,4.4,5.2,3.9,5,3,458,384,,Tuner,Fourth generation Lincoln Navigator,Standard Edition,https://tracker.gg/gta6/vehicles/landstalker-xl
-Mesa,mesa,SUVS,land,Canis,AWD,2020's Current,4,4,6,4.4,5.4,3.2,6.7,3,441,623,,Off Road,Jeep Wrangler,Standard Edition,https://tracker.gg/gta6/vehicles/mesa
-Mountain Yosemite,mountain-yosemite,Muscle Cars,land,Declasse,RWD,1960's Antique,3,,6,4.4,4.7,2.9,7.3,3,401,662,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/mountain-yosemite
-Nightblade,nightblade,Bikes,land,Western,RWD,2010's Modern,2,,,4.4,5.9,5.8,3,4,560,176,,Chopper,Harley Davidson Night Rod Special,Standard Edition,https://tracker.gg/gta6/vehicles/nightblade
-Riata,vapid-riata,Pickups,land,Vapid,AWD,2010's Modern,2,,,4.4,5.7,3.8,6.6,3,,,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-riata
-XLS,benefactor-xls,SUVS,land,Benefactor,AWD,2020's Current,4,4,6,4.4,5.3,4.2,4.8,3,376,474,,Luxury,,Standard Edition,https://tracker.gg/gta6/vehicles/benefactor-xls
-Zombie Bobber,zombie-bobber,Bikes,land,,RWD,2000's Modern,2,,,4.4,5.3,5.5,2.9,4,526,164,,Chopper,,Standard Edition,https://tracker.gg/gta6/vehicles/zombie-bobber
-'77 Phoenix,phoenix,Muscle Cars,land,Imponte,RWD,1970's Restored,2,2,2,4.3,4.7,3.3,4.3,3,417,294,,Muscle,Chevy Camaro,Standard Edition,https://tracker.gg/gta6/vehicles/phoenix
-'85 Futo,futo,Coupes,land,Karin,RWD,1980's Classic,2,2,2,4.3,4.5,3.5,4.2,3,412,287,,Tuner,Toyota AE86 Levin,Standard Edition,https://tracker.gg/gta6/vehicles/futo
-Akane,declasse-akane,Coupes,land,Declasse,FWD,2010's Modern,4,,2,4.3,5,3.5,4.3,3,,,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/declasse-akane
-Aleutian,aleutian,SUVS,land,Vapid,AWD,2010's Current,4,,6,4.3,5.1,4.3,4.8,3,467,367,,None,Fourth generation Ford Expedition (U553),Standard Edition,https://tracker.gg/gta6/vehicles/aleutian
-Beach Candy Bobcat,beach-candy-bobcat,Pickups,land,Declasse,AWD,1980's Classic,2,,6,4.3,4.8,3.2,5.1,3.2,414,382,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/beach-candy-bobcat
-Cousin Carlo's Akane,declasse-cousin-carlos-akane,Coupes,land,Declasse,FWD,2010's Modern,4,,4,4.3,5,3.5,4.3,3,431,296,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/declasse-cousin-carlos-akane
-Gresley XT,gresley-xt,SUVS,land,,AWD,2010's Current,4,,,4.3,5.6,4,4.9,3,476,391,,,,Standard Edition,https://tracker.gg/gta6/vehicles/gresley-xt
-Greta,greta,Sedans,land,BF,FWD,2010's Modern,6,4,4,4.3,4.7,4.1,4.3,3,445,283,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/greta
-Old Glory Caracara,old-glory-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,,4.3,5.3,3.3,6.7,3.7,436,619,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/old-glory-caracara
-Reclaimer,reclaimer,Pickups,land,Vapid,AWD,2010's Current,6,4,6,4.3,5.5,3.5,5,3,452,398,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/reclaimer
-Yosemite 1500,yosemite-1500,Pickups,land,Declasse,AWD,2020's Modern,2,2,6,4.3,4.5,3.7,4.7,3,423,324,,Off Road,1st Generation Chevrolet Silverado,Standard Edition,https://tracker.gg/gta6/vehicles/yosemite-1500
-'55 Stanier,vapid-stanier-55,Sedans,land,Vapid,RWD,1950's Antique,2,4,2,4.2,4.4,3.2,4,3,394,261,,,"1956 Ford Fairlane Club Sedan; The yellow-on-white Stanier is inspired by the 1955 Oldsmobile 88 parked on Ocean Drive, Miami Beach.",e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/vapid-stanier-55
-'65 Buccaneer,buccaneer,Muscle Cars,land,Albany,RWD,1960's Antique,2,2,,4.2,4.1,3.2,3.9,3,384,242,,Muscle,Ford Fairlane,Standard Edition,https://tracker.gg/gta6/vehicles/buccaneer
-'84 Bobcat XL,bobcat-xl,Vans,land,Vapid,AWD,1980's Classic,2,,6,4.2,4.7,3.2,4.9,3,406,368,,Off Road,Fourth generation Chevrolet C/K,Standard Edition,https://tracker.gg/gta6/vehicles/bobcat-xl
-Bison,bison,Vans,land,Bravado,AWD,2000's Modern,6,4,6,4.2,4.6,3.8,5,3,427,355,,Off Road,Dodge Ram Heavy Duty,Standard Edition,https://tracker.gg/gta6/vehicles/bison
-Bogan,bogan,Sedans,land,,FWD,2000's Modern,4,,,4.2,4.1,3.3,4,3,385,253,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/bogan
-Caracara 4x4,caracara-4x4,Off Road Vehicles,land,Vapid,AWD,2010's Modern,4,4,6,4.2,5.1,3.3,6.7,3,428,611,,Off Road,2nd gen Ford F-150 Raptor (P552),Standard Edition,https://tracker.gg/gta6/vehicles/caracara-4x4
-Flamingo Bobcat,flamingo-bobcat,Pickups,land,Declasse,AWD,1980's Classic,2,,,4.2,4.7,3.2,4.9,3,406,368,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/flamingo-bobcat
-Jackals Sanchez,jackals-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,4.2,6.5,5.2,7.7,4,553,747,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/jackals-sanchez
-Memorial Sanchez,memorial-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,4.2,6.3,5.2,7.7,4,548,739,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/memorial-sanchez
-'80 Impaler,declasse-impaler-80,Sedans,land,Declasse,RWD,1980's Classic,4,,,4.1,4,3.4,3.6,3,,,,,Sixth generation Chevrolet Impala,Standard Edition,https://tracker.gg/gta6/vehicles/declasse-impaler-80
-'92 Grouse,grouse,Sedans,land,Willard,FWD,1990's Classic,4,4,4,4.1,3.8,3.1,3.6,3,365,214,,Donks,,Standard Edition,https://tracker.gg/gta6/vehicles/grouse
-'95 Bison 900,bravado-bison-900-95,Pickups,land,Bravado,AWD,1990's Classic,2,,6,4.1,4.6,2.8,6.7,3,,,,Off Road,Dodge Ram (2nd Gen),Standard Edition,https://tracker.gg/gta6/vehicles/bravado-bison-900-95
-Bison 9000,bravado-bison-9000,Pickups,land,Bravado,RWD,1990's Classic,2,2,4,4.1,4.6,2.8,6.7,3,386,580,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/bravado-bison-9000
-DriveShaft Youga,driveshaft-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,4.1,4.2,3.3,3.3,3,387,199,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-youga
-Gator Shack Bison,gator-shack-bison,Pickups,land,Bravado,AWD,1990's Classic,2,,,4.1,4.6,2.8,6.7,3,386,580,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/gator-shack-bison
-Allegiance Dorado,allegiance-dorado,SUVS,land,Bravado,AWD,2000's Modern,4,,,4,3.8,3.3,4.7,3,373,314,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/allegiance-dorado
-Bison 1800,bravado-bison-1800,Pickups,land,Bravado,AWD,1990's Classic,4,,6,4,4.7,3.2,4.7,3,,,,Off Road,Ram 1500 (DT),Standard Edition,https://tracker.gg/gta6/vehicles/bravado-bison-1800
-DriveShaft Hustler,driveshaft-hustler,Coupes,land,Vapid,RWD,1930's Vintage,2,,2,4,5.7,3.3,3.8,3,447,258,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-hustler
-Granger 3600LX,granger-3600lx,SUVS,land,Declasse,AWD,2010's Modern,8,,,4,4.5,3.8,4.4,3,416,319,,Tuner,2015 - 2020 Chevrolet Suburban,,https://tracker.gg/gta6/vehicles/granger-3600lx
-Monster Futo,monster-futo,Coupes,land,Karin,RWD,1980's Classic,2,,2,4,4.6,3,6.9,3.5,391,583,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/monster-futo
-Montagne,vapid-montagne,SUVS,land,Vapid,AWD,2010's Current,4,4,6,4,4.5,4,4.8,3,351,433,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-montagne
-Primo,primo,Sedans,land,Albany,FWD,2000's Modern,4,,,4,4.1,3,4.1,3,372,266,,,Late 80's Pontiac Bonneville,Standard Edition,https://tracker.gg/gta6/vehicles/primo
-Red Hot hustler,vapid-red-hot-hustler,Muscle Cars,land,Vapid,RWD,1930's Vintage,2,,2,4,5.3,3.3,3.6,3,,,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-red-hot-hustler
-Rocket Slamvan,rocket-slamvan,Muscle Cars,land,Vapid,RWD,1950's Antique,2,,,4,5.5,3.2,3.4,3,435,211,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/rocket-slamvan
-Sunrise Emperor,sunrise-emperor,Sedans,land,Albany,RWD,1980's Classic,4,,4,4,4.1,2.7,3.8,3,362,244,Low Riders,,,Standard Edition,https://tracker.gg/gta6/vehicles/sunrise-emperor
-'65 Chino,chino,Muscle Cars,land,Vapid,RWD,1960's Antique,2,,,3.9,4.2,3.3,4,3,384,265,,,1970 Ford Thunderbird,Standard Edition,https://tracker.gg/gta6/vehicles/chino
-'72 Enduro,enduro,Bikes,land,Dinka,RWD,1970's Antique,2,0,0,3.9,5.7,5.2,7.6,4,519,706,,Dirt Bike,,Standard Edition,https://tracker.gg/gta6/vehicles/enduro
-Applesauce Bobcat,applesauce-bobcat,Muscle Cars,land,Declasse,RWD,1950's Antique,2,,,3.9,5.1,3.1,4.6,3,412,321,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/applesauce-bobcat
-Berserker Sanchez,berserker-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,7.7,4,524,715,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/berserker-sanchez
-Blood Moon Bandito,blood-moon-bandito,Off Road Vehicles,land,BF,RWD,1970's Classic,1,,,3.9,6.8,3.5,7.6,3.5,497,755,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/blood-moon-bandito
-Flipside Enduro,flipside-enduro,Bikes,land,Dinka,RWD,1970's Antique,2,,0,3.9,5.7,5.2,7.6,4,519,706,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/flipside-enduro
-Highwayman Sanchez,highwayman-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,7.7,4,524,715,Race Bikes,,,Standard Edition,https://tracker.gg/gta6/vehicles/highwayman-sanchez
-Jason's Enduro,jason-s-enduro,Bikes,land,Dinka,RWD,1970's Antique,2,0,0,3.9,5.7,5.2,7.6,4,519,706,,Dirt Bike,,Standard Edition,https://tracker.gg/gta6/vehicles/jason-s-enduro
-Manchez,manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,,,3.9,5.8,5.2,7.7,4,521,712,,Dirt Bike,500cc KTM,,https://tracker.gg/gta6/vehicles/manchez
-MyWays Manchez,myways-manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,,,3.9,5.8,5.2,7.7,4,521,712,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/myways-manchez
-Sanchez,sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,7.7,4,524,715,,Dirt Bike,2006-2009 Yamaha YZ450F,Standard Edition,https://tracker.gg/gta6/vehicles/sanchez
-Sunset Sanchez,sunset-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,8.1,4,523,728,Mudder,,,Standard Edition,https://tracker.gg/gta6/vehicles/sunset-sanchez
-'81 Walton,walton-l35,Pickups,land,Declasse,RWD,1980's Classic,2,2,4,3.8,3.8,3.6,4.2,3,379,274,,Off Road,1991-1993 Chevrolet S-10,Standard Edition,https://tracker.gg/gta6/vehicles/walton-l35
-'84 Rebel,rebel,Pickups,land,Karin,AWD,1980's Classic,2,,6,3.8,4.4,3.4,6.5,3,392,557,,Off Road,Toyota Hilux,Standard Edition,https://tracker.gg/gta6/vehicles/rebel
-'85 Woodland,85-woodland,Off Road Vehicles,land,,FWD,1980's Classic,4,,,3.8,3.4,3.3,3.4,3,352,188,,Donks,,Standard Edition,https://tracker.gg/gta6/vehicles/85-woodland
-Beer Nuts Yosemite,beer-nuts-yosemite,Pickups,land,Declasse,AWD,2000's Modern,2,,6,3.8,4.3,3.2,7.3,3.7,383,621,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/beer-nuts-yosemite
-Bison 900 '95 Monster,bravado-bison-900-95-monster,Off Road Vehicles,land,Bravado,,,4,,,3.8,4.2,2.7,7.1,3,,,,None,Dodge Ram (2nd Gen) in Monster Truck form,Standard Edition,https://tracker.gg/gta6/vehicles/bravado-bison-900-95-monster
-Flower Child Woodland,flower-child-woodland,Sedans,land,Schyster,FWD,1980's Classic,4,,4,3.8,3.4,3.3,3.4,3,352,188,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/flower-child-woodland
-Fruit Outlet Walton,fruit-outlet-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,6,3.8,3.8,3.6,4.2,3,379,274,Topper,,,Standard Edition,https://tracker.gg/gta6/vehicles/fruit-outlet-walton
-Holdout Sungrazer,holdout-sungrazer,Sedans,land,Sirius,RWD,1960's Antique,4,,2,3.8,3.8,3.3,3.4,3,369,209,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/holdout-sungrazer
-Montagne XL,vapid-montagne-xl,SUVS,land,Vapid,AWD,2000's Modern,4,,6,3.8,3.7,3.5,4.2,3,,,,Off Road,Ford Explorer (2nd Gen),Standard Edition,https://tracker.gg/gta6/vehicles/vapid-montagne-xl
-Tap-Tap Walton,tap-tap-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,6,3.8,3.8,3.6,4.2,4.7,379,274,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/tap-tap-walton
-'67 Yosemite,declasse-yosemite-67,Muscle Cars,land,Declasse,RWD,1960's Antique,3,,,3.7,3.5,3.4,4.2,3,,,,Muscle,Chevrolet C10,Standard Edition,https://tracker.gg/gta6/vehicles/declasse-yosemite-67
-'77 Manana,manana,Muscle Cars,land,Albany,RWD,1970's Classic,5,,,3.7,3.6,3.4,3.2,3,364,190,,,Cadillac Eldorado,,https://tracker.gg/gta6/vehicles/manana
-'78 Tulip M-100,tulip-m-100,Muscle Cars,land,Declasse,RWD,1970's Classic,2,2,,3.7,3.7,3.2,3.8,3,358,246,,Muscle,Fourth generation Chevrolet Malibu,Standard Edition,https://tracker.gg/gta6/vehicles/tulip-m-100
-Broken Oak Bobcat,broken-oak-bobcat,Muscle Cars,land,Declasse,RWD,1950's Antique,2,,,3.7,4.7,3.1,4.5,3,397,306,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/broken-oak-bobcat
-Cereza Manana,cereza-manana,Muscle Cars,land,Albany,RWD,1970's Classic,4,,,3.7,3.6,3.4,3.2,3,364,190,Low Riders,,,Standard Edition,https://tracker.gg/gta6/vehicles/cereza-manana
-Cultivator Sandking,cultivator-sandking,Pickups,land,Vapid,AWD,2020's Current,4,,6,3.7,4.9,2.9,7.2,4.2,391,645,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/cultivator-sandking
-Dorado,dorado,Off Road Vehicles,land,,AWD,2000's Modern,4,,,3.7,3.6,3.1,6.7,3,348,528,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/dorado
-Kamacho,kamacho,Off Road Vehicles,land,Canis,AWD,2010's Modern,4,,6,3.7,4.7,3.4,6.7,3,409,580,,Off Road,Jeep Crew Chief 715 concept,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/kamacho
-'61 Sungrazer,61-sungrazer,Sedans,land,,RWD,1960's Antique,4,,2,3.6,3.6,3.3,3.4,3,357,199,,,,Standard Edition,https://tracker.gg/gta6/vehicles/61-sungrazer
-'77 Bandito,77-bandito,Off Road Vehicles,land,,RWD,1970's Classic,1,,,3.6,6,3.5,7.6,3.5,459,714,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/77-bandito
-Allander,karin-allander,SUVS,land,Karin,AWD,2010's Current,4,,6,3.6,4.4,3.9,4.6,3,411,322,,Tuner,,Standard Edition,https://tracker.gg/gta6/vehicles/karin-allander
-Avarus,avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,1,,,3.6,4.6,4.8,2.7,4,453,144,,Chopper,Generica mostly-naked chopper,Standard Edition,https://tracker.gg/gta6/vehicles/avarus
-Beer Buggy Bandito,beer-buggy-bandito,Off Road Vehicles,land,BF,RWD,1970's Classic,1,,,3.6,6,3.5,7.6,3.5,459,714,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/beer-buggy-bandito
-Final Chapter Avarus,final-chapter-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,,,3.6,4.7,4.8,2.7,4,457,146,Chopper,,,Standard Edition,https://tracker.gg/gta6/vehicles/final-chapter-avarus
-Midnight Sun Avarus,midnight-sun-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,,,3.6,4.7,4.8,2.7,4,457,146,Chopper,,,Standard Edition,https://tracker.gg/gta6/vehicles/midnight-sun-avarus
-Muckspreader Bandito,muckspreader-bandito,Off Road Vehicles,land,BF,RWD,1970's Classic,1,,,3.6,6,3.5,7.5,3.5,459,713,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/muckspreader-bandito
-Sandking XL,sandking-xl,Pickups,land,Vapid,AWD,2010's Modern,4,,6,3.6,4.3,3.4,4.6,3,386,313,,Off Road,Ford Super Duty,Standard Edition,https://tracker.gg/gta6/vehicles/sandking-xl
-Sandking XT,sandking-xt,Pickups,land,Vapid,AWD,2020's Current,4,4,6,3.6,4.3,3,4.6,3,370,311,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/sandking-xt
-Shifter,shifter,Vans,land,,RWD,2020's Current,4,,10,3.6,4.2,3.6,3.3,3,,,,,Ford Transit Cargo (4th Gen),Standard Edition,https://tracker.gg/gta6/vehicles/shifter
-Shrimp and Save Shifter,vapid-shrimp-and-save-shifter,Vans,land,Vapid,FWD,2020's Current,2,4,10,3.6,4.2,3.6,3.3,3,391,206,Topper,None,Ford Transit Van,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-shrimp-and-save-shifter
-'71 Parkland,71-parkland,Sedans,land,,RWD,1970's Antique,4,,,3.5,3.3,3.2,3.1,3,337,179,,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/71-parkland
-Bison 3800,bravado-bison-3800,Pickups,land,Bravado,AWD,2010's Current,4,,6,3.5,4.1,3.3,4.5,3,,,,Off Road,RAM 3500,Standard Edition,https://tracker.gg/gta6/vehicles/bravado-bison-3800
-DriveShaft Marshall,driveshaft-marshall,Off Road Vehicles,land,Vapid,AWD,2020's Current,4,,6,3.5,4.3,2.7,7.1,3.2,357,615,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-marshall
-Montagne Pickup,vapid-montagne-pickup,Pickups,land,Vapid,AWD,2010's Modern,4,,6,3.5,4.3,3.8,4.4,3,,,,Off Road,Ford Explorer Sport Trac,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-montagne-pickup
-Red Apple Orchard Rancher,red-apple-orchard-rancher,Pickups,land,Declasse,AWD,1980's Classic,2,,6,3.5,3.6,3.1,6.6,3,345,516,Topper,,,Standard Edition,https://tracker.gg/gta6/vehicles/red-apple-orchard-rancher
-'98 Burrito,burrito,Vans,land,Declasse,RWD,1990's Classic,2,4,10,3.4,3.8,3.4,3.3,3,361,203,,None,1996-2002 Chevrolet Express,Standard Edition,https://tracker.gg/gta6/vehicles/burrito
-Bugstars Burrito,bugstars-burrito,Vans,land,Declasse,RWD,1990's Classic,2,4,10,3.4,3.8,3.4,3.3,3,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/bugstars-burrito
-Love Buggy Outlaw,love-buggy-outlaw,Off Road Vehicles,land,Mer-can,AWD,2010's Current,2,,,3.4,5.8,3.3,8.2,3.5,439,694,Mudder,,,Standard Edition,https://tracker.gg/gta6/vehicles/love-buggy-outlaw
-Speedo,speedo,Vans,land,Vapid,RWD,2010's Current,4,,10,3.4,3.6,3.1,3.6,3,343,230,,,2003-present Chevrolet Express van,Standard Edition,https://tracker.gg/gta6/vehicles/speedo
-Truther Burrito,truther-burrito,Vans,land,Declasse,RWD,1990's Classic,4,,10,3.4,3.8,3.4,3.3,3,361,203,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/truther-burrito
-'85 Emperor,emperor,Sedans,land,Albany,RWD,1980's Classic,4,4,4,3.3,3,2.7,3.3,3,305,191,,,Cadillac Fleetwood,Standard Edition,https://tracker.gg/gta6/vehicles/emperor
-AudaCity Sandking,audacity-sandking,Pickups,land,Vapid,AWD,2010's Modern,4,,,3.3,4.1,3,6.7,3.2,358,544,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/audacity-sandking
-Beer Monster Marshall,beer-monster-marshall,Off Road Vehicles,land,Vapid,AWD,2020's Current,4,,,3.3,4.1,2.7,7.1,3,344,600,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/beer-monster-marshall
-Flower Powered Rancher,flower-powered-rancher,Pickups,land,Declasse,AWD,1980's Classic,2,,6,3.3,3.2,3.2,5.4,3,326,390,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/flower-powered-rancher
-Grady's Slamvan,gradys-slamvan,Muscle Cars,land,Vapid,RWD,1950's Antique,2,,,3.3,3.4,3.2,3.6,3,334,211,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/gradys-slamvan
-Marshall,marshall,Industrial Vehicles,land,,AWD,2020's Current,4,,6,3.3,4.1,2.7,7.1,3,344,600,,,,Standard Edition,https://tracker.gg/gta6/vehicles/marshall
-Nancy's Crawler,nancys-crawler,SUVS,land,Canis,AWD,1980's Classic,2,,,3.3,5.7,3.1,7.3,3.9,426,688,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/nancys-crawler
-Outlaw,outlaw,Off Road Vehicles,land,Mer-can,AWD,2010's Current,2,0,,3.3,5.8,3.2,8.4,3.5,433,727,,Off Road,Can-Am Maverick X3 Turbo,Standard Edition,https://tracker.gg/gta6/vehicles/outlaw
-Survivor Riata,survivor-riata,SUVS,land,Vapid,AWD,1970's Antique,2,,,3.3,4.2,3,7.2,3,362,617,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/survivor-riata
-Venomous Marshall,venomous-marshall,Off Road Vehicles,land,Vapid,AWD,2020's Current,4,,6,3.3,4.1,2.7,7.1,3,344,600,Mudder,,,Standard Edition,https://tracker.gg/gta6/vehicles/venomous-marshall
-'32 Hustler,vapid-hustler-32,Coupes,land,Vapid,RWD,1930's Vintage,2,,2,3.2,2.7,3.3,3,3,,,,,1932 Ford Coupe,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-hustler-32
-'56 Slamvan,slamvan,Muscle Cars,land,Vapid,RWD,1950's Antique,2,,6,3.2,3.1,3.2,3.4,3,323,198,,Muscle,Rat Rodded Ford F-Series,Standard Edition,https://tracker.gg/gta6/vehicles/slamvan
-'79 Youga XL,youga-xl,Vans,land,Bravado,RWD,1970's Restored,2,2,10,3.2,3.1,3.2,3.3,3,321,194,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/youga-xl
-Acid Youga,acid-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,,,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/acid-youga
-Circles of Hell Youga,circles-of-hell-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,321,194,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/circles-of-hell-youga
-Elven Queen Youga,elven-queen-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,321,194,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/elven-queen-youga
-Rumpo,rumpo,Vans,land,Bravado,RWD,2000's Modern,4,,,3.2,3.7,3.1,3.3,3,345,203,,,Ford E-Series,Standard Edition,https://tracker.gg/gta6/vehicles/rumpo
-Tropic Dawn Youga,tropic-dawn-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,321,194,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/tropic-dawn-youga
-'86 Rancher,rancher,Off Road Vehicles,land,Declasse,AWD,1980's Classic,4,2,6,3.1,3.1,3.1,6.6,3,315,481,,Off Road,Chevy Suburban,Standard Edition,https://tracker.gg/gta6/vehicles/rancher
-'95 Hellion,hellion,Off Road Vehicles,land,Annis,AWD,1990's Classic,2,,,3.1,3.4,3,6.7,3,326,506,,Off Road,Nissan Patrol Safari,Standard Edition,https://tracker.gg/gta6/vehicles/hellion
-Donk Verus,donk-verus,Bikes,land,Dinka,AWD,2010's Current,1,,0,3.1,5.6,3.3,4.2,4,428,286,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/donk-verus
-Third Eye Youga,third-eye-youga,Vans,land,Bravado,RWD,1970's Antique,2,,,3.1,2.6,3.2,3.1,3,300,175,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/third-eye-youga
-Wastelander,wastelander,Off Road Vehicles,land,,AWD,2010's Modern,2,,,3.1,3.8,2.6,7,3.5,328,536,,,,Standard Edition,https://tracker.gg/gta6/vehicles/wastelander
-'55 Bobcat 500,declasse-bobcat-500-55,Muscle Cars,land,Declasse,RWD,1950's Antique,2,,6,3,2.6,3.1,2.8,3,,,,Muscle,,Standard Edition,https://tracker.gg/gta6/vehicles/declasse-bobcat-500-55
-'74 Youga,youga,Vans,land,Bravado,RWD,1970's Antique,2,5,,3,2.6,3.2,3.1,3,296,173,,None,Dodge Ram Van (Dodge B-Series),Standard Edition,https://tracker.gg/gta6/vehicles/youga
-Ambulance,ambulance,Emergency Vehicles,land,,RWD,2000's Modern,4,,,3,2.6,2.9,2.9,3,287,158,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/ambulance
-Ambulance '90s,declasse-ambulance-90s,Emergency Vehicles,land,Declasse,RWD,1990's Classic,4,,,3,2.6,2.9,2.9,3,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/declasse-ambulance-90s
-Interdimensional Youga,interdimensional-youga,Vans,land,Bravado,RWD,1970's Antique,2,,,3,2.6,3.2,3.1,3,296,173,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/interdimensional-youga
-King of Swing Youga,king-of-swing-youga,Vans,land,Bravado,RWD,1970's Antique,2,,10,3,2.6,3.2,3.1,3,296,173,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/king-of-swing-youga
-Mud Crasher Rancher,mud-crasher-rancher,Pickups,land,Declasse,AWD,1980's Classic,2,,6,3,3.1,2.9,7.2,3,307,547,Mudder,,,Standard Edition,https://tracker.gg/gta6/vehicles/mud-crasher-rancher
-D7700,d7700,Industrial Vehicles,land,,RWD,2000's Modern,2,,4,2.9,2.6,2.7,2.9,3,277,162,,,,Standard Edition,https://tracker.gg/gta6/vehicles/d7700
-Shuttle,vapid-shuttle,Vans,land,Vapid,AWD,2010's Current,4,,,2.9,3.1,3.6,3.1,3,,,,,Ford Transit (4th Gen),Standard Edition,https://tracker.gg/gta6/vehicles/vapid-shuttle
-'70 Riata,riata-classic,SUVS,land,Vapid,AWD,1970's Antique,2,,,2.8,2.6,3.2,6.6,3,294,453,,,First-generation Ford Bronco,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/riata-classic
-Azalea Street Blazer,azalea-street-blazer,Bikes,land,Nagasaki,RWD,2010's Current,2,,,2.8,5.4,3.4,7.4,4,417,660,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/azalea-street-blazer
-Chrome Street Blazer,chrome-street-blazer,Bikes,land,Nagasaki,RWD,2010's Current,2,,,2.8,5.4,3.4,7.5,4,417,665,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/chrome-street-blazer
-Street Blazer,blazer,Off Road Vehicles,land,Nagasaki,RWD,2010's Current,1,,,2.8,5.4,3.4,7.5,4,414,663,,Dirt Bike,Yamaha YFZ450,,https://tracker.gg/gta6/vehicles/blazer
-Tormentor Street Blazer,tormentor-street-blazer,Bikes,land,Nagasaki,RWD,2010's Current,2,,,2.8,5.4,3.4,7.5,4,414,663,Mudder,,,Standard Edition,https://tracker.gg/gta6/vehicles/tormentor-street-blazer
-Verus,verus,Off Road Vehicles,land,Dinka,AWD,2010's Current,2,0,0,2.8,4.6,3.3,7.1,4,380,620,,Dirt Bike,Polaris Sportsman MV850 and 570,Standard Edition,https://tracker.gg/gta6/vehicles/verus
-'82 Crawler,82-crawler,Off Road Vehicles,land,,AWD,1980's Classic,2,,,2.7,3,3.3,6.6,3,313,475,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/82-crawler
-Rental Bus,rental-shuttle-bus,Transport Vehicles,land,Brute,RWD,2000's Modern,10,,,2.7,2.4,2.8,3,3,266,156,,,1996-2002 Chevrolet Express,Standard Edition,https://tracker.gg/gta6/vehicles/rental-shuttle-bus
-'70 Reclaimer,vapid-70-reclaimer,Pickups,land,Vapid,AWD,1970's Antique,3,2,4,2.6,2.5,2.9,3.6,3,275,208,,Off Road,,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-70-reclaimer
-'80 Yankee,tow-truck,Utility Vehicles,land,Vapid,RWD,1980's Classic,2,,4,2.6,1.9,3.1,3,3,257,147,,,1980s International Harvester S-Series,Standard Edition,https://tracker.gg/gta6/vehicles/tow-truck
-Boxville,boxville,Vans,land,Brute,RWD,2000's Modern,4,,10,2.6,2.7,2.7,3.5,3,276,189,,,GMC Step Van,Standard Edition,https://tracker.gg/gta6/vehicles/boxville
-Cherry Popper Boxville,cherry-popper-boxville,Vans,land,Brute,RWD,2000's Modern,4,,10,2.6,2.7,2.7,3.4,3,276,189,Topper,,,Standard Edition,https://tracker.gg/gta6/vehicles/cherry-popper-boxville
-Finns Reclaimer,finns-reclaimer,Pickups,land,Vapid,AWD,1970's Antique,3,,,2.6,2.5,2.9,3.6,3,275,208,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/finns-reclaimer
-Iota,iota,Trucks,land,Maibatsu,RWD,2000's Modern,2,2,4,2.6,2.2,2.6,3,3,252,161,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/iota
-Nimbe,nimbe,Bikes,land,Nagasaki,RWD,2010's Modern,2,,,2.6,3.5,3.6,1.7,4,338,81,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/nimbe
-Packer,packer,Industrial Vehicles,land,MTL,RWD,2000's Modern,2,2,4,2.6,1.7,2.2,2.5,3,214,129,,None,1994 International 9000/9200,Standard Edition,https://tracker.gg/gta6/vehicles/packer
-Ragno,ragno,Bikes,land,Taci,RWD,2010's Current,2,0,0,2.6,3.6,3.6,1.8,4,344,83,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/ragno
-'83 Moocher,moocher,Vans,land,Willard,RWD,1980's Classic,2,2,10,2.5,1.4,2.8,2.6,3,224,124,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/moocher
-'92 Patriot,92-patriot,Off Road Vehicles,land,,AWD,,4,,,2.5,1.8,2.7,6.7,3,237,452,,,,Standard Edition,https://tracker.gg/gta6/vehicles/92-patriot
-Preacher's Moocher,preachers-moocher,Vans,land,Willard,RWD,1980's Classic,3,,10,2.5,1.4,2.8,2.6,3,224,124,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/preachers-moocher
-Pumper,pumper,Emergency Vehicles,land,MTL,RWD,2000's Modern,5,4,4,2.5,1.8,2.1,2.9,3,212,143,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/pumper
-'78 Journey,journey,Vans,land,Zirconium,RWD,1970's Classic,6,3,10,2.4,1.8,2.5,2.3,3,227,114,,None,1979–1981 Fleetwood Pace Arrow,Standard Edition,https://tracker.gg/gta6/vehicles/journey
-'95 Trotter,trotter,Vans,land,Willard,RWD,1990's Classic,2,3,4,2.4,1.6,2.8,2.6,3,230,126,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/trotter
-'97 Benson,interstate-benson-97,Trucks,land,,RWD,1990's Classic,2,,,2.4,1.7,2.6,2.5,3,,,,None,International 4700 Delivery Truck Chassis,Standard Edition,https://tracker.gg/gta6/vehicles/interstate-benson-97
-'99 Stockade,stockade,Vans,land,Brute,RWD,1990's Classic,4,,,2.4,1.4,2.9,2.4,3,223,120,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/stockade
-DriveShaft Journey,driveshaft-journey,Vans,land,Osprey,RWD,1970's Classic,4,,10,2.4,1.8,2.5,2.3,3,227,114,Driveshaft Famous,,,Standard Edition,https://tracker.gg/gta6/vehicles/driveshaft-journey
-Erotic Journey,erotic-journey,Vans,land,Osprey,RWD,1970's Classic,4,,10,2.4,1.8,2.5,2.3,3,227,114,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/erotic-journey
-Love Fist Youga,love-fist-youga,Vans,land,Bravado,RWD,1970's Antique,2,,10,2.4,2.2,2.8,5.7,3,252,392,Throwback,,,Standard Edition,https://tracker.gg/gta6/vehicles/love-fist-youga
-Rubble,rubble,Trucks,land,Jobuilt,RWD,2000's Modern,2,2,4,2.4,2,2.9,2.8,3,250,145,,None,Peterbilt 359 EXHD,Standard Edition,https://tracker.gg/gta6/vehicles/rubble
-Spritz,spritz,Vans,land,,AWD,2010's Current,2,,,2.3,2.2,2.8,2.7,3,252,147,,,,Standard Edition,https://tracker.gg/gta6/vehicles/spritz
-Biff,cartright-biff,Trucks,land,Cartright,RWD,2000's Modern,2,,4,2.2,1.7,2.7,2.7,3,223,136,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/cartright-biff
-Airport Bus,whiffler-airport-bus,Transport Vehicles,land,Whiffler,RWD,2000's Modern,3,,,2.1,1.4,2.1,2.5,3,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/whiffler-airport-bus
-Aphid,aphid,Bikes,land,,RWD,2010's Modern,1,,,2.1,3.6,2.9,6.8,4,308,530,,,,Standard Edition,https://tracker.gg/gta6/vehicles/aphid
-Bus,bus,Transport Vehicles,land,,RWD,2020's Current,16,,,2.1,1.4,2.1,2.4,3,190,119,,,New Flyer Xcelsior,Standard Edition,https://tracker.gg/gta6/vehicles/bus
-Hauler,cartright-hauler,Trucks,land,Cartright,RWD,2000's Modern,2,2,4,2.1,1.4,2.3,2.5,3,196,124,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/cartright-hauler
-'81 Phantom Custom,phantom,Industrial Vehicles,land,Jobuilt,RWD,1980's Classic,2,2,4,2,1.5,2.2,2.5,3,191,124,,None,Peterbilt 359 EXHD,Standard Edition,https://tracker.gg/gta6/vehicles/phantom
-Blast,mer-can-blast,Off Road Vehicles,land,Mer-can,AWD,2020's Modern,2,0,4,2,3.4,2.5,6.5,3.5,283,516,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/mer-can-blast
-Dashound,dashound,Transport Vehicles,land,Whiffler,RWD,2000's Modern,1,2,4,2,1.3,2.1,2.5,3,181,120,,None,MCI Renaissance E series bus,Standard Edition,https://tracker.gg/gta6/vehicles/dashound
-Phantom 1776,phantom-1776,Trucks,land,Jobuilt,RWD,1980's Classic,4,,4,2,1.5,2.2,2.5,3,191,124,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/phantom-1776
-MB2-10,mb2-10,Trucks,land,,RWD,2000's Modern,2,,,1.8,1.4,2.2,2.2,3,187,111,,,,Standard Edition,https://tracker.gg/gta6/vehicles/mb2-10
-Swamp Blaster,swamp-blaster,Off Road Vehicles,land,,,2000's Modern,,,10,1.7,2.9,2.1,5.9,3.5,,,,,Palm Beach Swamp Buggy,Standard Edition,https://tracker.gg/gta6/vehicles/swamp-blaster
-APC,apc,Military Vehicles,land,,AWD,,1,,,1.6,1,2.1,5.2,7.5,159,316,,,,Standard Edition,https://tracker.gg/gta6/vehicles/apc
-Brigade,brigade,Emergency Vehicles,land,,AWD,,4,,,1.6,1.1,1.9,5.4,3,155,338,,,,Standard Edition,https://tracker.gg/gta6/vehicles/brigade
-Punk Putter Caddy,punk-putter-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1.1,1.3,1.2,3.6,3,128,251,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/punk-putter-caddy
-'82 Caddy,82-caddy,Utility Vehicles,land,,RWD,1980's Classic,2,,,1,0.9,1.2,2.6,3.5,107,133,,,,Standard Edition,https://tracker.gg/gta6/vehicles/82-caddy
-Camo Caddy,camo-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.8,1.2,3.6,3,105,232,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/camo-caddy
-Celebration Caddy,celebration-caddy,Utility Vehicles,land,Maibatsu,RWD,1980's Classic,2,,,1,0.9,1.2,2.6,3.5,107,133,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/celebration-caddy
-Cellerica Caddy,cellerica-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,4,1,0.9,1.2,3.2,3,110,171,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/cellerica-caddy
-Donk Caddy,donk-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/donk-caddy
-Furrow TC 2350,stanley-furrow-tc-2350,Industrial Vehicles,land,Stanley,AWD,2010's Current,1,,4,1,0.3,1,3,3.5,75,166,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/stanley-furrow-tc-2350
-Glamor Caddy,glamor-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/glamor-caddy
-Lowrider Caddy,lowrider-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,2.8,3,110,147,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/lowrider-caddy
-Partytime Caddy,partytime-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,2.8,3,110,147,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/partytime-caddy
-Pink Champagne Caddy,pink-champagne-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/pink-champagne-caddy
-Swampy Sal's Caddy,swampy-sals-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/swampy-sals-caddy
-Sweet Land Caddy,sweet-land-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.6,3,108,222,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/sweet-land-caddy
-Tactical Caddy,tactical-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.6,3,108,222,All-Terrain,,,Standard Edition,https://tracker.gg/gta6/vehicles/tactical-caddy
-'99 Fieldmaster,99-fieldmaster,Industrial Vehicles,land,Jack Sheepe,AWD,1990's Classic,1,,4,0.9,0.3,0.9,2.7,3,71,152,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/99-fieldmaster
-TH42 Telehandler,th42-telehandler,Industrial Vehicles,land,,AWD,2010's Modern,1,,,0.9,0.2,1.1,2.2,7.5,75,107,,,,Standard Edition,https://tracker.gg/gta6/vehicles/th42-telehandler
-Rhino Tank,rhino-tank,Military Vehicles,land,,AWD,,2,,,0.8,0.2,1,2.8,8,65,132,,,,Standard Edition,https://tracker.gg/gta6/vehicles/rhino-tank
-FAN-E,fan-e,Bikes,land,,RWD,2010's Modern,1,,,0.7,0.2,1.1,1.3,4,69,57,,,,Standard Edition,https://tracker.gg/gta6/vehicles/fan-e
-Speedy Boomazoom,speedy-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.6,0.1,0.7,2,4,,,Leonida Man,None,,Standard Edition,https://tracker.gg/gta6/vehicles/speedy-boomazoom
-Airtug,hvy-airtug,Utility Vehicles,land,HVY,RWD,1990's Classic,2,,,0.5,0.1,0.6,1.8,7.5,,,,,Clark CT30,Standard Edition,https://tracker.gg/gta6/vehicles/hvy-airtug
-Bulldozer,bulldozer,Industrial Vehicles,land,,AWD,2010's Current,3,,4,0.4,0.1,0.5,1.3,7.5,28,59,,,,Standard Edition,https://tracker.gg/gta6/vehicles/bulldozer
-CR5013,cr5013,Industrial Vehicles,land,,AWD,1980's Classic,1,,4,0.3,0.1,0.4,0.9,7.5,24,41,,,,Standard Edition,https://tracker.gg/gta6/vehicles/cr5013
-Donk Boomazoom,donk-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/donk-boomazoom
-Independence Boomazoom,independence-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/independence-boomazoom
-Lifta,lifta,Utility Vehicles,land,Karin,AWD,2010's Modern,1,0,0,0.3,0.1,0.3,0.9,8,21,40,,None,Generic Forklift,Standard Edition,https://tracker.gg/gta6/vehicles/lifta
-Nugget Boomazoom,nugget-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/nugget-boomazoom
-Seashell Boomazoom,seashell-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/seashell-boomazoom
-Yesteryear Boomazoom,yesteryear-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/yesteryear-boomazoom
-Boomazoom,boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,0,4,0.2,0.1,0.2,0.7,4,17,31,,None,Generic Mobility Scooter,Standard Edition,https://tracker.gg/gta6/vehicles/boomazoom
-Lowrider Boomazoom,lowrider-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.2,0.1,0.2,0.7,4,17,31,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/lowrider-boomazoom
-Spec Ops Boomazoom,spec-ops-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.2,0.1,0.2,0.7,4,17,31,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/spec-ops-boomazoom
-'19 Buffalo Pursuit,bravado-buffalo-pursuit-19,Emergency Vehicles,land,Bravado,RWD,,4,,,,,,,,,,,,2015 Dodge Charger,Standard Edition,https://tracker.gg/gta6/vehicles/bravado-buffalo-pursuit-19
-'32 Golfer,vapid-golfer-32,Utility Vehicles,land,Vapid,,2010's Modern,1,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-golfer-32
-300-H,lapwing-300-h,Aircraft,air,Lapwing,RWD,1990's Classic,1,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/lapwing-300-h
-Aerobike,endurex-aerobike,Bikes,land,,RWD,2010's Modern,1,,,,,,,,,,,,Pinarello Dogma,Standard Edition,https://tracker.gg/gta6/vehicles/endurex-aerobike
-Airboat 09,airgator-airboat-09,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/airgator-airboat-09
-Ambergris Torlan,ambergris-torlan,Watercraft,sea,Calder,,2020's Modern,1,,,,,,,,,,Blinged up,,,Standard Edition,https://tracker.gg/gta6/vehicles/ambergris-torlan
-Atlantic Volatus,atlantic-volatus,Aircraft,air,Buckingham,,2010's Current,4,,4,,,,,,,,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/atlantic-volatus
-Avalanche Supervolito,avalanche-supervolito,Aircraft,air,Buckingham,,2000's Modern,4,,,,,,,,,,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/avalanche-supervolito
-Azure,seashark-azure,Watercraft,sea,Seashark,,2010's Current,2,,,,,,,,,,,,Sea-Doo Spark,Standard Edition,https://tracker.gg/gta6/vehicles/seashark-azure
-B3000 Excavator,hvy-b3000-excavator,Industrial Vehicles,land,HVY,,1980's Classic,1,1,4,,,,,,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/hvy-b3000-excavator
-BMX,tuff-bmx,Bikes,land,Tuff,RWD,2010's Modern,2,,,,,,,,,,,,BMX bike,Standard Edition,https://tracker.gg/gta6/vehicles/tuff-bmx
-Big Game Airboat,big-game-airboat,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/big-game-airboat
-Black Dragon Mallard,black-dragon-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/black-dragon-mallard
-Black Dragon Maverick,black-dragon-maverick,Aircraft,air,Buckingham,,2010's Current,2,,,,,,,,,,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/black-dragon-maverick
-Blade 500,blade-500,Watercraft,sea,,,2010's Current,3,,,,,,,,,,,,Skater 388,Standard Edition,https://tracker.gg/gta6/vehicles/blade-500
-Blazing Mallard,blazing-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Hot Rods,,,Standard Edition,https://tracker.gg/gta6/vehicles/blazing-mallard
-Blimp,blimp,Aircraft,air,,,,4,1,,,,,,,,,,,Goodyear Aerospace GZ-20,Standard Edition,https://tracker.gg/gta6/vehicles/blimp
-Bogskimmer Sea Sparrow,bogskimmer-sea-sparrow,Aircraft,air,Nagasaki,,1990's Classic,2,,,,,,,,,,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/bogskimmer-sea-sparrow
-Booty Bang Nimbus,booty-bang-nimbus,Aircraft,air,Lapwing,RWD,2000's Modern,2,,4,,,,,,,,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/booty-bang-nimbus
-Brimstone Golfer,brimstone-golfer,Utility Vehicles,land,Vapid,,2010's Modern,1,,4,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/brimstone-golfer
-Buzzard,bottcher-buzzard,Aircraft,air,Bottcher,RWD,,4,,,,,,,,,,,,MD Helicopters AH-6 Little Bird,Standard Edition,https://tracker.gg/gta6/vehicles/bottcher-buzzard
-Buzzard Attack Chopper,buzzard-attack-chopper,Aircraft,air,Nagasaki,,,4,,,,,,,,,,,,MD Helicopters AH-6 Little Bird,Standard Edition,https://tracker.gg/gta6/vehicles/buzzard-attack-chopper
-CB69,calder-cb69,Watercraft,sea,Calder,,2010's Current,,,,,,,,,,,,,Horizon Power Catamarans PC60,Standard Edition,https://tracker.gg/gta6/vehicles/calder-cb69
-Caddy,maibatsu-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,4,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/maibatsu-caddy
-Candyman Scorcher,candyman-scorcher,Bikes,land,Del Perro,RWD,2010's Current,1,,,,,,,,,,Pedal Power,,,Standard Edition,https://tracker.gg/gta6/vehicles/candyman-scorcher
-Cargobob,buckingham-cargobob,Aircraft,air,Buckingham,RWD,,4,,,,,,,,,,,,Sikorsky CH-53K King Stallion,Standard Edition,https://tracker.gg/gta6/vehicles/buckingham-cargobob
-Cellerica Shamal,cellerica-shamal,Aircraft,air,Buckingham,RWD,1980's Classic,2,,,,,,,,,,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/cellerica-shamal
-Clarion,clarion,Watercraft,sea,,,2010's Current,3,,,,,,,,,,,,Cigarette 38 Top Gun and Cigarette 515,Standard Edition,https://tracker.gg/gta6/vehicles/clarion
-Clipper II,reef-clipper-ii,Watercraft,sea,,,,,,,,,,,,,,,,Royal Caribbean International Voyager,Standard Edition,https://tracker.gg/gta6/vehicles/reef-clipper-ii
-Cold Case L35P,cold-case-l35p,Watercraft,sea,Lure Predator,,2000's Modern,,,,,,,,,,,Law & Order,,,Standard Edition,https://tracker.gg/gta6/vehicles/cold-case-l35p
-Como,dingus-como,Watercraft,sea,Dingus,,2010's Modern,4,,4,,,,,,,,,,Rigid-hulled inflatable boat,Standard Edition,https://tracker.gg/gta6/vehicles/dingus-como
-Crake,decker-crake,Aircraft,air,,RWD,1990's Classic,4,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/decker-crake
-Cretacean,rugger-cretacean,Watercraft,sea,Rugger,,1990's Classic,1,,,,,,,,,,,,Shrimp 82 IQF,Standard Edition,https://tracker.gg/gta6/vehicles/rugger-cretacean
-Cruiser,cruiser,Bikes,land,,RWD,1970's Classic,1,0,,,,,,,,,,,Beach Cruiser bike,Standard Edition,https://tracker.gg/gta6/vehicles/cruiser
-Crusher,walter-crusher,Bikes,land,,,,1,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/walter-crusher
-Dibnah,calder-dibnah,Watercraft,sea,Calder,,2010's Modern,2,,,,,,,,,,,,Azimut 85,Standard Edition,https://tracker.gg/gta6/vehicles/calder-dibnah
-Dinghy,dinghy,Watercraft,sea,Nagasaki,,,,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/dinghy
-Dodo,dodo,Aircraft,air,Mammoth,RWD,,4,,,,,,,,,,,,De Havilland Canada DHC-2 Beaver,,https://tracker.gg/gta6/vehicles/dodo
-Dot Matrix Dibnah,dot-matrix-dibnah,Watercraft,sea,Calder,,2010's Modern,2,,,,,,,,,,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/dot-matrix-dibnah
-Dr Sheehan's Airboat,dr-sheehans-airboat,Watercraft,sea,Airgator,,2010's Current,,,4,,,,,,,,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/dr-sheehans-airboat
-Dragonfly Volatus,dragonfly-volatus,Aircraft,air,Buckingham,,2010's Current,4,,4,,,,,,,,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/dragonfly-volatus
-Dump,mtl-dump,Industrial Vehicles,land,MTL,,2000's Modern,1,,4,,,,,,,,,,CAT 789C,Standard Edition,https://tracker.gg/gta6/vehicles/mtl-dump
-Duster,duster,Aircraft,air,Western Company,RWD,1930's Vintage,2,,,,,,,,,,,,Stearman Model 75,Standard Edition,https://tracker.gg/gta6/vehicles/duster
-Erode,del-perro-erode,Bikes,land,Del Perro,,2010's Current,1,,,,,,,,,,,,Crestline RS 75/50 EEB,Standard Edition,https://tracker.gg/gta6/vehicles/del-perro-erode
-Fishing Boat,fishing-boat,Watercraft,sea,,,,,,,,,,,,,,,,Steiger Craft 31 Miami,Standard Edition,https://tracker.gg/gta6/vehicles/fishing-boat
-Flamingo/Pelican,elite-bay-design-flamingo-pelican,Watercraft,sea,,,,,,,,,,,,,,,,"Elliott Bay Design Group's Fisher Island Ferry (such as the Eagle, Pelican, Heron, and Flamingo ferries)",Standard Edition,https://tracker.gg/gta6/vehicles/elite-bay-design-flamingo-pelican
-Flatdeck,hull-flatdeck,Watercraft,sea,,,2000's Modern,1,,,,,,,,,,,,Shipyard De Hoop Brion,Standard Edition,https://tracker.gg/gta6/vehicles/hull-flatdeck
-Fortune,rugger-fortune,Watercraft,sea,Rugger,,,1,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/rugger-fortune
-Garda,dingus-garda,Emergency Vehicles,land,Dingus,,2000's Modern,4,,,,,,,,,,,,RB-S and RB-S II,Standard Edition,https://tracker.gg/gta6/vehicles/dingus-garda
-Ghost Cruiser,ghost-cruiser,Bikes,land,,RWD,1970's Classic,1,,,,,,,,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/ghost-cruiser
-Glacier Erode,glacier-erode,Bikes,land,Del Perro,,2010's Current,1,,,,,,,,,,Pedal Power,,,Standard Edition,https://tracker.gg/gta6/vehicles/glacier-erode
-Guardian TX2,guardian-tx2,Trucks,land,Vapid,,2010's Modern,4,4,6,,,,,,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/guardian-tx2
-Hemming,rugger-hemming,Watercraft,sea,Rugger,,1980's Classic,2,,,,,,,,,,,,Steiger Craft 31 Miami,Standard Edition,https://tracker.gg/gta6/vehicles/rugger-hemming
-Henshaw Rhode,henshaw-rhode,Watercraft,sea,Rugger,,2010's Current,2,,,,,,,,,,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/henshaw-rhode
-Hydroblast,seashark,Watercraft,sea,Seashark,,2010's Modern,2,,4,,,,,,,,,None,Sea Doo RXT,Standard Edition,https://tracker.gg/gta6/vehicles/seashark
-Immortal BMX,immortal-bmx,Bikes,land,Tuff,RWD,2010's Modern,2,,,,,,,,,,Pedal Power,,,Standard Edition,https://tracker.gg/gta6/vehicles/immortal-bmx
-Jason's Personal Kayak,jason-s-personal-kayak,Watercraft,sea,Crest,Other,,1,0,,,,,,,,,,,,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/jason-s-personal-kayak
-Kayak,kayak,Watercraft,sea,Crest,Other,2020's Modern,1,0,,,,,,,,,,,Generic Kayak,Standard Edition,https://tracker.gg/gta6/vehicles/kayak
-Kowaachobee Airboat,kowaachobee-airboat,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/kowaachobee-airboat
-Kyle's Mallard,kyles-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/kyles-mallard
-L20S,lure-predator-l20s,Watercraft,sea,Lure Predator,,2010's Current,1,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/lure-predator-l20s
-L35P,lure-predator-l35p,Watercraft,sea,Lure Predator,,2000's Modern,,,,,,,,,,,,,Contender 25T and Contender 24S boat,Standard Edition,https://tracker.gg/gta6/vehicles/lure-predator-l35p
-Lacewing Maverick,lacewing-maverick,Aircraft,air,Buckingham,,2010's Current,4,,,,,,,,,,Law & Order,,,Standard Edition,https://tracker.gg/gta6/vehicles/lacewing-maverick
-Lombike,lombike,Bikes,land,,,2020's Current,1,,,,,,,,,,,,CitiBike Miami E-Bikes,Standard Edition,https://tracker.gg/gta6/vehicles/lombike
-Love Fist Shamal,love-fist-shamal,Aircraft,air,Buckingham,RWD,1980's Classic,2,,4,,,,,,,,Throwback,,,Standard Edition,https://tracker.gg/gta6/vehicles/love-fist-shamal
-Lurssen 73m Coral Ocean,lurssen-73m-coral-ocean,Watercraft,sea,,,,,,,,,,,,,,,,Lurssen 73m Coral Ocean,Standard Edition,https://tracker.gg/gta6/vehicles/lurssen-73m-coral-ocean
-Mallard,lapwing-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,,None,,Standard Edition,https://tracker.gg/gta6/vehicles/lapwing-mallard
-Marquis,marquis,Watercraft,sea,Dinka,,2000's Modern,4,,,,,,,,,,,,Adjutor Yachts,,https://tracker.gg/gta6/vehicles/marquis
-Maverick,maverick,Aircraft,air,Buckingham,,2010's Current,4,,,,,,,,,,,,Bell 206L Longranger,Standard Edition,https://tracker.gg/gta6/vehicles/maverick
-Meteor Duster,meteor-duster,Aircraft,air,Bottcher,RWD,1930's Vintage,2,,,,,,,,,,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/meteor-duster
-Midsummer Erode,midsummer-erode,Bikes,land,Del Perro,,2010's Current,1,,,,,,,,,,Pedal Power,,,Standard Edition,https://tracker.gg/gta6/vehicles/midsummer-erode
-Millionaire BMX,millionaire-bmx,Bikes,land,Tuff,RWD,2010's Modern,2,,,,,,,,,,Pedal Power,,,Standard Edition,https://tracker.gg/gta6/vehicles/millionaire-bmx
-Mosaic Dibnah,mosaic-dibnah,Watercraft,sea,Calder,,2010's Modern,2,,,,,,,,,,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/mosaic-dibnah
-Naughty Boy Airboat,naughty-boy-airboat,Watercraft,sea,Airgator,,2010's Current,,,4,,,,,,,,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/naughty-boy-airboat
-Nepa,dingus-nepa,Watercraft,sea,Dingus,,2010's Current,3,,,,,,,,,,,,Highfield Sport 900,Standard Edition,https://tracker.gg/gta6/vehicles/dingus-nepa
-Nimbus,lapwing-nimbus,Aircraft,air,Lapwing,RWD,2000's Modern,2,,,,,,,,,,,,Cessna Citation X,Standard Edition,https://tracker.gg/gta6/vehicles/lapwing-nimbus
-Ocean Pearl CB69,ocean-pearl-cb69,Watercraft,sea,Calder,,2010's Current,,,4,,,,,,,,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/ocean-pearl-cb69
-P-996 Lazer,hauners-p-996-lazer,Aircraft,air,,RWD,,1,,,,,,,,,,,,F-16 Fighting Falcon,Standard Edition,https://tracker.gg/gta6/vehicles/hauners-p-996-lazer
-Parachute,parachute,Aircraft,air,,,,,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/parachute
-Police Riot,brute-police-riot,Emergency Vehicles,land,Brute,RWD,2000's Modern,4,,,,,,,,,,,,Lenco BEAR,Standard Edition,https://tracker.gg/gta6/vehicles/brute-police-riot
-Pontoon,hulls-pontoon,Watercraft,sea,,,2010's Current,2,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/hulls-pontoon
-Pussycat Mammatus,pussycat-mammatus,Aircraft,air,Lapwing,RWD,1960's Antique,2,,4,,,,,,,,Girly Pop,,,Standard Edition,https://tracker.gg/gta6/vehicles/pussycat-mammatus
-Rainbow Ripple L20S,rainbow-ripple-l20s,Watercraft,sea,Lure Predator,,2010's Current,1,,4,,,,,,,,Clout Chaser,,,Standard Edition,https://tracker.gg/gta6/vehicles/rainbow-ripple-l20s
-Revolutionary Azure,revolutionary-azure,Watercraft,sea,Seashark,,2010's Current,2,,4,,,,,,,,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/revolutionary-azure
-Rhode,rugger-rhode,Watercraft,sea,Rugger,,2010's Current,2,,,,,,,,,,,,Contender 39ST,Standard Edition,https://tracker.gg/gta6/vehicles/rugger-rhode
-Ridgway,hauners-ridgway,Military Vehicles,land,,AWD,,2,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/hauners-ridgway
-Ripley,brute-ripley,Utility Vehicles,land,Brute,RWD,2000's Modern,2,,,,,,,,,,,,SCHOPF F300,Standard Edition,https://tracker.gg/gta6/vehicles/brute-ripley
-Rudolph Tao,rudolph-tao,Watercraft,sea,Nagasaki,,2020's Current,2,,4,,,,,,,,Leonida Man,None,,Standard Edition,https://tracker.gg/gta6/vehicles/rudolph-tao
-S23 CCS,s23-ccs,Watercraft,sea,Bombora,,2010's Current,,,4,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/s23-ccs
-Scorcher,del-perro-scorcher,Bikes,land,Del Perro,RWD,2010's Current,1,,,,,,,,,,,,"Saracen Zen, Rockshox Domain 180mm",Standard Edition,https://tracker.gg/gta6/vehicles/del-perro-scorcher
-Sea Cab,hulls-sea-cab,Transport Vehicles,land,,,2010's Modern,3,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/hulls-sea-cab
-Sea Enchantress,hulls-sea-enchantress,Watercraft,sea,,,1990's Classic,,,,,,,,,,,,,2005 34' Crusader Boats GFY and Netwon 36' Dive Special,Standard Edition,https://tracker.gg/gta6/vehicles/hulls-sea-enchantress
-Sea Sparrow,sea-sparrow,Aircraft,air,,,1990's Classic,2,,,,,,,,,,,,"Sikorsky S-300 (formerly Hughes 300 and Schweizer 300), Aérospatiale Alouette II",Standard Edition,https://tracker.gg/gta6/vehicles/sea-sparrow
-Sedna,seashark-sedna,Watercraft,sea,Seashark,,2010's Modern,2,,,,,,,,,,,,Sea-Doo RXT-X 300,Standard Edition,https://tracker.gg/gta6/vehicles/seashark-sedna
-Shamal,shamal,Aircraft,air,Buckingham,FWD,1980's Classic,10,,,,,,,,,,,,Learjet 45,,https://tracker.gg/gta6/vehicles/shamal
-Shasa,shasa,Watercraft,sea,,,2010's Current,2,,,,,,,,,,,,Sea Ray 350 Sundancer,Standard Edition,https://tracker.gg/gta6/vehicles/shasa
-Shining Sea Squalo,shining-sea-squalo,Watercraft,sea,Shitzu,,2000's Modern,3,,,,,,,,,,Patriot,,,Standard Edition,https://tracker.gg/gta6/vehicles/shining-sea-squalo
-Silver Bullet Mallard,silver-bullet-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/silver-bullet-mallard
-Speeder,speeder,Watercraft,sea,Pegassi,,,4,,,,,,,,,,,,"Coeur 290 Nighthawk, Cherubini Classic 20",Standard Edition,https://tracker.gg/gta6/vehicles/speeder
-Speeder 700 GT,speeder-700-gt,Watercraft,sea,,,2010's Modern,3,,,,,,,,,,,,Frauscher 1017 GT,Standard Edition,https://tracker.gg/gta6/vehicles/speeder-700-gt
-Squalo,squalo,Watercraft,sea,Shitzu,,2000's Modern,2,,,,,,,,,,,,Chris-Craft Stinger 390x,e14318f0-7403-48ab-ad5b-72f7e81314dc,https://tracker.gg/gta6/vehicles/squalo
-Stolen Valor 300-H,stolen-valor-300-h,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Retro,,,Standard Edition,https://tracker.gg/gta6/vehicles/stolen-valor-300-h
-Streamer 216-C,lapwing-streamer-216-c,Aircraft,air,Lapwing,RWD,1960's Antique,4,,,,,,,,,,,,de Havilland Canada DHC-6 Twin Otter,Standard Edition,https://tracker.gg/gta6/vehicles/lapwing-streamer-216-c
-Street Art Squalo,street-art-squalo,Watercraft,sea,Shitzu,,2000's Modern,3,,4,,,,,,,,Fine Art,,,Standard Edition,https://tracker.gg/gta6/vehicles/street-art-squalo
-SuperVolito,supervolito,Aircraft,air,Buckingham,,2000's Modern,4,,,,,,,,,,,,Eurocopter EC145,Standard Edition,https://tracker.gg/gta6/vehicles/supervolito
-Swift,swift,Aircraft,air,Buckingham,RWD,2000's Modern,4,,,,,,,,,,,,"AgustaWestland AW109, Bell 222",Standard Edition,https://tracker.gg/gta6/vehicles/swift
-Taco Van,brute-taco-van,Utility Vehicles,land,Brute,RWD,2000's Modern,2,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/brute-taco-van
-Tao,nagasaki-tao,Watercraft,sea,Nagasaki,,2020's Modern,2,,,,,,,,,,,,Crownline 275 SS,Standard Edition,https://tracker.gg/gta6/vehicles/nagasaki-tao
-Taxi,taxi,Transport Vehicles,land,Vapid,RWD,,4,,,,,,,,,,,,Ford Crown Victoria,Standard Edition,https://tracker.gg/gta6/vehicles/taxi
-Torlan,calder-torlan,Watercraft,sea,Calder,,2020's Modern,1,,,,,,,,,,,,Azimut Atlantis 45,Standard Edition,https://tracker.gg/gta6/vehicles/calder-torlan
-Tow Truck,vapid-tow-truck,Utility Vehicles,land,Vapid,RWD,,2,,,,,,,,,,,,1980s International Harvester S-Series,Standard Edition,https://tracker.gg/gta6/vehicles/vapid-tow-truck
-Tropic,tropic,Watercraft,sea,Shitzu,,,4,,,,,,,,,,,,,Standard Edition,https://tracker.gg/gta6/vehicles/tropic
-Typhoon Squalo,typhoon-squalo,Watercraft,sea,Shitzu,,2000's Modern,3,,,,,,,,,,Ultra-Luxe,,,Standard Edition,https://tracker.gg/gta6/vehicles/typhoon-squalo
-Valkyrie,buckingham-valkyrie,Aircraft,air,Buckingham,,,4,,,,,,,,,,,,"Bell UH-1Y Venom/UH-1 Iroquois Huey/212/412, Fenestron",Standard Edition,https://tracker.gg/gta6/vehicles/buckingham-valkyrie
-Volatus,buckingham-volatus,Aircraft,air,Buckingham,,2010's Current,4,,,,,,,,,,,,Airbus Helicopters H160,Standard Edition,https://tracker.gg/gta6/vehicles/buckingham-volatus
-Westbound Azure,westbound-azure,Watercraft,sea,Seashark,,2010's Current,2,,4,,,,,,,,Leonida Man,,,Standard Edition,https://tracker.gg/gta6/vehicles/westbound-azure
-Will O' The Wisp Airboat,will-o-the-wisp-airboat,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,Swamp Style,,,Standard Edition,https://tracker.gg/gta6/vehicles/will-o-the-wisp-airboat
-Yakuruna,calder-yakuruna,Watercraft,sea,Calder,,2010's Modern,3,,,,,,,,,,,,Riva 86 Domino,Standard Edition,https://tracker.gg/gta6/vehicles/calder-yakuruna
+name,slug,vehicleClass,vehicleType,manufacturer,drivetrain,era,seats,doors,storage,speed,acceleration,asphaltHandling,offRoadHandling,strength,asphaltRating,offRoadRating,standoutTag,specialist,realWorldInspiration,contentPack
+Andrew Node's Thrax,andrew-nodes-thrax,Super Cars,land,Truffade,AWD,2010's Modern,2,,,9.2,8.9,7.5,3.8,3,847,292,Ultra-Luxe,,,Standard Edition
+Black Widow Emerus,black-widow-emerus,Super Cars,land,Progen,RWD,2010's Current,2,,,8.9,8.6,8.4,3.4,3.6,863,212,Street Racer,,,Standard Edition
+Honeycomb Emerus,honeycomb-emerus,Super Cars,land,Progen,RWD,2010's Current,2,,,8.9,8.6,8.4,3.4,3,862,213,Ultra-Luxe,,,Standard Edition
+Seaspray Emurus,seaspray-emurus,Super Cars,land,Progen,RWD,2010's Current,2,2,,8.9,8.6,8.4,3.4,3.6,213,863,,Luxury,McLaren Senna,Standard Edition
+Status RSX,status-rsx,Super Cars,land,Grotti,AWD,2020's Current,2,,,8.7,8.7,7,3.8,3,811,270,Stock Car,,,Standard Edition
+Thrax,thrax,Super Cars,land,Truffade,AWD,2010's Modern,2,,2,8.7,8.6,7.5,3.8,3,824,286,,Luxury,,Standard Edition
+Dante's Vitello,dantes-vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.6,8.9,8.6,3.8,3,873,297,Ultra-Luxe,,,Standard Edition
+Dolce Vita RSX,dolce-vita-rsx,Super Cars,land,Grotti,AWD,2020's Current,2,,2,8.6,8.7,7,3.8,3,808,270,Ultra-Luxe,,,Standard Edition
+Royal Ruby Emerus,royal-ruby-emerus,Super Cars,land,Progen,RWD,2010's Current,2,2,2,8.6,8.4,8.4,3.4,3.7,852,213,,Luxury,McLaren Senna ,Standard Edition
+Class Act Comet,class-act-comet,Sports Cars,land,Pfister,RWD,1980's Classic,2,,2,8.5,8.4,6.1,4,3,,,,Tuner,Porsche 911,Standard Edition
+Dragon Gate Furia,dragon-gate-furia,Super Cars,land,Piccia,RWD,2020's Current,2,,2,8.5,8.6,7.3,3.6,3,810,239,Ultra-Luxe,,,Standard Edition
+Purple Drank Emerus,purple-drank-emerus,Super Cars,land,Progen,RWD,2010's Current,2,2,,8.5,8.4,8.8,2.8,3,862,157,,Luxury,Mclaren Senna,Standard Edition
+Splattered Vitello,splattered-vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.4,8.6,8.2,3.8,3,844,296,Fine Art,,,Standard Edition
+Devil's Rope Gauntlet,devils-rope-gauntlet,Muscle Cars,land,Bravado,RWD,2010's Modern,2,,2,8.3,8.3,6.4,2.9,3.5,761,169,Rippped & Shredded,,,Standard Edition
+Emerus,emerus,Super Cars,land,Progen,RWD,2010's Current,2,2,,8.3,8.3,8.4,3.4,3,837,210,,Luxury,,Standard Edition
+Gold Rope Infernus,gold-rope-infernus,Super Cars,land,Pegassi,RWD,1990's Classic,2,,2,8.3,8,6.6,3.6,3,757,240,Blinged up,,,Standard Edition
+Tsunami Zorrusso,tsunami-zorrusso,Super Cars,land,Granforma,AWD,2010's Current,2,,2,8.3,8.6,7.3,3.8,4,810,302,Street Racer,,,Standard Edition
+Lipgloss Vitello,lipgloss-vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.2,8.4,8.2,3.8,3,832,297,Girly Pop,,,Standard Edition
+Mojito Tempesta,mojito-tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,8.2,8.6,7.3,3.8,3.7,807,284,Street Racer,,,Standard Edition
+Vice Vinyl Coquette,vice-vinyl-coquette,Sports Cars,land,Invetero,RWD,2020's Current,2,,2,8.2,8.1,6.4,3.6,3,753,245,Street Racer,,,Standard Edition
+Vitello,vitello,Super Cars,land,Pegassi,AWD,2010's Modern,2,2,2,8.2,8.4,8.2,3.8,3,832,297,,Luxury,Lamborghini Aventador,Standard Edition
+Raul's Tempesta,rauls-tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,,8.1,8.5,6.3,5.8,3,761,631,Ultra-Luxe,,,Standard Edition
+Burning Cypher,burning-cypher,Coupes,land,Ubermacht,RWD,2020's Current,2,,,8,8.3,5.2,2.4,3,707,124,Stock Car,,,Standard Edition
+Big Cat Furia,big-cat-furia,Super Cars,land,Piccia,RWD,2010's Current,2,2,2,7.8,8.2,7.3,3.6,3,781,239,Leonida Man,Luxury,,Standard Edition
+Copperheads Gauntlet,copperheads-gauntlet,Muscle Cars,land,Bravado,RWD,2010's Modern,2,,2,7.8,7.8,5.7,4.2,3,703,324,Clout Chaser,,,Standard Edition
+Furia,furia,Super Cars,land,Piccia,RWD,2020's Current,2,,2,7.8,8.2,7.3,3.6,3,781,239,,Luxury,Ferrari 488 Pista,Standard Edition
+Gauntlet Hellfire,gauntlet-hellfire,Muscle Cars,land,Bravado,RWD,2010's Modern,2,,2,7.8,7.8,5.7,3.6,3,705,240,,Muscle,2018 Dodge Challenger Demon,Standard Edition
+Cheetah 1010,cheetah-1010,Super Cars,land,Grotti,RWD,1990's Classic,2,,,7.7,7.1,6.6,3.9,3,708,283,Ultra-Luxe,,,Standard Edition
+Comet S2,comet-s2-cabrio,Sports Cars,land,Pfister,RWD,2020's Current,2,2,2,7.7,8,7.6,3.6,3,,,,Luxury,Porsche 911 Turbo S Cabriolet,Standard Edition
+Gentrifier Comet,gentrifier-comet,Sports Cars,land,Pfister,RWD,2020's Current,2,,,7.7,8,7.5,3.6,3,776,238,Ultra-Luxe,,,Standard Edition
+Burnished Alvino,burnished-alvino,Bikes,land,Principe,RWD,2020's Current,2,,,7.6,8.3,7.9,2.3,4,804,118,Race Bikes,,,Standard Edition
+Gold Rush Tempesta,gold-rush-tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,7.6,7.8,6.9,3.8,3,748,284,Blinged up,,,Standard Edition
+Lagoon Schafter,lagoon-schafter,Sedans,land,Benefactor,RWD,2010's Modern,4,,4,7.6,7.5,4.5,3.9,3,639,278,Street Racer,,,Standard Edition
+Tempesta,tempesta,Super Cars,land,Pegassi,AWD,2010's Modern,2,,2,7.6,7.8,6.9,3.8,3,748,284,,Luxury,Lamborghini Huracán,Standard Edition
+Venturas BLVD Elegy,venturas-blvd-elegy,Coupes,land,Annis,AWD,,2,2,4,7.6,8.6,6.8,4,3.7,773,298,Street Racer,Tuner,Nissan Skyline (R33),75977f71-387e-4103-b8d3-2b9b8430880e
+Itali RSX,itali-rsx,Super Cars,land,Grotti,AWD,2020's Current,2,,2,7.5,8.1,7,3.8,3,762,270,,Luxury,,Standard Edition
+Zorrusso,zorrusso,Super Cars,land,Pegassi,AWD,2010's Current,2,2,2,7.5,7.8,7.1,3.8,3,749,301,,Luxury,Italdesign Zerouno,Standard Edition
+Bloodless Jugular,bloodless-jugular,Sedans,land,Ocelot,AWD,2010's Modern,4,,4,7.4,8.2,6.1,2.6,3,728,146,Street Racer,,,Standard Edition
+Emilio's Lectro,emilios-lectro,Bikes,land,Principe,RWD,2010's Modern,2,,,7.4,8.1,7.5,2.3,4,774,118,Race Bikes,,,Standard Edition
+Yago's Elegy,yagos-elegy,Coupes,land,Annis,AWD,1990's Classic,2,,,7.4,8.4,6.7,2.9,3.7,757,208,Street Racer,,,Standard Edition
+Bourbon Windsor,buckingham-bourbon-windsor,Coupes,land,Buckingham,RWD,2010's Current,2,2,4,7.3,7.3,4,4.6,4.8,607,389,,Donks,Rolls Royce Phanton,Standard Edition
+DriveShaft Banshee,driveshaft-banshee,Sports Cars,land,Bravado,RWD,2000's Modern,2,,2,7.3,7.4,5.2,6.9,3.4,657,743,Driveshaft Famous,,,Standard Edition
+Pixel Elegy,pixel-elegy,Coupes,land,Annis,AWD,1990's Classic,2,,2,7.3,8.5,7.2,2.3,3,776,150,Street Racer,,,Standard Edition
+Bareback Cypher,bareback-cypher,Coupes,land,Ubermacht,RWD,2020's Current,2,,2,7.2,7.8,4.9,5.7,3,656,574,Street Racer,,,Standard Edition
+Enforcer Coquette,enforcer-coquette,Sports Cars,land,Invetero,RWD,2020's Current,2,2,2,7.2,7.6,6.5,3.6,3,712,238,Law & Order,None,,Standard Edition
+Nightlight Schafter,nightlight-schafter,Sedans,land,Benefactor,RWD,2010's Modern,4,,4,7.2,7.5,6.2,2.9,3,698,187,Street Racer,,,Standard Edition
+Penumbra (Paul Walker Tribute),penumbra-paul-walker-tribute,Coupes,land,Maibatsu,FWD,1990's Classic,2,2,2,7.2,7.6,5.8,1.9,3,684,90,,Tuner,Mitsuhashi Eclipse (Fast and Furious),Standard Edition
+'96 Infernus,96-infernus,Super Cars,land,Pegassi,RWD,1990's Classic,2,2,2,7.1,7.3,6.6,3.6,3,704,241,,Luxury,Lamborghini Diablo,Standard Edition
+Drifter Elegy,drifter-elegy,Coupes,land,Annis,RWD,1990's Classic,1,2,2,7.1,7,2.4,2.2,3.7,532,114,Street Racer,Tuner,,Standard Edition
+KD's SFB 1000,kds-sfb-1000,Bikes,land,Nagasaki,RWD,2020's Current,2,,,7.1,8.1,8.1,2.3,4,796,121,Race Bikes,,,Standard Edition
+Neon,neon,Sports Cars,land,,AWD,2020's Current,4,,2,7.1,7.5,5.9,3.9,3,683,357,,Luxury,,Standard Edition
+Pop Art Cypher,pop-art-cypher,Coupes,land,Ubermacht,RWD,2020's Current,2,,2,7.1,7.8,5.2,3.9,3,669,272,Fine Art,,,Standard Edition
+SFB 1000,sfb-1000,Bikes,land,,RWD,2020's Current,2,,0,7.1,8.1,8.1,2.3,4,796,121,,,,Standard Edition
+Twinstripe Vigero,twinstripe-vigero,Muscle Cars,land,Declasse,RWD,2010's Current,2,,2,7.1,7.1,5.6,3.4,3,656,219,Street Racer,,,Standard Edition
+Coquette D10,coquette-d10,Sports Cars,land,Invetero,RWD,2020's Current,2,2,2,7,7.5,6.5,3.6,3,707,238,,Luxury,Chevrolet Corvette C8,Standard Edition
+Revival Kit Car,revival-kit-car,Sports Cars,land,Reynolds,RWD,1960's Antique,2,,,7,7.4,5.5,3.8,3,663,286,Retro,,,Standard Edition
+Smokescreen Carbon RS,smokescreen-carbon-rs,Bikes,land,Nagasaki,RWD,2010's Modern,2,,,7,8,7.6,2.3,4,768,120,Race Bikes,,,Standard Edition
+V-STR,v-str,Sports Cars,land,,RWD,2010's Modern,4,,,7,7.2,4.5,4.5,3,616,373,,Tuner,,Standard Edition
+'64 Mamba GT,mamba-gt,Sports Cars,land,Declasse,RWD,1960's Antique,2,2,2,6.9,7.2,6.3,3.2,3,683,199,,Luxury,Shelby Daytona Coupe,e14318f0-7403-48ab-ad5b-72f7e81314dc
+Alvino V1,alvino-v1,Bikes,land,Principe,RWD,2020's Current,2,0,,6.9,7.9,7.9,2.3,4,771,120,,,Ducati Panigale V2 Sport Bike,Standard Edition
+Chameleon Elegy,chameleon-elegy,Coupes,land,Annis,AWD,1990's Classic,2,,,6.9,7.8,4.8,3.9,3,652,295,Street Racer,Tuner,,Standard Edition
+Charred Toros,charred-toros,SUVS,land,Pegassi,AWD,2010's Current,4,,6,6.8,7.9,4.1,5.2,3,623,525,Donks,,,Standard Edition
+Rampant Stallion,rampant-stallion,Muscle Cars,land,Classique,RWD,1960's Antique,2,,,6.8,7.2,3.9,3.4,3,585,229,Hot Rods,,,Standard Edition
+Spiderweb Coquette,spiderweb-coquette,Muscle Cars,land,Invetero,RWD,1960's Antique,2,,,6.8,6.6,3.3,4.4,3,541,375,Retro,,,Standard Edition
+Carbon RS,carbon-rs,Bikes,land,Nagasaki,RWD,2010's Modern,2,0,,6.7,7.7,7.6,2.3,4,750,120,,,"Ducati 1199, EBR 1190RS",Standard Edition
+Darkling Dominator,darkling-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,2,6.7,7.3,4.9,3.9,3,626,280,Stock Car,,,Standard Edition
+Hung Carbon RS,hung-carbon-rs,Bikes,land,Nagasaki,RWD,2010's Modern,2,,,6.7,7.7,7.6,2.3,4,750,120,Fine Art,,,Standard Edition
+Raiden,coil-raiden,Sedans,land,Coil,AWD,2010's Modern,5,4,4,6.7,7.7,4.7,4.5,3,636,445,,None,Tesla Model S,Standard Edition
+Schutzen,benefactor-schutzen,Coupes,land,Benefactor,RWD,2010's Modern,4,,2,6.7,7.1,5.9,3.6,3,,,,Luxury,Vision Mercedes-Maybach 6 Cabriolet,Standard Edition
+'95 Cheetah,cheetah-95,Super Cars,land,Grotti,RWD,1990's Classic,2,2,2,6.6,5.9,6.5,4.4,3,633,350,,Luxury,Ferrari Testarossa,e14318f0-7403-48ab-ad5b-72f7e81314dc
+Caliente Picador,caliente-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,6,6.6,6.7,3.5,4.4,3,549,369,Hot Rods,,,Standard Edition
+DWNPLY's Schutzen,dwnplys-schutzen,Coupes,land,Benefactor,RWD,2010's Modern,4,,2,6.6,7.1,5.8,4.2,3,656,329,Clout Chaser,,,Standard Edition
+Hornet Growler,hornet-growler,Sports Cars,land,Pfister,RWD,2020's Current,2,,2,6.6,7.6,7,3.8,3,719,279,Street Racer,,,Standard Edition
+Jugular,jugular,Sports Cars,land,Ocelot,AWD,2010's Modern,4,,4,6.6,7.3,5.8,3.9,3,662,306,,Luxury,Jaguar XE SV Project 8,Standard Edition
+Preziosa Cheetah,preziosa-cheetah,Super Cars,land,Grotti,RWD,1990's Classic,2,,,6.6,5.9,6.5,4.4,3,633,350,Ultra-Luxe,Luxury,,Standard Edition
+Vigero ZX Convertible,vigero-zx-convertible,Muscle Cars,land,Declasse,RWD,2010's Current,2,,2,6.6,6.8,5.4,3.9,3,628,272,,Muscle,Chevrolet Camaro Gen VI,Standard Edition
+Cypher,cypher,Sports Cars,land,Ubermacht,RWD,2020's Current,2,,2,6.5,7.2,4.9,4.5,3,622,369,,Tuner,BMW M2,Standard Edition
+Firebug Dominator,firebug-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,2,6.5,7.2,5.2,4.1,3,632,305,Rippped & Shredded,,,Standard Edition
+Freddie's Dubsta,freddies-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,6.5,7.6,3.9,5,3,603,494,Blinged up,,,Standard Edition
+Murica Dominator,murica-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,,6.5,7,5.5,2.8,3,635,219,Stock Car,,,Standard Edition
+Oubliette Coquette,oubliette-coquette,Muscle Cars,land,Invetero,RWD,1960's Antique,2,,,6.5,6.3,3.3,4.4,3,525,368,Retro,,,Standard Edition
+Kinetic Dominator,kinetic-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,2,6.4,7,4.9,3.9,3,607,279,Street Racer,,,Standard Edition
+Lectro,lectro,Bikes,land,,RWD,2010's Modern,2,,,6.4,7.4,7.5,2.3,4,726,117,,,,Standard Edition
+Blue Drake Penumbra,blue-drake-penumbra,Coupes,land,Maibatsu,FWD,1990's Classic,2,,2,6.3,6.9,5.7,2.6,3,637,155,Stock Car,,,Standard Edition
+Carbonizzare,carbonizzare,Sports Cars,land,Grotti,RWD,2010's Modern,2,2,2,6.3,7.1,6,3.6,3,657,236,,Luxury, Ferrari 458 Italia,Standard Edition
+Crushed Velvet Double-T,crushed-velvet-double-t,Bikes,land,Dinka,RWD,2000's Modern,2,,0,6.3,7.9,7.4,2.3,4,744,120,Race Bikes,,,Standard Edition
+Dogfight FCR,dogfight-fcr,Bikes,land,Ubermacht,RWD,2010's Modern,1,,,6.3,7.7,6.5,2.3,4,701,119,Retro,,,Standard Edition
+Dominator GT,dominator-gt,Muscle Cars,land,Vapid,RWD,2020's Modern,2,2,2,6.3,6.8,5.7,3.9,3,631,283,,Muscle,Ford Mustang,Standard Edition
+Double-T,double-t,Bikes,land,Dinka,RWD,2000's Modern,2,0,0,6.3,7.9,7.4,2.3,4,744,120,,,Honda CBR,Standard Edition
+DriveShaft Gauntlet,driveshaft-gauntlet,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,6.3,6.3,3.7,3.9,3,532,272,Driveshaft Famous,,,Standard Edition
+Emancipator Stallion,emancipator-stallion,Muscle Cars,land,Classique,RWD,1960's Antique,2,,,6.3,6.4,3.8,4.5,5,541,364,Rippped & Shredded,,,Standard Edition
+Revenant Gauntlet,revenant-gauntlet,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,6.3,6.2,3.7,3.9,3,532,270,Rippped & Shredded,,,Standard Edition
+Bloodbath Phoenix,bloodbath-phoenix,Muscle Cars,land,Imponte,RWD,1970's Restored,2,,2,6.2,6.7,3.9,4.8,3,,,,Muscle,,Standard Edition
+Buttermilk Comet Retro,buttermilk-comet-retro,Sports Cars,land,Pfister,RWD,1980's Classic,2,,2,6.2,6.4,6.1,4.6,3,625,379,Blinged up,,,Standard Edition
+Fatstacks Dubsta,fatstacks-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,6.2,7.2,4,4.4,3,,,,Tuner,Mercedes G Wagon,Standard Edition
+Paragon,paragon-r,Sports Cars,land,Enus,AWD,2010's Current,2,,2,6.2,7.2,5.8,3.9,3,650,316,,Luxury,2018 Bentley Continental GT,Standard Edition
+Queen Bee Paragon,queen-bee-paragon,Coupes,land,Ascot,AWD,2010's Current,2,,,6.2,7.2,5.9,3.9,3,654,316,Blinged up,,,Standard Edition
+'88 Comet,pfister-88-comet,Sports Cars,land,Pfister,RWD,1980's Classic,2,2,2,6.1,6.4,6.5,4,3.7,279,640,,Tuner,Porsche 911,Standard Edition
+Coquette,coquette,Sports Cars,land,Invetero,RWD,2010's Modern,2,2,2,6.1,6.8,5.5,3.9,3,621,272,,Luxury,2014 Corvette Stingray,Standard Edition
+DriveShaft Sovereign,driveshaft-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,6.1,6.4,5.8,3.3,4,615,202,Driveshaft Famous,,,Standard Edition
+Apocalypse Stallion,apocalypse-stallion,Muscle Cars,land,Classique,RWD,1960's Antique,2,,,6,6.4,3.2,6.9,3.7,512,702,Demolition Derby,,,Standard Edition
+Banshee,banshee,Sports Cars,land,Bravado,RWD,2000's Modern,2,2,2,6,6.3,5.8,3.8,3,611,279,,Luxury,Dodge Viper,Standard Edition
+Cherry Bomb Chino,cherry-bomb-chino,Muscle Cars,land,Dundreary,RWD,1960's Antique,2,,4,6,6.6,3.6,4.2,3,537,357,Rippped & Shredded,,,Standard Edition
+GILF Windsor,gilf-windsor,Coupes,land,Buckingham,RWD,2010's Current,4,,4,6,6.9,4.6,4.4,3,589,372,Girly Pop,,,Standard Edition
+Gold Scarab Windsor,gold-scarab-windsor,Coupes,land,Buckingham,RWD,2010's Current,4,,,6,6.9,4.6,4.3,3,588,369,Blinged up,,,Standard Edition
+Lustrous Toros,lustrous-toros,SUVS,land,Pegassi,AWD,2010's Current,4,,6,6,7.1,4.8,4.5,3,604,396,Blinged up,,,Standard Edition
+Sal's Chino,sals-chino,Muscle Cars,land,Dundreary,RWD,1960's Antique,2,,,6,6.6,3.8,2.5,3,544,208,Retro,,,Standard Edition
+Schafter V12,schafter-v12,Sports Cars,land,Benefactor,RWD,2000's Modern,4,4,4,6,6.6,4.5,4.5,3,571,376,,Tuner,Brabus E V12,Standard Edition
+Seafoam Picador,seafoam-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,6,5.8,3.4,4.4,3,499,333,Low Riders,,,Standard Edition
+Toros,toros,SUVS,land,Pegassi,AWD,2010's Current,4,,4,6,7,4.7,4.5,3,599,391,,Luxury,Lamborghini Urus,Standard Edition
+Windsor Drop,windsor,Coupes,land,Enus,RWD,2010's Current,2,,2,6,6.9,4.7,4.3,3,590,366,,Luxury,Rolls Royce Wraith,Standard Edition
+'64 Coquette,64-coquette,Muscle Cars,land,Invetero,RWD,1960's Antique,2,2,,5.9,5.7,3.3,4.4,3,354,488,,Muscle,'64 Corvette ,Standard Edition
+Anarchist Dominator,anarchist-dominator,Muscle Cars,land,Vapid,RWD,1960's Antique,4,,2,5.9,6.4,3.9,2.4,3,539,126,Rippped & Shredded,,,Standard Edition
+Blood Fever Sovereign,blood-fever-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,5.9,6.3,5.8,3.3,4,611,199,Hot Rods,,,Standard Edition
+Booty FCR 1000,booty-fcr-1000,Bikes,land,Ubermacht,RWD,2010's Modern,1,,,5.9,7.4,6.5,2.3,4,681,119,Blinged up,,,Standard Edition
+Diamond Jubilee,diamond-jubilee,SUVS,land,Buckingham,AWD,2020's Current,4,,,5.9,6.8,4.5,4.5,3,577,383,Ultra-Luxe,,,Standard Edition
+FCR 1000,fcr-1000,Bikes,land,,RWD,2010's Modern,1,,,5.9,7.4,6.5,2.3,4,681,119,,,,Standard Edition
+Raul's Coquette Classic,rauls-coquette-classic,Muscle Cars,land,Invetero,RWD,1960's Antique,2,,,5.9,5.8,3.3,4.4,3,492,362,Retro,,,Standard Edition
+Smuggler Caracara,smuggler-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,6,5.9,7.3,3,7.6,4.2,537,814,All-Terrain,,,Standard Edition
+Turbo Ruiner,turbo-ruiner,Coupes,land,Imponte,RWD,1980's Classic,2,,2,5.9,6.4,3.8,4.4,3,534,376,Hot Rods,,,Standard Edition
+Battler Picador,battler-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,5.8,5.5,4,4.4,3.7,506,329,Stock Car,,,Standard Edition
+PMP 700,pmp-700,Sedans,land,Schyster,RWD,2010's Current,4,4,4,5.8,6.4,4.3,4.5,3,551,353,,Donks,Second-generation Chrysler 300 (LD),Standard Edition
+Soaring Phoenix,soaring-phoenix,Muscle Cars,land,Imponte,RWD,1970's Classic,2,,2,5.8,6.3,3.4,3.8,3,513,275,Rippped & Shredded,,,Standard Edition
+Dominator ASP,dominator-asp,Muscle Cars,land,Vapid,RWD,2000's Modern,2,2,,5.7,6.2,4.6,4.4,3,552,337,,Muscle,Ford Mustang SVT Cobra R,Standard Edition
+Esskey,esskey,Bikes,land,,RWD,2010's Current,2,,,5.7,6.8,6.5,3.1,4,649,188,,,,Standard Edition
+Malibu Zombie Bobber,malibu-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.7,6.4,5.5,3.3,4,598,214,Throwback,,,Standard Edition
+Martha's Vamos,marthas-vamos,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,2,5.7,5.8,3.3,4.4,3,487,318,Rippped & Shredded,,,Standard Edition
+Vectre,vectre,Sports Cars,land,Emperor,RWD,2020's Current,2,,2,5.7,6.5,5,4.5,3,577,345,,Tuner,Lexus RC F,Standard Edition
+Verdant Buccaneer,verdant-buccaneer,Muscle Cars,land,Albany,RWD,1960's Antique,2,,,5.7,6.3,3.2,4.5,3,501,360,Low Riders,,,Standard Edition
+Ahol Blista,ahol-blista,Coupes,land,Dinka,FWD,1980's Classic,2,,,5.6,6,3.9,4.2,3,516,310,Fine Art,,,Standard Edition
+Dominator,vapid-dominator,Muscle Cars,land,Vapid,RWD,2000's Modern,2,,,5.6,6,4.4,3.9,3,,,,Muscle,,Standard Edition
+Searing Zombie Bobber,searing-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.6,6.3,5.5,3.3,4,590,213,Chopper,,,Standard Edition
+Thicc Esskey,thicc-esskey,Bikes,land,Principe,RWD,2010's Current,2,,,5.6,6.8,5.7,7.1,4,614,745,All-Terrain,,,Standard Edition
+'19 Buffalo,bravado-buffalo-19,Sedans,land,Bravado,RWD,2010's Current,4,,4,5.5,6.4,4.7,4.4,3,,,,Tuner,2015 Dodge Charger,Standard Edition
+'50 Hermes,albany-hermes-50,Muscle Cars,land,Albany,RWD,1950's Antique,2,,,5.5,6.1,3.8,4.5,3,,,,,Mercury Eight (1949),Standard Edition
+'68 Stallion,68-stallion,Muscle Cars,land,,RWD,1960's Antique,2,,,5.5,5.7,3.7,4.5,3,492,323,,Muscle,,Standard Edition
+'90 Elegy,elegy-retro,Sports Cars,land,Annis,AWD,1990's Classic,2,,2,5.5,6.4,4.8,3.9,3,565,286,,Tuner,,Standard Edition
+Bullion Gauntlet,bullion-gauntlet,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,5.5,5.3,3.6,4.5,3,474,334,Rippped & Shredded,,,Standard Edition
+Cuban Hermes,cuban-hermes,Muscle Cars,land,Albany,RWD,1950's Antique,2,,,5.5,6.1,3.8,4.5,3,515,347,Throwback,,,Standard Edition
+Emerald Zombie Bobber,emerald-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.5,6.6,5.5,3.3,4,599,211,Chopper,,,Standard Edition
+Growler,growler,Sports Cars,land,Pfister,RWD,2020's Current,2,1,2,5.5,6.3,6.8,3.9,3,635,280,,Luxury,Porsche 718 Cayman,Standard Edition
+Intruder,intruder,Sedans,land,Karin,RWD,2000's Modern,4,4,6,5.5,5.8,3.8,4.5,3,503,353,,Tuner,Infiniti Q45/I30,Standard Edition
+'69 Gauntlet Custom,bravado-gauntlet-custom-69,Muscle Cars,land,Bravado,RWD,1960's Antique,2,,,5.4,5,3.6,3.4,3,,,,Muscle,First generation Dodge Challenger,Standard Edition
+Black Moth Kamacho,black-moth-kamacho,SUVS,land,Canis,AWD,2010's Modern,4,,6,5.4,6.9,3,8.3,3.7,514,814,All-Terrain,,,Standard Edition
+Bubblegum Growler,bubblegum-growler,Sports Cars,land,Pfister,RWD,2020's Current,2,,2,5.4,6.1,6.5,3.8,3,616,274,Girly Pop,,,Standard Edition
+Cheshire Rebel,cheshire-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,5.4,5.9,4.3,5.4,5,522,428,Demolition Derby,,,Standard Edition
+DIY Chavos,diy-chavos,Sedans,land,Dinka,FWD,2010's Current,4,,4,5.4,5.8,3.9,4.2,3,,,Leonida Man,Donks,,Standard Edition
+Jubilee,jubilee,SUVS,land,Enus,AWD,2020's Current,4,,4,5.4,6.1,4.4,5.1,3,538,440,,Luxury,Rolls-Royce Cullinan,
+Oxygen Zombie Bobber,oxygen-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,5.4,6.3,5.5,3.3,4,585,207,Hot Rods,,,Standard Edition
+Vanessa's Growler,vanessas-growler,Sports Cars,land,Pfister,RWD,2020's Current,2,,2,5.4,6.1,6.5,3.8,3,616,274,Girly Pop,,,Standard Edition
+8F Drafter,8f-drafter,Sports Cars,land,,AWD,2010's Modern,2,,,5.3,6.6,5,4.5,3,576,370,,Tuner,,Standard Edition
+Astron,astron,SUVS,land,Pfister,AWD,2020's Current,4,4,6,5.3,6.5,5.1,4.5,3,576,352,,Luxury,Porsche Macan,Standard Edition
+Baller ST-D,baller-st-d,SUVS,land,Gallivanter,AWD,2020's Current,4,4,6,5.3,6.4,4.2,5,3,540,441,,Luxury,Range Rover Sport,Standard Edition
+Big Shot Baller-STD,big-shot-baller-std,SUVS,land,Gallivanter,AWD,2020's Current,4,,6,5.3,6.4,4.2,5,3,540,439,Blinged up,,,Standard Edition
+FR36,fr36,Coupes,land,Fathom,RWD,2000's Modern,2,,,5.3,5.8,4.2,4.5,3,,,,Tuner,,Standard Edition
+Party Girl Penumbra,party-girl-penumbra,Coupes,land,Maibatsu,FWD,2000's Modern,2,,2,5.3,5.7,4.2,4.3,3,512,331,Girly Pop,,,Standard Edition
+Penumbra,penumbra,Coupes,land,Maibatsu,FWD,2000's Modern,2,2,2,5.3,5.7,4.2,4.3,3,512,331,,Tuner,Mitsubishi Eclipse,Standard Edition
+Pink Licorice Astron,pink-licorice-astron,SUVS,land,Pfister,AWD,2020's Current,4,,6,5.3,6.5,5.1,4.5,3,577,353,Girly Pop,,,Standard Edition
+Sandblasted Cliffhanger,sandblasted-cliffhanger,Bikes,land,Western,RWD,1970's Antique,2,,,5.3,6.2,5.4,7.7,4,574,744,All-Terrain,,,Standard Edition
+'07 Buffalo,buffalo,Sports Cars,land,Bravado,RWD,2000's Modern,4,4,,5.2,5.4,4.3,4.5,3,497,330,,Tuner,Dodge Charger,Standard Edition
+Chavos XS,dinka-chavos-xs,Sedans,land,Dinka,FWD,2010's Current,4,,4,5.2,5.7,3.9,4.2,3,,,,,Honda Accord (10th Gen),Standard Edition
+Pacific Manchez,pacific-manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,,,5.2,7.5,5.2,2.5,4,616,134,Race Bikes,,,Standard Edition
+Sludge Wraith Injection,sludge-wraith-injection,Off Road Vehicles,land,BF,RWD,1970's Antique,2,,,5.2,6.2,3.7,7.9,3,508,765,All-Terrain,,,Standard Edition
+'65 Dominator,dominator,Muscle Cars,land,Vapid,RWD,1960's Classic,2,2,2,5.1,5.6,3.7,4.5,3,481,343,,Muscle,Ford Mustang,Standard Edition
+'72 Deviant,deviant,Muscle Cars,land,Schyster,RWD,1970's Antique,2,2,,5.1,5.2,3.7,4.5,3,468,323,,,1972 AMC Javelin,e14318f0-7403-48ab-ad5b-72f7e81314dc
+'72 Picador,72-picador,Muscle Cars,land,,RWD,1970's Antique,2,,,5.1,4.8,3.4,4.4,3,440,313,,Muscle,,Standard Edition
+'97 PENUMBRA FF,maibatsu-97-penumbra-ff,Coupes,land,Maibatsu,FWD,1990's Classic,2,2,2,5.1,5.5,4.4,4.3,3,504,314,,Tuner,Mitsubishi Eclipse Gen 1,Standard Edition
+Alpha Bison,alpha-bison,Pickups,land,Bravado,AWD,1990's Classic,4,,,5.1,6.8,2.7,7.2,3.7,494,771,Law & Order,,,Standard Edition
+Axanthic Transgressor,axanthic-transgressor,Muscle Cars,land,Sirius,,1960's Antique,2,,,5.1,5.8,3.3,4.5,3,472,336,Rippped & Shredded,Muscle,,Standard Edition
+Baller,gallivanter-baller,SUVS,land,Gallivanter,AWD,2010's Modern,4,,,5.1,6.2,4.4,5,3,,,,Tuner,Range Rover Evoque/Range Rover Sport,Standard Edition
+Born Free Deviant,born-free-deviant,Muscle Cars,land,Schyster,RWD,1970's Antique,2,,,5.1,5.3,3.8,4.5,3,476,330,Patriot,,,Standard Edition
+DriveShaft Devanity,driveshaft-devanity,Muscle Cars,land,Albany,RWD,1950's Antique,4,,,5.1,5.3,3.2,4.6,3,450,331,Driveshaft Famous,,,Standard Edition
+Pink Sunset Baller,pink-sunset-baller,SUVS,land,Gallivanter,AWD,2010's Modern,4,,,5.1,6.2,4.6,4.5,3,541,353,Blinged up,,,Standard Edition
+Princess Jubilee,princess-jubilee,SUVS,land,Buckingham,AWD,2020's Current,4,,6,5.1,6,4.1,6.7,3,512,663,Girly Pop,,,Standard Edition
+Trippin' Picador,trippin-picador,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,5.1,4.8,3.4,4.4,3,440,313,Fine Art,,,Standard Edition
+'67 Dominator Buggy,dominator-buggy,Off Road Vehicles,land,Vapid,RWD,1960's Antique,2,2,,5,6.1,3.5,6.7,3,493,672,Mudder,Off Road,,e14318f0-7403-48ab-ad5b-72f7e81314dc
+'72 Tulip,tulip,Muscle Cars,land,Declasse,RWD,1970's Antique,4,4,,5,4.8,3.3,3.9,3,434,260,,Muscle,1972 Chevelle Malibu,Standard Edition
+'73 Injection,73-injection,Off Road Vehicles,land,,RWD,1970's Antique,2,,,5,6,3.9,7.3,3,505,676,,Off Road,,Standard Edition
+'98 Feroci,98-feroci,Sedans,land,Karin,RWD,1990's Classic,4,,,5,5.4,4,4.5,3,487,336,,Tuner,,Standard Edition
+Blazin' Phoenix,blazin-phoenix,Muscle Cars,land,Imponte,RWD,1970's Classic,2,,2,5,5.5,3.4,3.8,3,464,259,Rippped & Shredded,,,Standard Edition
+Citrus Ganado,citrus-ganado,Muscle Cars,land,Vapid,RWD,1970's Antique,2,,4,5,5.7,3.6,3.9,3,483,263,Rippped & Shredded,,,Standard Edition
+Gunrunner Kamacho,gunrunner-kamacho,SUVS,land,Canis,AWD,2010's Modern,4,,6,5,6.2,3.3,7.2,5.4,489,727,All-Terrain,,,Standard Edition
+Pharaoh Sanchez,pharaoh-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,5,7.3,5.2,2.4,4,603,129,Race Bikes,,,Standard Edition
+Royal Sanchez,royal-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,5,7.3,5.2,2.4,4,603,129,Race Bikes,,,Standard Edition
+Sugoi,sugoi,Sports Cars,land,Dinka,FWD,2020's Modern,4,,4,5,5.8,4.3,4.3,3,511,317,,Tuner,Honda Civic Type R FK8,Standard Edition
+Truth & Justice Caracara,truth-justice-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,6,5,6.1,2.9,8.4,6.3,467,777,Patriot,,,Standard Edition
+'72 Cliffhanger,72-cliffhanger,Bikes,land,,RWD,1970's Antique,2,,,4.9,5.8,5.4,7.7,4,554,726,,Dirt Bike,,Standard Edition
+Blue Silk Walton,blue-silk-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,6,4.9,5.2,3.6,5.1,3,455,378,Donks,,,Standard Edition
+Getaway Grouse,getaway-grouse,Sedans,land,Willard,FWD,1990's Classic,4,,4,4.9,5.3,3.7,4.5,3.8,463,312,Demolition Derby,,,Standard Edition
+Jackals Caracara,jackals-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,6,4.9,5.9,3.3,6.7,3,473,656,Clout Chaser,,,Standard Edition
+Jason's Ganado,jason-s-ganado,Muscle Cars,land,Vapid,RWD,1970's Antique,2,2,4,4.9,5.5,3.6,4.5,3,469,341,,Muscle,1970 Ford Ranchero,e14318f0-7403-48ab-ad5b-72f7e81314dc
+Magma Cliffhanger,magma-cliffhanger,Bikes,land,Western,RWD,1970's Antique,2,,,4.9,5.9,5.4,7.7,4,556,728,Retro,,,Standard Edition
+Monarch Avarus,monarch-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,0,2,4.9,5.4,4.8,3.1,4,511,169,,Chopper,,Standard Edition
+Moses' Sultan,moses-sultan,Sports Cars,land,Emperor,AWD,2000's Modern,4,,,4.9,6.1,4.6,4.5,3,533,352,Street Racer,,,Standard Edition
+Obsidian Sovereign,obsidian-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,4.9,5.8,5.8,3.1,4,571,186,Retro,,,Standard Edition
+Peacock Sovereign,peacock-sovereign,Bikes,land,Western,RWD,2010's Modern,2,,0,4.9,5.9,5.8,3.1,4,573,186,Retro,,,Standard Edition
+Sovereign,sovereign,Bikes,land,Western,RWD,2000's Modern,1,0,0,4.9,5.8,5.8,3.1,4,568,183,,Chopper,Harley Davidson Road King,Standard Edition
+Sovereign 107,western-sovereign-107,Bikes,land,Western,RWD,2010's Modern,2,,0,4.9,5.8,5.8,3.1,4,,,,Chopper,Harley Davidson Road King,Standard Edition
+Sultan,sultan,Sports Cars,land,Emperor,AWD,2000's Modern,4,4,5,4.9,6.1,4.4,4.5,3,528,352,,Tuner,Lexus IS 200,Standard Edition
+Trash Rebel,trash-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,4.9,5.3,4.3,5.3,4.7,489,389,Demolition Derby,,,Standard Edition
+Wyman's Dominator Buggy,wymans-dominator-buggy,Off Road Vehicles,land,Vapid,RWD,1960's Antique,2,,,4.9,6,3.3,7.3,3,480,732,Mudder,Off Road,,Standard Edition
+Apoc,apoc,Coupes,land,Ubermacht,RWD,2000's Modern,2,2,2,4.8,5.4,4.3,4.1,3,488,292,,Tuner,,Standard Edition
+Beast Chino,beast-chino,Muscle Cars,land,Dundreary,RWD,1960's Antique,2,,,4.8,5.3,3.3,4.5,4.9,447,321,Retro,,,Standard Edition
+Dirt Rocket Zombie Bobber,dirt-rocket-zombie-bobber,Bikes,land,Western,RWD,2000's Modern,2,,,4.8,6,4.8,7.1,4,534,702,All-Terrain,,,Standard Edition
+Ghosts Exposed Parkland,ghosts-exposed-parkland,Sedans,land,Declasse,RWD,1970's Restored,4,4,4,4.8,5.1,4.6,2.9,3,,,Leonida Man,Muscle,,Standard Edition
+Glitterbomb APOC,glitterbomb-apoc,Coupes,land,Ubermacht,RWD,2000's Modern,2,,2,4.8,5.4,4.3,4.1,3,488,292,Girly Pop,,,Standard Edition
+Lowline,lowline,Sedans,land,Vapid,AWD,2010's Modern,4,4,4,4.8,5.6,4.5,4.4,3,508,318,,Tuner,,Standard Edition
+Schafter S,benefactor-schafter-s,Sedans,land,Benefactor,RWD,2010's Modern,4,,4,4.8,5.7,4.4,4.5,3,,,,Tuner,Mercedes-Benz C Class (W205),Standard Edition
+Tailgater S,tailgater,Sedans,land,Obey,AWD,2010's Modern,4,,4,4.8,5.9,4.4,4.5,3,516,344,,Tuner,Audi A6,Standard Edition
+Teniente Manana,teniente-manana,Muscle Cars,land,Albany,RWD,1970's Classic,4,,2,4.8,5.2,4,2.6,3,475,182,Low Riders,,,Standard Edition
+Transient,transient,Sedans,land,Willard,,2010's Current,4,,,4.8,5.2,3.9,4.3,3,,,,Donks,,Standard Edition
+'70 Ganado,ganado,Muscle Cars,land,Vapid,RWD,1970's Classic,2,2,4,4.7,5.3,3.6,4.5,3,458,330,,Muscle,1970 Ford Ranchero,Standard Edition
+'85 Sentinel,sentinel-classic,Sports Cars,land,Ubermacht,RWD,1980's Classic,2,,,4.7,4.9,4.2,3.7,3,460,256,,Tuner,BMW E30 M3,Standard Edition
+'90 Lasso,willard-lasso-90,Coupes,land,Willard,FWD,1990's Classic,2,,2,4.7,4.9,3.7,4.2,3,,,,Donks,Buick Reatta Convertible,Standard Edition
+'93 Arcturus,93-arcturus,Coupes,land,,RWD,1990's Classic,2,,2,4.7,5,3.6,4.4,3,443,316,,Donks,,Standard Edition
+AudaCity Sanchez,audacity-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,4.7,6.9,5.2,7.7,4,581,774,Leonida Man,,,Standard Edition
+Booty Bang Cavalcade,booty-bang-cavalcade,SUVS,land,Albany,AWD,2020's Current,4,,6,4.7,5.8,4.2,4.3,3,503,332,Clout Chaser,,,Standard Edition
+Cavalcade XL,albany-cavalcade-xl,SUVS,land,Albany,AWD,2020's Current,4,,6,4.7,5.8,4.2,5,3,,,,Luxury,2023 Cadillac Escalade-V,Standard Edition
+Dubsta,dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,4.7,5.5,3.9,5,3,479,398,,Tuner,Mercedes-Benz G-Class,Standard Edition
+Gilded Dubsta,gilded-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,4.7,5.5,3.9,5,3,479,398,Blinged up,,,Standard Edition
+Narcos Cavalcade,narcos-cavalcade,SUVS,land,Albany,AWD,2020's Current,4,,,4.7,5.8,4.2,4.3,3,503,332,Clout Chaser,,,Standard Edition
+Rebla GTS,rebla-gts,SUVS,land,,AWD,2010's Current,4,4,6,4.7,5.8,4.5,5,3,510,404,,Tuner,BMW X5,Standard Edition
+Red Queen Dubsta,red-queen-dubsta,SUVS,land,Benefactor,AWD,2000's Modern,4,,6,4.7,5.5,3.9,5,3,480,399,Blinged up,,,Standard Edition
+SMUSH! Ganado,smush-ganado,Muscle Cars,land,Vapid,RWD,1970's Antique,2,2,4,4.7,5.3,3.6,4.5,3,458,330,,,,Standard Edition
+Springtime Sungrazer,springtime-sungrazer,Sedans,land,Sirius,RWD,1960's Antique,4,,2,4.7,5.2,3.3,4.5,3,,,,,,Standard Edition
+Tropical Manchez,tropical-manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,0,0,4.7,6.8,5.2,7.7,4,577,771,,Dirt Bike,,Standard Edition
+'20 Impaler,impaler-lx,Muscle Cars,land,Declasse,FWD,2020's Modern,4,,4,4.6,5.3,3.9,4.3,3,467,312,,Donks,Sixth generation Chevrolet Impala,Standard Edition
+Animus,animus,Sports Cars,land,,AWD,2020's Current,4,,,4.6,5.6,4.4,4.4,3,499,333,,Tuner,,Standard Edition
+Bret's Rebel,brets-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,4.6,5.7,3.2,7.3,4.5,455,713,All-Terrain,,,Standard Edition
+Busted Cheater Rebel,busted-cheater-rebel,Pickups,land,Karin,AWD,1980's Classic,2,,,4.6,5.7,3.4,6.5,4.7,460,639,Leonida Man,,,Standard Edition
+Gravekeeper Walton,gravekeeper-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,,4.6,4.4,4.2,5,5.5,444,328,Demolition Derby,,,Standard Edition
+Hellraiser Avarus,hellraiser-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,,,4.6,5.5,4.8,3.1,4,509,175,Chopper,,,Standard Edition
+Pink Gin Tulip,pink-gin-tulip,Muscle Cars,land,Declasse,RWD,1970's Classic,2,2,4,4.6,5.4,2.6,4.8,3,419,332,,,,Standard Edition
+Thirsty Grouse,thirsty-grouse,Sedans,land,Willard,FWD,1990's Classic,4,,4,4.6,4.6,3.7,3.9,3.8,428,257,Demolition Derby,,,Standard Edition
+'82 Ruiner,ruiner,Muscle Cars,land,Imponte,RWD,1980's Classic,2,,2,4.5,4.6,3.7,4.1,3,432,280,,Muscle,Chevrolet Camaro,Standard Edition
+'95 Impaler SZ,impaler-sz,Muscle Cars,land,Declasse,RWD,1990's Classic,4,,,4.5,4.8,3.8,4.2,3,441,285,,Muscle,1994-1996 Chevrolet Impala SS,
+'98 Stanier,vapid-stanier-98,Sedans,land,Vapid,RWD,1990's Classic,4,,,4.5,4.6,4,4.2,3,,,,None,Ford Crown Victoria,Standard Edition
+Blista Compact,blista-compact,Coupes,land,Dinka,FWD,1980's Classic,2,2,,4.5,4.7,3.8,4.2,3,291,437,,Tuner,Honda CRX 1st Gen,Standard Edition
+Contender,contender,SUVS,land,Vapid,AWD,2010's Modern,4,4,6,4.5,5.5,3.4,6.7,3,456,631,,Off Road,Ford Raptor,Standard Edition
+Cotton Candy Devanity,cotton-candy-devanity,Muscle Cars,land,Albany,RWD,1950's Antique,4,,,4.5,4.6,3.2,4.2,3,413,293,Girly Pop,,,Standard Edition
+Cultist Nightblade,cultist-nightblade,Bikes,land,Western,RWD,2010's Modern,2,,,4.5,6,6.1,2.2,4,579,108,Chopper,,,Standard Edition
+Peppermint Stanier,peppermint-stanier,Sedans,land,Vapid,RWD,2000's Modern,4,,4,4.5,4.7,4.2,4.3,3,450,294,Donks,,,Standard Edition
+She's All That Blista,shes-all-that-blista,Coupes,land,Dinka,FWD,1980's Classic,2,,,4.5,4.7,3.8,4.2,3,437,291,Girly Pop,,,Standard Edition
+Sojourn,sojourn,Vans,land,Bravado,FWD,2010's Modern,4,4,4,4.5,4.8,3.9,4.1,3,444,279,,None,,Standard Edition
+Stanier G2,vapid-stanier-g2,Sedans,land,Vapid,RWD,2000's Modern,4,,,4.5,4.7,4.2,4.3,3,,,,Muscle,Ford Crown Victoria,Standard Edition
+Vivanite,vivanite,SUVS,land,,AWD,2020's Current,4,,,4.5,4.2,4,3.7,3,425,209,,,,Standard Edition
+'59 Devanity,59-devanity,Sedans,land,,RWD,1950's Antique,4,,,4.4,4.5,3.2,4.2,3,407,287,,,,Standard Edition
+'74 Vamos,vamos,Muscle Cars,land,Declasse,RWD,1970's Antique,2,,,4.4,3.9,3.3,3.7,3,385,233,,Muscle,Chevrolet Nova,Standard Edition
+Asterope GZ,asterope-gz,Sedans,land,Karin,FWD,2000's Modern,4,4,4,4.4,4.5,3.4,4.2,3,412,291,,Donks,Toyota Camry (XV30),Standard Edition
+Landstalker XL,landstalker-xl,SUVS,land,Dundreary,AWD,2020's Current,4,4,6,4.4,5.2,3.9,5,3,458,384,,Tuner,Fourth generation Lincoln Navigator,Standard Edition
+Mesa,mesa,SUVS,land,Canis,AWD,2020's Current,4,4,6,4.4,5.4,3.2,6.7,3,441,623,,Off Road,Jeep Wrangler,Standard Edition
+Mountain Yosemite,mountain-yosemite,Muscle Cars,land,Declasse,RWD,1960's Antique,3,,6,4.4,4.7,2.9,7.3,3,401,662,All-Terrain,,,Standard Edition
+Nightblade,nightblade,Bikes,land,Western,RWD,2010's Modern,2,,,4.4,5.9,5.8,3,4,560,176,,Chopper,Harley Davidson Night Rod Special,Standard Edition
+Riata,vapid-riata,Pickups,land,Vapid,AWD,2010's Modern,2,,,4.4,5.7,3.8,6.6,3,,,,Off Road,,Standard Edition
+XLS,benefactor-xls,SUVS,land,Benefactor,AWD,2020's Current,4,4,6,4.4,5.3,4.2,4.8,3,376,474,,Luxury,,Standard Edition
+Zombie Bobber,zombie-bobber,Bikes,land,,RWD,2000's Modern,2,,,4.4,5.3,5.5,2.9,4,526,164,,Chopper,,Standard Edition
+'77 Phoenix,phoenix,Muscle Cars,land,Imponte,RWD,1970's Restored,2,2,2,4.3,4.7,3.3,4.3,3,417,294,,Muscle,Chevy Camaro,Standard Edition
+'85 Futo,futo,Coupes,land,Karin,RWD,1980's Classic,2,2,2,4.3,4.5,3.5,4.2,3,412,287,,Tuner,Toyota AE86 Levin,Standard Edition
+Akane,declasse-akane,Coupes,land,Declasse,FWD,2010's Modern,4,,2,4.3,5,3.5,4.3,3,,,,Tuner,,Standard Edition
+Aleutian,aleutian,SUVS,land,Vapid,AWD,2010's Current,4,,6,4.3,5.1,4.3,4.8,3,467,367,,None,Fourth generation Ford Expedition (U553),Standard Edition
+Beach Candy Bobcat,beach-candy-bobcat,Pickups,land,Declasse,AWD,1980's Classic,2,,6,4.3,4.8,3.2,5.1,3.2,414,382,Girly Pop,,,Standard Edition
+Cousin Carlo's Akane,declasse-cousin-carlos-akane,Coupes,land,Declasse,FWD,2010's Modern,4,,4,4.3,5,3.5,4.3,3,431,296,,Tuner,,Standard Edition
+Gresley XT,gresley-xt,SUVS,land,,AWD,2010's Current,4,,,4.3,5.6,4,4.9,3,476,391,,,,Standard Edition
+Greta,greta,Sedans,land,BF,FWD,2010's Modern,6,4,4,4.3,4.7,4.1,4.3,3,445,283,,Tuner,,Standard Edition
+Old Glory Caracara,old-glory-caracara,Pickups,land,Vapid,AWD,2010's Modern,4,,,4.3,5.3,3.3,6.7,3.7,436,619,Patriot,,,Standard Edition
+Reclaimer,reclaimer,Pickups,land,Vapid,AWD,2010's Current,6,4,6,4.3,5.5,3.5,5,3,452,398,,Off Road,,Standard Edition
+Yosemite 1500,yosemite-1500,Pickups,land,Declasse,AWD,2020's Modern,2,2,6,4.3,4.5,3.7,4.7,3,423,324,,Off Road,1st Generation Chevrolet Silverado,Standard Edition
+'55 Stanier,vapid-stanier-55,Sedans,land,Vapid,RWD,1950's Antique,2,4,2,4.2,4.4,3.2,4,3,394,261,,,"1956 Ford Fairlane Club Sedan; The yellow-on-white Stanier is inspired by the 1955 Oldsmobile 88 parked on Ocean Drive, Miami Beach.",e14318f0-7403-48ab-ad5b-72f7e81314dc
+'65 Buccaneer,buccaneer,Muscle Cars,land,Albany,RWD,1960's Antique,2,2,,4.2,4.1,3.2,3.9,3,384,242,,Muscle,Ford Fairlane,Standard Edition
+'84 Bobcat XL,bobcat-xl,Vans,land,Vapid,AWD,1980's Classic,2,,6,4.2,4.7,3.2,4.9,3,406,368,,Off Road,Fourth generation Chevrolet C/K,Standard Edition
+Bison,bison,Vans,land,Bravado,AWD,2000's Modern,6,4,6,4.2,4.6,3.8,5,3,427,355,,Off Road,Dodge Ram Heavy Duty,Standard Edition
+Bogan,bogan,Sedans,land,,FWD,2000's Modern,4,,,4.2,4.1,3.3,4,3,385,253,,Tuner,,Standard Edition
+Caracara 4x4,caracara-4x4,Off Road Vehicles,land,Vapid,AWD,2010's Modern,4,4,6,4.2,5.1,3.3,6.7,3,428,611,,Off Road,2nd gen Ford F-150 Raptor (P552),Standard Edition
+Flamingo Bobcat,flamingo-bobcat,Pickups,land,Declasse,AWD,1980's Classic,2,,,4.2,4.7,3.2,4.9,3,406,368,Leonida Man,,,Standard Edition
+Jackals Sanchez,jackals-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,4.2,6.5,5.2,7.7,4,553,747,Clout Chaser,,,Standard Edition
+Memorial Sanchez,memorial-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,4.2,6.3,5.2,7.7,4,548,739,Race Bikes,,,Standard Edition
+'80 Impaler,declasse-impaler-80,Sedans,land,Declasse,RWD,1980's Classic,4,,,4.1,4,3.4,3.6,3,,,,,Sixth generation Chevrolet Impala,Standard Edition
+'92 Grouse,grouse,Sedans,land,Willard,FWD,1990's Classic,4,4,4,4.1,3.8,3.1,3.6,3,365,214,,Donks,,Standard Edition
+'95 Bison 900,bravado-bison-900-95,Pickups,land,Bravado,AWD,1990's Classic,2,,6,4.1,4.6,2.8,6.7,3,,,,Off Road,Dodge Ram (2nd Gen),Standard Edition
+Bison 9000,bravado-bison-9000,Pickups,land,Bravado,RWD,1990's Classic,2,2,4,4.1,4.6,2.8,6.7,3,386,580,,Off Road,,Standard Edition
+DriveShaft Youga,driveshaft-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,4.1,4.2,3.3,3.3,3,387,199,Driveshaft Famous,,,Standard Edition
+Gator Shack Bison,gator-shack-bison,Pickups,land,Bravado,AWD,1990's Classic,2,,,4.1,4.6,2.8,6.7,3,386,580,Swamp Style,,,Standard Edition
+Allegiance Dorado,allegiance-dorado,SUVS,land,Bravado,AWD,2000's Modern,4,,,4,3.8,3.3,4.7,3,373,314,Patriot,,,Standard Edition
+Bison 1800,bravado-bison-1800,Pickups,land,Bravado,AWD,1990's Classic,4,,6,4,4.7,3.2,4.7,3,,,,Off Road,Ram 1500 (DT),Standard Edition
+DriveShaft Hustler,driveshaft-hustler,Coupes,land,Vapid,RWD,1930's Vintage,2,,2,4,5.7,3.3,3.8,3,447,258,Driveshaft Famous,,,Standard Edition
+Granger 3600LX,granger-3600lx,SUVS,land,Declasse,AWD,2010's Modern,8,,,4,4.5,3.8,4.4,3,416,319,,Tuner,2015 - 2020 Chevrolet Suburban,
+Monster Futo,monster-futo,Coupes,land,Karin,RWD,1980's Classic,2,,2,4,4.6,3,6.9,3.5,391,583,Leonida Man,,,Standard Edition
+Montagne,vapid-montagne,SUVS,land,Vapid,AWD,2010's Current,4,4,6,4,4.5,4,4.8,3,351,433,,Tuner,,Standard Edition
+Primo,primo,Sedans,land,Albany,FWD,2000's Modern,4,,,4,4.1,3,4.1,3,372,266,,,Late 80's Pontiac Bonneville,Standard Edition
+Red Hot hustler,vapid-red-hot-hustler,Muscle Cars,land,Vapid,RWD,1930's Vintage,2,,2,4,5.3,3.3,3.6,3,,,Hot Rods,,,Standard Edition
+Rocket Slamvan,rocket-slamvan,Muscle Cars,land,Vapid,RWD,1950's Antique,2,,,4,5.5,3.2,3.4,3,435,211,Hot Rods,,,Standard Edition
+Sunrise Emperor,sunrise-emperor,Sedans,land,Albany,RWD,1980's Classic,4,,4,4,4.1,2.7,3.8,3,362,244,Low Riders,,,Standard Edition
+'65 Chino,chino,Muscle Cars,land,Vapid,RWD,1960's Antique,2,,,3.9,4.2,3.3,4,3,384,265,,,1970 Ford Thunderbird,Standard Edition
+'72 Enduro,enduro,Bikes,land,Dinka,RWD,1970's Antique,2,0,0,3.9,5.7,5.2,7.6,4,519,706,,Dirt Bike,,Standard Edition
+Applesauce Bobcat,applesauce-bobcat,Muscle Cars,land,Declasse,RWD,1950's Antique,2,,,3.9,5.1,3.1,4.6,3,412,321,Retro,,,Standard Edition
+Berserker Sanchez,berserker-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,7.7,4,524,715,Leonida Man,,,Standard Edition
+Blood Moon Bandito,blood-moon-bandito,Off Road Vehicles,land,BF,RWD,1970's Classic,1,,,3.9,6.8,3.5,7.6,3.5,497,755,All-Terrain,,,Standard Edition
+Flipside Enduro,flipside-enduro,Bikes,land,Dinka,RWD,1970's Antique,2,,0,3.9,5.7,5.2,7.6,4,519,706,All-Terrain,,,Standard Edition
+Highwayman Sanchez,highwayman-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,7.7,4,524,715,Race Bikes,,,Standard Edition
+Jason's Enduro,jason-s-enduro,Bikes,land,Dinka,RWD,1970's Antique,2,0,0,3.9,5.7,5.2,7.6,4,519,706,,Dirt Bike,,Standard Edition
+Manchez,manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,,,3.9,5.8,5.2,7.7,4,521,712,,Dirt Bike,500cc KTM,
+MyWays Manchez,myways-manchez,Bikes,land,Maibatsu,RWD,2010's Current,2,,,3.9,5.8,5.2,7.7,4,521,712,Leonida Man,,,Standard Edition
+Sanchez,sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,7.7,4,524,715,,Dirt Bike,2006-2009 Yamaha YZ450F,Standard Edition
+Sunset Sanchez,sunset-sanchez,Bikes,land,Maibatsu,RWD,2000's Modern,2,,,3.9,5.9,5.2,8.1,4,523,728,Mudder,,,Standard Edition
+'81 Walton,walton-l35,Pickups,land,Declasse,RWD,1980's Classic,2,2,4,3.8,3.8,3.6,4.2,3,379,274,,Off Road,1991-1993 Chevrolet S-10,Standard Edition
+'84 Rebel,rebel,Pickups,land,Karin,AWD,1980's Classic,2,,6,3.8,4.4,3.4,6.5,3,392,557,,Off Road,Toyota Hilux,Standard Edition
+'85 Woodland,85-woodland,Off Road Vehicles,land,,FWD,1980's Classic,4,,,3.8,3.4,3.3,3.4,3,352,188,,Donks,,Standard Edition
+Beer Nuts Yosemite,beer-nuts-yosemite,Pickups,land,Declasse,AWD,2000's Modern,2,,6,3.8,4.3,3.2,7.3,3.7,383,621,Leonida Man,,,Standard Edition
+Bison 900 '95 Monster,bravado-bison-900-95-monster,Off Road Vehicles,land,Bravado,,,4,,,3.8,4.2,2.7,7.1,3,,,,None,Dodge Ram (2nd Gen) in Monster Truck form,Standard Edition
+Flower Child Woodland,flower-child-woodland,Sedans,land,Schyster,FWD,1980's Classic,4,,4,3.8,3.4,3.3,3.4,3,352,188,Fine Art,,,Standard Edition
+Fruit Outlet Walton,fruit-outlet-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,6,3.8,3.8,3.6,4.2,3,379,274,Topper,,,Standard Edition
+Holdout Sungrazer,holdout-sungrazer,Sedans,land,Sirius,RWD,1960's Antique,4,,2,3.8,3.8,3.3,3.4,3,369,209,Retro,,,Standard Edition
+Montagne XL,vapid-montagne-xl,SUVS,land,Vapid,AWD,2000's Modern,4,,6,3.8,3.7,3.5,4.2,3,,,,Off Road,Ford Explorer (2nd Gen),Standard Edition
+Tap-Tap Walton,tap-tap-walton,Pickups,land,Declasse,RWD,1980's Classic,2,,6,3.8,3.8,3.6,4.2,4.7,379,274,Fine Art,,,Standard Edition
+'67 Yosemite,declasse-yosemite-67,Muscle Cars,land,Declasse,RWD,1960's Antique,3,,,3.7,3.5,3.4,4.2,3,,,,Muscle,Chevrolet C10,Standard Edition
+'77 Manana,manana,Muscle Cars,land,Albany,RWD,1970's Classic,5,,,3.7,3.6,3.4,3.2,3,364,190,,,Cadillac Eldorado,
+'78 Tulip M-100,tulip-m-100,Muscle Cars,land,Declasse,RWD,1970's Classic,2,2,,3.7,3.7,3.2,3.8,3,358,246,,Muscle,Fourth generation Chevrolet Malibu,Standard Edition
+Broken Oak Bobcat,broken-oak-bobcat,Muscle Cars,land,Declasse,RWD,1950's Antique,2,,,3.7,4.7,3.1,4.5,3,397,306,Hot Rods,,,Standard Edition
+Cereza Manana,cereza-manana,Muscle Cars,land,Albany,RWD,1970's Classic,4,,,3.7,3.6,3.4,3.2,3,364,190,Low Riders,,,Standard Edition
+Cultivator Sandking,cultivator-sandking,Pickups,land,Vapid,AWD,2020's Current,4,,6,3.7,4.9,2.9,7.2,4.2,391,645,All-Terrain,,,Standard Edition
+Dorado,dorado,Off Road Vehicles,land,,AWD,2000's Modern,4,,,3.7,3.6,3.1,6.7,3,348,528,,Off Road,,Standard Edition
+Kamacho,kamacho,Off Road Vehicles,land,Canis,AWD,2010's Modern,4,,6,3.7,4.7,3.4,6.7,3,409,580,,Off Road,Jeep Crew Chief 715 concept,e14318f0-7403-48ab-ad5b-72f7e81314dc
+'61 Sungrazer,61-sungrazer,Sedans,land,,RWD,1960's Antique,4,,2,3.6,3.6,3.3,3.4,3,357,199,,,,Standard Edition
+'77 Bandito,77-bandito,Off Road Vehicles,land,,RWD,1970's Classic,1,,,3.6,6,3.5,7.6,3.5,459,714,,Off Road,,Standard Edition
+Allander,karin-allander,SUVS,land,Karin,AWD,2010's Current,4,,6,3.6,4.4,3.9,4.6,3,411,322,,Tuner,,Standard Edition
+Avarus,avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,1,,,3.6,4.6,4.8,2.7,4,453,144,,Chopper,Generica mostly-naked chopper,Standard Edition
+Beer Buggy Bandito,beer-buggy-bandito,Off Road Vehicles,land,BF,RWD,1970's Classic,1,,,3.6,6,3.5,7.6,3.5,459,714,Patriot,,,Standard Edition
+Final Chapter Avarus,final-chapter-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,,,3.6,4.7,4.8,2.7,4,457,146,Chopper,,,Standard Edition
+Midnight Sun Avarus,midnight-sun-avarus,Bikes,land,Liberty City Cycles,RWD,2000's Modern,2,,,3.6,4.7,4.8,2.7,4,457,146,Chopper,,,Standard Edition
+Muckspreader Bandito,muckspreader-bandito,Off Road Vehicles,land,BF,RWD,1970's Classic,1,,,3.6,6,3.5,7.5,3.5,459,713,All-Terrain,,,Standard Edition
+Sandking XL,sandking-xl,Pickups,land,Vapid,AWD,2010's Modern,4,,6,3.6,4.3,3.4,4.6,3,386,313,,Off Road,Ford Super Duty,Standard Edition
+Sandking XT,sandking-xt,Pickups,land,Vapid,AWD,2020's Current,4,4,6,3.6,4.3,3,4.6,3,370,311,,Off Road,,Standard Edition
+Shifter,shifter,Vans,land,,RWD,2020's Current,4,,10,3.6,4.2,3.6,3.3,3,,,,,Ford Transit Cargo (4th Gen),Standard Edition
+Shrimp and Save Shifter,vapid-shrimp-and-save-shifter,Vans,land,Vapid,FWD,2020's Current,2,4,10,3.6,4.2,3.6,3.3,3,391,206,Topper,None,Ford Transit Van,Standard Edition
+'71 Parkland,71-parkland,Sedans,land,,RWD,1970's Antique,4,,,3.5,3.3,3.2,3.1,3,337,179,,Muscle,,Standard Edition
+Bison 3800,bravado-bison-3800,Pickups,land,Bravado,AWD,2010's Current,4,,6,3.5,4.1,3.3,4.5,3,,,,Off Road,RAM 3500,Standard Edition
+DriveShaft Marshall,driveshaft-marshall,Off Road Vehicles,land,Vapid,AWD,2020's Current,4,,6,3.5,4.3,2.7,7.1,3.2,357,615,Driveshaft Famous,,,Standard Edition
+Montagne Pickup,vapid-montagne-pickup,Pickups,land,Vapid,AWD,2010's Modern,4,,6,3.5,4.3,3.8,4.4,3,,,,Off Road,Ford Explorer Sport Trac,Standard Edition
+Red Apple Orchard Rancher,red-apple-orchard-rancher,Pickups,land,Declasse,AWD,1980's Classic,2,,6,3.5,3.6,3.1,6.6,3,345,516,Topper,,,Standard Edition
+'98 Burrito,burrito,Vans,land,Declasse,RWD,1990's Classic,2,4,10,3.4,3.8,3.4,3.3,3,361,203,,None,1996-2002 Chevrolet Express,Standard Edition
+Bugstars Burrito,bugstars-burrito,Vans,land,Declasse,RWD,1990's Classic,2,4,10,3.4,3.8,3.4,3.3,3,,,,None,,Standard Edition
+Love Buggy Outlaw,love-buggy-outlaw,Off Road Vehicles,land,Mer-can,AWD,2010's Current,2,,,3.4,5.8,3.3,8.2,3.5,439,694,Mudder,,,Standard Edition
+Speedo,speedo,Vans,land,Vapid,RWD,2010's Current,4,,10,3.4,3.6,3.1,3.6,3,343,230,,,2003-present Chevrolet Express van,Standard Edition
+Truther Burrito,truther-burrito,Vans,land,Declasse,RWD,1990's Classic,4,,10,3.4,3.8,3.4,3.3,3,361,203,Leonida Man,,,Standard Edition
+'85 Emperor,emperor,Sedans,land,Albany,RWD,1980's Classic,4,4,4,3.3,3,2.7,3.3,3,305,191,,,Cadillac Fleetwood,Standard Edition
+AudaCity Sandking,audacity-sandking,Pickups,land,Vapid,AWD,2010's Modern,4,,,3.3,4.1,3,6.7,3.2,358,544,Leonida Man,,,Standard Edition
+Beer Monster Marshall,beer-monster-marshall,Off Road Vehicles,land,Vapid,AWD,2020's Current,4,,,3.3,4.1,2.7,7.1,3,344,600,Patriot,,,Standard Edition
+Flower Powered Rancher,flower-powered-rancher,Pickups,land,Declasse,AWD,1980's Classic,2,,6,3.3,3.2,3.2,5.4,3,326,390,Fine Art,,,Standard Edition
+Grady's Slamvan,gradys-slamvan,Muscle Cars,land,Vapid,RWD,1950's Antique,2,,,3.3,3.4,3.2,3.6,3,334,211,Retro,,,Standard Edition
+Marshall,marshall,Industrial Vehicles,land,,AWD,2020's Current,4,,6,3.3,4.1,2.7,7.1,3,344,600,,,,Standard Edition
+Nancy's Crawler,nancys-crawler,SUVS,land,Canis,AWD,1980's Classic,2,,,3.3,5.7,3.1,7.3,3.9,426,688,All-Terrain,,,Standard Edition
+Outlaw,outlaw,Off Road Vehicles,land,Mer-can,AWD,2010's Current,2,0,,3.3,5.8,3.2,8.4,3.5,433,727,,Off Road,Can-Am Maverick X3 Turbo,Standard Edition
+Survivor Riata,survivor-riata,SUVS,land,Vapid,AWD,1970's Antique,2,,,3.3,4.2,3,7.2,3,362,617,All-Terrain,,,Standard Edition
+Venomous Marshall,venomous-marshall,Off Road Vehicles,land,Vapid,AWD,2020's Current,4,,6,3.3,4.1,2.7,7.1,3,344,600,Mudder,,,Standard Edition
+'32 Hustler,vapid-hustler-32,Coupes,land,Vapid,RWD,1930's Vintage,2,,2,3.2,2.7,3.3,3,3,,,,,1932 Ford Coupe,Standard Edition
+'56 Slamvan,slamvan,Muscle Cars,land,Vapid,RWD,1950's Antique,2,,6,3.2,3.1,3.2,3.4,3,323,198,,Muscle,Rat Rodded Ford F-Series,Standard Edition
+'79 Youga XL,youga-xl,Vans,land,Bravado,RWD,1970's Restored,2,2,10,3.2,3.1,3.2,3.3,3,321,194,,None,,Standard Edition
+Acid Youga,acid-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,,,Fine Art,,,Standard Edition
+Circles of Hell Youga,circles-of-hell-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,321,194,Fine Art,,,Standard Edition
+Elven Queen Youga,elven-queen-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,321,194,Fine Art,,,Standard Edition
+Rumpo,rumpo,Vans,land,Bravado,RWD,2000's Modern,4,,,3.2,3.7,3.1,3.3,3,345,203,,,Ford E-Series,Standard Edition
+Tropic Dawn Youga,tropic-dawn-youga,Vans,land,Bravado,RWD,1970's Classic,4,,10,3.2,3.1,3.2,3.3,3,321,194,Fine Art,,,Standard Edition
+'86 Rancher,rancher,Off Road Vehicles,land,Declasse,AWD,1980's Classic,4,2,6,3.1,3.1,3.1,6.6,3,315,481,,Off Road,Chevy Suburban,Standard Edition
+'95 Hellion,hellion,Off Road Vehicles,land,Annis,AWD,1990's Classic,2,,,3.1,3.4,3,6.7,3,326,506,,Off Road,Nissan Patrol Safari,Standard Edition
+Donk Verus,donk-verus,Bikes,land,Dinka,AWD,2010's Current,1,,0,3.1,5.6,3.3,4.2,4,428,286,Leonida Man,,,Standard Edition
+Third Eye Youga,third-eye-youga,Vans,land,Bravado,RWD,1970's Antique,2,,,3.1,2.6,3.2,3.1,3,300,175,Fine Art,,,Standard Edition
+Wastelander,wastelander,Off Road Vehicles,land,,AWD,2010's Modern,2,,,3.1,3.8,2.6,7,3.5,328,536,,,,Standard Edition
+'55 Bobcat 500,declasse-bobcat-500-55,Muscle Cars,land,Declasse,RWD,1950's Antique,2,,6,3,2.6,3.1,2.8,3,,,,Muscle,,Standard Edition
+'74 Youga,youga,Vans,land,Bravado,RWD,1970's Antique,2,5,,3,2.6,3.2,3.1,3,296,173,,None,Dodge Ram Van (Dodge B-Series),Standard Edition
+Ambulance,ambulance,Emergency Vehicles,land,,RWD,2000's Modern,4,,,3,2.6,2.9,2.9,3,287,158,,None,,Standard Edition
+Ambulance '90s,declasse-ambulance-90s,Emergency Vehicles,land,Declasse,RWD,1990's Classic,4,,,3,2.6,2.9,2.9,3,,,,None,,Standard Edition
+Interdimensional Youga,interdimensional-youga,Vans,land,Bravado,RWD,1970's Antique,2,,,3,2.6,3.2,3.1,3,296,173,Fine Art,,,Standard Edition
+King of Swing Youga,king-of-swing-youga,Vans,land,Bravado,RWD,1970's Antique,2,,10,3,2.6,3.2,3.1,3,296,173,Fine Art,,,Standard Edition
+Mud Crasher Rancher,mud-crasher-rancher,Pickups,land,Declasse,AWD,1980's Classic,2,,6,3,3.1,2.9,7.2,3,307,547,Mudder,,,Standard Edition
+D7700,d7700,Industrial Vehicles,land,,RWD,2000's Modern,2,,4,2.9,2.6,2.7,2.9,3,277,162,,,,Standard Edition
+Shuttle,vapid-shuttle,Vans,land,Vapid,AWD,2010's Current,4,,,2.9,3.1,3.6,3.1,3,,,,,Ford Transit (4th Gen),Standard Edition
+'70 Riata,riata-classic,SUVS,land,Vapid,AWD,1970's Antique,2,,,2.8,2.6,3.2,6.6,3,294,453,,,First-generation Ford Bronco,e14318f0-7403-48ab-ad5b-72f7e81314dc
+Azalea Street Blazer,azalea-street-blazer,Bikes,land,Nagasaki,RWD,2010's Current,2,,,2.8,5.4,3.4,7.4,4,417,660,Girly Pop,,,Standard Edition
+Chrome Street Blazer,chrome-street-blazer,Bikes,land,Nagasaki,RWD,2010's Current,2,,,2.8,5.4,3.4,7.5,4,417,665,All-Terrain,,,Standard Edition
+Street Blazer,blazer,Off Road Vehicles,land,Nagasaki,RWD,2010's Current,1,,,2.8,5.4,3.4,7.5,4,414,663,,Dirt Bike,Yamaha YFZ450,
+Tormentor Street Blazer,tormentor-street-blazer,Bikes,land,Nagasaki,RWD,2010's Current,2,,,2.8,5.4,3.4,7.5,4,414,663,Mudder,,,Standard Edition
+Verus,verus,Off Road Vehicles,land,Dinka,AWD,2010's Current,2,0,0,2.8,4.6,3.3,7.1,4,380,620,,Dirt Bike,Polaris Sportsman MV850 and 570,Standard Edition
+'82 Crawler,82-crawler,Off Road Vehicles,land,,AWD,1980's Classic,2,,,2.7,3,3.3,6.6,3,313,475,,Off Road,,Standard Edition
+Rental Bus,rental-shuttle-bus,Transport Vehicles,land,Brute,RWD,2000's Modern,10,,,2.7,2.4,2.8,3,3,266,156,,,1996-2002 Chevrolet Express,Standard Edition
+'70 Reclaimer,vapid-70-reclaimer,Pickups,land,Vapid,AWD,1970's Antique,3,2,4,2.6,2.5,2.9,3.6,3,275,208,,Off Road,,Standard Edition
+'80 Yankee,tow-truck,Utility Vehicles,land,Vapid,RWD,1980's Classic,2,,4,2.6,1.9,3.1,3,3,257,147,,,1980s International Harvester S-Series,Standard Edition
+Boxville,boxville,Vans,land,Brute,RWD,2000's Modern,4,,10,2.6,2.7,2.7,3.5,3,276,189,,,GMC Step Van,Standard Edition
+Cherry Popper Boxville,cherry-popper-boxville,Vans,land,Brute,RWD,2000's Modern,4,,10,2.6,2.7,2.7,3.4,3,276,189,Topper,,,Standard Edition
+Finns Reclaimer,finns-reclaimer,Pickups,land,Vapid,AWD,1970's Antique,3,,,2.6,2.5,2.9,3.6,3,275,208,Leonida Man,,,Standard Edition
+Iota,iota,Trucks,land,Maibatsu,RWD,2000's Modern,2,2,4,2.6,2.2,2.6,3,3,252,161,,None,,Standard Edition
+Nimbe,nimbe,Bikes,land,Nagasaki,RWD,2010's Modern,2,,,2.6,3.5,3.6,1.7,4,338,81,,None,,Standard Edition
+Packer,packer,Industrial Vehicles,land,MTL,RWD,2000's Modern,2,2,4,2.6,1.7,2.2,2.5,3,214,129,,None,1994 International 9000/9200,Standard Edition
+Ragno,ragno,Bikes,land,Taci,RWD,2010's Current,2,0,0,2.6,3.6,3.6,1.8,4,344,83,,None,,Standard Edition
+'83 Moocher,moocher,Vans,land,Willard,RWD,1980's Classic,2,2,10,2.5,1.4,2.8,2.6,3,224,124,,None,,Standard Edition
+'92 Patriot,92-patriot,Off Road Vehicles,land,,AWD,,4,,,2.5,1.8,2.7,6.7,3,237,452,,,,Standard Edition
+Preacher's Moocher,preachers-moocher,Vans,land,Willard,RWD,1980's Classic,3,,10,2.5,1.4,2.8,2.6,3,224,124,Leonida Man,,,Standard Edition
+Pumper,pumper,Emergency Vehicles,land,MTL,RWD,2000's Modern,5,4,4,2.5,1.8,2.1,2.9,3,212,143,,None,,Standard Edition
+'78 Journey,journey,Vans,land,Zirconium,RWD,1970's Classic,6,3,10,2.4,1.8,2.5,2.3,3,227,114,,None,1979–1981 Fleetwood Pace Arrow,Standard Edition
+'95 Trotter,trotter,Vans,land,Willard,RWD,1990's Classic,2,3,4,2.4,1.6,2.8,2.6,3,230,126,,None,,Standard Edition
+'97 Benson,interstate-benson-97,Trucks,land,,RWD,1990's Classic,2,,,2.4,1.7,2.6,2.5,3,,,,None,International 4700 Delivery Truck Chassis,Standard Edition
+'99 Stockade,stockade,Vans,land,Brute,RWD,1990's Classic,4,,,2.4,1.4,2.9,2.4,3,223,120,,None,,Standard Edition
+DriveShaft Journey,driveshaft-journey,Vans,land,Osprey,RWD,1970's Classic,4,,10,2.4,1.8,2.5,2.3,3,227,114,Driveshaft Famous,,,Standard Edition
+Erotic Journey,erotic-journey,Vans,land,Osprey,RWD,1970's Classic,4,,10,2.4,1.8,2.5,2.3,3,227,114,Leonida Man,,,Standard Edition
+Love Fist Youga,love-fist-youga,Vans,land,Bravado,RWD,1970's Antique,2,,10,2.4,2.2,2.8,5.7,3,252,392,Throwback,,,Standard Edition
+Rubble,rubble,Trucks,land,Jobuilt,RWD,2000's Modern,2,2,4,2.4,2,2.9,2.8,3,250,145,,None,Peterbilt 359 EXHD,Standard Edition
+Spritz,spritz,Vans,land,,AWD,2010's Current,2,,,2.3,2.2,2.8,2.7,3,252,147,,,,Standard Edition
+Biff,cartright-biff,Trucks,land,Cartright,RWD,2000's Modern,2,,4,2.2,1.7,2.7,2.7,3,223,136,,None,,Standard Edition
+Airport Bus,whiffler-airport-bus,Transport Vehicles,land,Whiffler,RWD,2000's Modern,3,,,2.1,1.4,2.1,2.5,3,,,,None,,Standard Edition
+Aphid,aphid,Bikes,land,,RWD,2010's Modern,1,,,2.1,3.6,2.9,6.8,4,308,530,,,,Standard Edition
+Bus,bus,Transport Vehicles,land,,RWD,2020's Current,16,,,2.1,1.4,2.1,2.4,3,190,119,,,New Flyer Xcelsior,Standard Edition
+Hauler,cartright-hauler,Trucks,land,Cartright,RWD,2000's Modern,2,2,4,2.1,1.4,2.3,2.5,3,196,124,,None,,Standard Edition
+'81 Phantom Custom,phantom,Industrial Vehicles,land,Jobuilt,RWD,1980's Classic,2,2,4,2,1.5,2.2,2.5,3,191,124,,None,Peterbilt 359 EXHD,Standard Edition
+Blast,mer-can-blast,Off Road Vehicles,land,Mer-can,AWD,2020's Modern,2,0,4,2,3.4,2.5,6.5,3.5,283,516,,None,,Standard Edition
+Dashound,dashound,Transport Vehicles,land,Whiffler,RWD,2000's Modern,1,2,4,2,1.3,2.1,2.5,3,181,120,,None,MCI Renaissance E series bus,Standard Edition
+Phantom 1776,phantom-1776,Trucks,land,Jobuilt,RWD,1980's Classic,4,,4,2,1.5,2.2,2.5,3,191,124,Patriot,,,Standard Edition
+MB2-10,mb2-10,Trucks,land,,RWD,2000's Modern,2,,,1.8,1.4,2.2,2.2,3,187,111,,,,Standard Edition
+Swamp Blaster,swamp-blaster,Off Road Vehicles,land,,,2000's Modern,,,10,1.7,2.9,2.1,5.9,3.5,,,,,Palm Beach Swamp Buggy,Standard Edition
+APC,apc,Military Vehicles,land,,AWD,,1,,,1.6,1,2.1,5.2,7.5,159,316,,,,Standard Edition
+Brigade,brigade,Emergency Vehicles,land,,AWD,,4,,,1.6,1.1,1.9,5.4,3,155,338,,,,Standard Edition
+Punk Putter Caddy,punk-putter-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1.1,1.3,1.2,3.6,3,128,251,Leonida Man,,,Standard Edition
+'82 Caddy,82-caddy,Utility Vehicles,land,,RWD,1980's Classic,2,,,1,0.9,1.2,2.6,3.5,107,133,,,,Standard Edition
+Camo Caddy,camo-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.8,1.2,3.6,3,105,232,Swamp Style,,,Standard Edition
+Celebration Caddy,celebration-caddy,Utility Vehicles,land,Maibatsu,RWD,1980's Classic,2,,,1,0.9,1.2,2.6,3.5,107,133,Leonida Man,,,Standard Edition
+Cellerica Caddy,cellerica-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,4,1,0.9,1.2,3.2,3,110,171,Leonida Man,,,Standard Edition
+Donk Caddy,donk-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Leonida Man,,,Standard Edition
+Furrow TC 2350,stanley-furrow-tc-2350,Industrial Vehicles,land,Stanley,AWD,2010's Current,1,,4,1,0.3,1,3,3.5,75,166,,None,,Standard Edition
+Glamor Caddy,glamor-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Blinged up,,,Standard Edition
+Lowrider Caddy,lowrider-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,2.8,3,110,147,Leonida Man,,,Standard Edition
+Partytime Caddy,partytime-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,2.8,3,110,147,Leonida Man,,,Standard Edition
+Pink Champagne Caddy,pink-champagne-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Girly Pop,,,Standard Edition
+Swampy Sal's Caddy,swampy-sals-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.2,3,110,171,Swamp Style,,,Standard Edition
+Sweet Land Caddy,sweet-land-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.6,3,108,222,Patriot,,,Standard Edition
+Tactical Caddy,tactical-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,,1,0.9,1.2,3.6,3,108,222,All-Terrain,,,Standard Edition
+'99 Fieldmaster,99-fieldmaster,Industrial Vehicles,land,Jack Sheepe,AWD,1990's Classic,1,,4,0.9,0.3,0.9,2.7,3,71,152,,None,,Standard Edition
+TH42 Telehandler,th42-telehandler,Industrial Vehicles,land,,AWD,2010's Modern,1,,,0.9,0.2,1.1,2.2,7.5,75,107,,,,Standard Edition
+Rhino Tank,rhino-tank,Military Vehicles,land,,AWD,,2,,,0.8,0.2,1,2.8,8,65,132,,,,Standard Edition
+FAN-E,fan-e,Bikes,land,,RWD,2010's Modern,1,,,0.7,0.2,1.1,1.3,4,69,57,,,,Standard Edition
+Speedy Boomazoom,speedy-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.6,0.1,0.7,2,4,,,Leonida Man,None,,Standard Edition
+Airtug,hvy-airtug,Utility Vehicles,land,HVY,RWD,1990's Classic,2,,,0.5,0.1,0.6,1.8,7.5,,,,,Clark CT30,Standard Edition
+Bulldozer,bulldozer,Industrial Vehicles,land,,AWD,2010's Current,3,,4,0.4,0.1,0.5,1.3,7.5,28,59,,,,Standard Edition
+CR5013,cr5013,Industrial Vehicles,land,,AWD,1980's Classic,1,,4,0.3,0.1,0.4,0.9,7.5,24,41,,,,Standard Edition
+Donk Boomazoom,donk-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Leonida Man,,,Standard Edition
+Independence Boomazoom,independence-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Patriot,,,Standard Edition
+Lifta,lifta,Utility Vehicles,land,Karin,AWD,2010's Modern,1,0,0,0.3,0.1,0.3,0.9,8,21,40,,None,Generic Forklift,Standard Edition
+Nugget Boomazoom,nugget-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Blinged up,,,Standard Edition
+Seashell Boomazoom,seashell-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Girly Pop,,,Standard Edition
+Yesteryear Boomazoom,yesteryear-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.3,0.1,0.3,0.4,4,19,20,Leonida Man,,,Standard Edition
+Boomazoom,boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,0,4,0.2,0.1,0.2,0.7,4,17,31,,None,Generic Mobility Scooter,Standard Edition
+Lowrider Boomazoom,lowrider-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.2,0.1,0.2,0.7,4,17,31,Leonida Man,,,Standard Edition
+Spec Ops Boomazoom,spec-ops-boomazoom,Bikes,land,Maibatsu,,2000's Modern,1,,4,0.2,0.1,0.2,0.7,4,17,31,Swamp Style,,,Standard Edition
+'19 Buffalo Pursuit,bravado-buffalo-pursuit-19,Emergency Vehicles,land,Bravado,RWD,,4,,,,,,,,,,,,2015 Dodge Charger,Standard Edition
+'32 Golfer,vapid-golfer-32,Utility Vehicles,land,Vapid,,2010's Modern,1,,,,,,,,,,,,,Standard Edition
+300-H,lapwing-300-h,Aircraft,air,Lapwing,RWD,1990's Classic,1,,,,,,,,,,,,,Standard Edition
+Aerobike,endurex-aerobike,Bikes,land,,RWD,2010's Modern,1,,,,,,,,,,,,Pinarello Dogma,Standard Edition
+Airboat 09,airgator-airboat-09,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,,None,,Standard Edition
+Ambergris Torlan,ambergris-torlan,Watercraft,sea,Calder,,2020's Modern,1,,,,,,,,,,Blinged up,,,Standard Edition
+Atlantic Volatus,atlantic-volatus,Aircraft,air,Buckingham,,2010's Current,4,,4,,,,,,,,Ultra-Luxe,,,Standard Edition
+Avalanche Supervolito,avalanche-supervolito,Aircraft,air,Buckingham,,2000's Modern,4,,,,,,,,,,Ultra-Luxe,,,Standard Edition
+Azure,seashark-azure,Watercraft,sea,Seashark,,2010's Current,2,,,,,,,,,,,,Sea-Doo Spark,Standard Edition
+B3000 Excavator,hvy-b3000-excavator,Industrial Vehicles,land,HVY,,1980's Classic,1,1,4,,,,,,,,,None,,Standard Edition
+BMX,tuff-bmx,Bikes,land,Tuff,RWD,2010's Modern,2,,,,,,,,,,,,BMX bike,Standard Edition
+Big Game Airboat,big-game-airboat,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,Swamp Style,,,Standard Edition
+Black Dragon Mallard,black-dragon-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Leonida Man,,,Standard Edition
+Black Dragon Maverick,black-dragon-maverick,Aircraft,air,Buckingham,,2010's Current,2,,,,,,,,,,Leonida Man,,,Standard Edition
+Blade 500,blade-500,Watercraft,sea,,,2010's Current,3,,,,,,,,,,,,Skater 388,Standard Edition
+Blazing Mallard,blazing-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Hot Rods,,,Standard Edition
+Blimp,blimp,Aircraft,air,,,,4,1,,,,,,,,,,,Goodyear Aerospace GZ-20,Standard Edition
+Bogskimmer Sea Sparrow,bogskimmer-sea-sparrow,Aircraft,air,Nagasaki,,1990's Classic,2,,,,,,,,,,Swamp Style,,,Standard Edition
+Booty Bang Nimbus,booty-bang-nimbus,Aircraft,air,Lapwing,RWD,2000's Modern,2,,4,,,,,,,,Clout Chaser,,,Standard Edition
+Brimstone Golfer,brimstone-golfer,Utility Vehicles,land,Vapid,,2010's Modern,1,,4,,,,,,,,,,,Standard Edition
+Buzzard,bottcher-buzzard,Aircraft,air,Bottcher,RWD,,4,,,,,,,,,,,,MD Helicopters AH-6 Little Bird,Standard Edition
+Buzzard Attack Chopper,buzzard-attack-chopper,Aircraft,air,Nagasaki,,,4,,,,,,,,,,,,MD Helicopters AH-6 Little Bird,Standard Edition
+CB69,calder-cb69,Watercraft,sea,Calder,,2010's Current,,,,,,,,,,,,,Horizon Power Catamarans PC60,Standard Edition
+Caddy,maibatsu-caddy,Utility Vehicles,land,Maibatsu,RWD,2000's Modern,3,,4,,,,,,,,,,,Standard Edition
+Candyman Scorcher,candyman-scorcher,Bikes,land,Del Perro,RWD,2010's Current,1,,,,,,,,,,Pedal Power,,,Standard Edition
+Cargobob,buckingham-cargobob,Aircraft,air,Buckingham,RWD,,4,,,,,,,,,,,,Sikorsky CH-53K King Stallion,Standard Edition
+Cellerica Shamal,cellerica-shamal,Aircraft,air,Buckingham,RWD,1980's Classic,2,,,,,,,,,,Ultra-Luxe,,,Standard Edition
+Clarion,clarion,Watercraft,sea,,,2010's Current,3,,,,,,,,,,,,Cigarette 38 Top Gun and Cigarette 515,Standard Edition
+Clipper II,reef-clipper-ii,Watercraft,sea,,,,,,,,,,,,,,,,Royal Caribbean International Voyager,Standard Edition
+Cold Case L35P,cold-case-l35p,Watercraft,sea,Lure Predator,,2000's Modern,,,,,,,,,,,Law & Order,,,Standard Edition
+Como,dingus-como,Watercraft,sea,Dingus,,2010's Modern,4,,4,,,,,,,,,,Rigid-hulled inflatable boat,Standard Edition
+Crake,decker-crake,Aircraft,air,,RWD,1990's Classic,4,,,,,,,,,,,,,Standard Edition
+Cretacean,rugger-cretacean,Watercraft,sea,Rugger,,1990's Classic,1,,,,,,,,,,,,Shrimp 82 IQF,Standard Edition
+Cruiser,cruiser,Bikes,land,,RWD,1970's Classic,1,0,,,,,,,,,,,Beach Cruiser bike,Standard Edition
+Crusher,walter-crusher,Bikes,land,,,,1,,,,,,,,,,,,,Standard Edition
+Dibnah,calder-dibnah,Watercraft,sea,Calder,,2010's Modern,2,,,,,,,,,,,,Azimut 85,Standard Edition
+Dinghy,dinghy,Watercraft,sea,Nagasaki,,,,,,,,,,,,,,,,Standard Edition
+Dodo,dodo,Aircraft,air,Mammoth,RWD,,4,,,,,,,,,,,,De Havilland Canada DHC-2 Beaver,
+Dot Matrix Dibnah,dot-matrix-dibnah,Watercraft,sea,Calder,,2010's Modern,2,,,,,,,,,,Fine Art,,,Standard Edition
+Dr Sheehan's Airboat,dr-sheehans-airboat,Watercraft,sea,Airgator,,2010's Current,,,4,,,,,,,,Swamp Style,,,Standard Edition
+Dragonfly Volatus,dragonfly-volatus,Aircraft,air,Buckingham,,2010's Current,4,,4,,,,,,,,Ultra-Luxe,,,Standard Edition
+Dump,mtl-dump,Industrial Vehicles,land,MTL,,2000's Modern,1,,4,,,,,,,,,,CAT 789C,Standard Edition
+Duster,duster,Aircraft,air,Western Company,RWD,1930's Vintage,2,,,,,,,,,,,,Stearman Model 75,Standard Edition
+Erode,del-perro-erode,Bikes,land,Del Perro,,2010's Current,1,,,,,,,,,,,,Crestline RS 75/50 EEB,Standard Edition
+Fishing Boat,fishing-boat,Watercraft,sea,,,,,,,,,,,,,,,,Steiger Craft 31 Miami,Standard Edition
+Flamingo/Pelican,elite-bay-design-flamingo-pelican,Watercraft,sea,,,,,,,,,,,,,,,,"Elliott Bay Design Group's Fisher Island Ferry (such as the Eagle, Pelican, Heron, and Flamingo ferries)",Standard Edition
+Flatdeck,hull-flatdeck,Watercraft,sea,,,2000's Modern,1,,,,,,,,,,,,Shipyard De Hoop Brion,Standard Edition
+Fortune,rugger-fortune,Watercraft,sea,Rugger,,,1,,,,,,,,,,,,,Standard Edition
+Garda,dingus-garda,Emergency Vehicles,land,Dingus,,2000's Modern,4,,,,,,,,,,,,RB-S and RB-S II,Standard Edition
+Ghost Cruiser,ghost-cruiser,Bikes,land,,RWD,1970's Classic,1,,,,,,,,,,,None,,Standard Edition
+Glacier Erode,glacier-erode,Bikes,land,Del Perro,,2010's Current,1,,,,,,,,,,Pedal Power,,,Standard Edition
+Guardian TX2,guardian-tx2,Trucks,land,Vapid,,2010's Modern,4,4,6,,,,,,,,,None,,Standard Edition
+Hemming,rugger-hemming,Watercraft,sea,Rugger,,1980's Classic,2,,,,,,,,,,,,Steiger Craft 31 Miami,Standard Edition
+Henshaw Rhode,henshaw-rhode,Watercraft,sea,Rugger,,2010's Current,2,,,,,,,,,,Patriot,,,Standard Edition
+Hydroblast,seashark,Watercraft,sea,Seashark,,2010's Modern,2,,4,,,,,,,,,None,Sea Doo RXT,Standard Edition
+Immortal BMX,immortal-bmx,Bikes,land,Tuff,RWD,2010's Modern,2,,,,,,,,,,Pedal Power,,,Standard Edition
+Jason's Personal Kayak,jason-s-personal-kayak,Watercraft,sea,Crest,Other,,1,0,,,,,,,,,,,,e14318f0-7403-48ab-ad5b-72f7e81314dc
+Kayak,kayak,Watercraft,sea,Crest,Other,2020's Modern,1,0,,,,,,,,,,,Generic Kayak,Standard Edition
+Kowaachobee Airboat,kowaachobee-airboat,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,Swamp Style,,,Standard Edition
+Kyle's Mallard,kyles-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Retro,,,Standard Edition
+L20S,lure-predator-l20s,Watercraft,sea,Lure Predator,,2010's Current,1,,,,,,,,,,,,,Standard Edition
+L35P,lure-predator-l35p,Watercraft,sea,Lure Predator,,2000's Modern,,,,,,,,,,,,,Contender 25T and Contender 24S boat,Standard Edition
+Lacewing Maverick,lacewing-maverick,Aircraft,air,Buckingham,,2010's Current,4,,,,,,,,,,Law & Order,,,Standard Edition
+Lombike,lombike,Bikes,land,,,2020's Current,1,,,,,,,,,,,,CitiBike Miami E-Bikes,Standard Edition
+Love Fist Shamal,love-fist-shamal,Aircraft,air,Buckingham,RWD,1980's Classic,2,,4,,,,,,,,Throwback,,,Standard Edition
+Lurssen 73m Coral Ocean,lurssen-73m-coral-ocean,Watercraft,sea,,,,,,,,,,,,,,,,Lurssen 73m Coral Ocean,Standard Edition
+Mallard,lapwing-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,,None,,Standard Edition
+Marquis,marquis,Watercraft,sea,Dinka,,2000's Modern,4,,,,,,,,,,,,Adjutor Yachts,
+Maverick,maverick,Aircraft,air,Buckingham,,2010's Current,4,,,,,,,,,,,,Bell 206L Longranger,Standard Edition
+Meteor Duster,meteor-duster,Aircraft,air,Bottcher,RWD,1930's Vintage,2,,,,,,,,,,Retro,,,Standard Edition
+Midsummer Erode,midsummer-erode,Bikes,land,Del Perro,,2010's Current,1,,,,,,,,,,Pedal Power,,,Standard Edition
+Millionaire BMX,millionaire-bmx,Bikes,land,Tuff,RWD,2010's Modern,2,,,,,,,,,,Pedal Power,,,Standard Edition
+Mosaic Dibnah,mosaic-dibnah,Watercraft,sea,Calder,,2010's Modern,2,,,,,,,,,,Ultra-Luxe,,,Standard Edition
+Naughty Boy Airboat,naughty-boy-airboat,Watercraft,sea,Airgator,,2010's Current,,,4,,,,,,,,Swamp Style,,,Standard Edition
+Nepa,dingus-nepa,Watercraft,sea,Dingus,,2010's Current,3,,,,,,,,,,,,Highfield Sport 900,Standard Edition
+Nimbus,lapwing-nimbus,Aircraft,air,Lapwing,RWD,2000's Modern,2,,,,,,,,,,,,Cessna Citation X,Standard Edition
+Ocean Pearl CB69,ocean-pearl-cb69,Watercraft,sea,Calder,,2010's Current,,,4,,,,,,,,Girly Pop,,,Standard Edition
+P-996 Lazer,hauners-p-996-lazer,Aircraft,air,,RWD,,1,,,,,,,,,,,,F-16 Fighting Falcon,Standard Edition
+Parachute,parachute,Aircraft,air,,,,,,,,,,,,,,,,,Standard Edition
+Police Riot,brute-police-riot,Emergency Vehicles,land,Brute,RWD,2000's Modern,4,,,,,,,,,,,,Lenco BEAR,Standard Edition
+Pontoon,hulls-pontoon,Watercraft,sea,,,2010's Current,2,,,,,,,,,,,,,Standard Edition
+Pussycat Mammatus,pussycat-mammatus,Aircraft,air,Lapwing,RWD,1960's Antique,2,,4,,,,,,,,Girly Pop,,,Standard Edition
+Rainbow Ripple L20S,rainbow-ripple-l20s,Watercraft,sea,Lure Predator,,2010's Current,1,,4,,,,,,,,Clout Chaser,,,Standard Edition
+Revolutionary Azure,revolutionary-azure,Watercraft,sea,Seashark,,2010's Current,2,,4,,,,,,,,Patriot,,,Standard Edition
+Rhode,rugger-rhode,Watercraft,sea,Rugger,,2010's Current,2,,,,,,,,,,,,Contender 39ST,Standard Edition
+Ridgway,hauners-ridgway,Military Vehicles,land,,AWD,,2,,,,,,,,,,,,,Standard Edition
+Ripley,brute-ripley,Utility Vehicles,land,Brute,RWD,2000's Modern,2,,,,,,,,,,,,SCHOPF F300,Standard Edition
+Rudolph Tao,rudolph-tao,Watercraft,sea,Nagasaki,,2020's Current,2,,4,,,,,,,,Leonida Man,None,,Standard Edition
+S23 CCS,s23-ccs,Watercraft,sea,Bombora,,2010's Current,,,4,,,,,,,,,,,Standard Edition
+Scorcher,del-perro-scorcher,Bikes,land,Del Perro,RWD,2010's Current,1,,,,,,,,,,,,"Saracen Zen, Rockshox Domain 180mm",Standard Edition
+Sea Cab,hulls-sea-cab,Transport Vehicles,land,,,2010's Modern,3,,,,,,,,,,,,,Standard Edition
+Sea Enchantress,hulls-sea-enchantress,Watercraft,sea,,,1990's Classic,,,,,,,,,,,,,2005 34' Crusader Boats GFY and Netwon 36' Dive Special,Standard Edition
+Sea Sparrow,sea-sparrow,Aircraft,air,,,1990's Classic,2,,,,,,,,,,,,"Sikorsky S-300 (formerly Hughes 300 and Schweizer 300), Aérospatiale Alouette II",Standard Edition
+Sedna,seashark-sedna,Watercraft,sea,Seashark,,2010's Modern,2,,,,,,,,,,,,Sea-Doo RXT-X 300,Standard Edition
+Shamal,shamal,Aircraft,air,Buckingham,FWD,1980's Classic,10,,,,,,,,,,,,Learjet 45,
+Shasa,shasa,Watercraft,sea,,,2010's Current,2,,,,,,,,,,,,Sea Ray 350 Sundancer,Standard Edition
+Shining Sea Squalo,shining-sea-squalo,Watercraft,sea,Shitzu,,2000's Modern,3,,,,,,,,,,Patriot,,,Standard Edition
+Silver Bullet Mallard,silver-bullet-mallard,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Retro,,,Standard Edition
+Speeder,speeder,Watercraft,sea,Pegassi,,,4,,,,,,,,,,,,"Coeur 290 Nighthawk, Cherubini Classic 20",Standard Edition
+Speeder 700 GT,speeder-700-gt,Watercraft,sea,,,2010's Modern,3,,,,,,,,,,,,Frauscher 1017 GT,Standard Edition
+Squalo,squalo,Watercraft,sea,Shitzu,,2000's Modern,2,,,,,,,,,,,,Chris-Craft Stinger 390x,e14318f0-7403-48ab-ad5b-72f7e81314dc
+Stolen Valor 300-H,stolen-valor-300-h,Aircraft,air,Lapwing,RWD,1990's Classic,1,,4,,,,,,,,Retro,,,Standard Edition
+Streamer 216-C,lapwing-streamer-216-c,Aircraft,air,Lapwing,RWD,1960's Antique,4,,,,,,,,,,,,de Havilland Canada DHC-6 Twin Otter,Standard Edition
+Street Art Squalo,street-art-squalo,Watercraft,sea,Shitzu,,2000's Modern,3,,4,,,,,,,,Fine Art,,,Standard Edition
+SuperVolito,supervolito,Aircraft,air,Buckingham,,2000's Modern,4,,,,,,,,,,,,Eurocopter EC145,Standard Edition
+Swift,swift,Aircraft,air,Buckingham,RWD,2000's Modern,4,,,,,,,,,,,,"AgustaWestland AW109, Bell 222",Standard Edition
+Taco Van,brute-taco-van,Utility Vehicles,land,Brute,RWD,2000's Modern,2,,,,,,,,,,,,,Standard Edition
+Tao,nagasaki-tao,Watercraft,sea,Nagasaki,,2020's Modern,2,,,,,,,,,,,,Crownline 275 SS,Standard Edition
+Taxi,taxi,Transport Vehicles,land,Vapid,RWD,,4,,,,,,,,,,,,Ford Crown Victoria,Standard Edition
+Torlan,calder-torlan,Watercraft,sea,Calder,,2020's Modern,1,,,,,,,,,,,,Azimut Atlantis 45,Standard Edition
+Tow Truck,vapid-tow-truck,Utility Vehicles,land,Vapid,RWD,,2,,,,,,,,,,,,1980s International Harvester S-Series,Standard Edition
+Tropic,tropic,Watercraft,sea,Shitzu,,,4,,,,,,,,,,,,,Standard Edition
+Typhoon Squalo,typhoon-squalo,Watercraft,sea,Shitzu,,2000's Modern,3,,,,,,,,,,Ultra-Luxe,,,Standard Edition
+Valkyrie,buckingham-valkyrie,Aircraft,air,Buckingham,,,4,,,,,,,,,,,,"Bell UH-1Y Venom/UH-1 Iroquois Huey/212/412, Fenestron",Standard Edition
+Volatus,buckingham-volatus,Aircraft,air,Buckingham,,2010's Current,4,,,,,,,,,,,,Airbus Helicopters H160,Standard Edition
+Westbound Azure,westbound-azure,Watercraft,sea,Seashark,,2010's Current,2,,4,,,,,,,,Leonida Man,,,Standard Edition
+Will O' The Wisp Airboat,will-o-the-wisp-airboat,Watercraft,sea,Airgator,,2010's Current,,,,,,,,,,,Swamp Style,,,Standard Edition
+Yakuruna,calder-yakuruna,Watercraft,sea,Calder,,2010's Modern,3,,,,,,,,,,,,Riva 86 Domino,Standard Edition
